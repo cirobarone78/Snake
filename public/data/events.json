@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:35:00+00:00",
+  "generated_at": "2026-11-30T18:37:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -1287,7 +1287,7 @@
           ],
           "coverage": {
             "count": 33,
-            "zscore": -0.46,
+            "zscore": -0.47,
             "spike": false
           }
         },
@@ -1567,7 +1567,7 @@
           ],
           "coverage": {
             "count": 11,
-            "zscore": -0.37,
+            "zscore": -0.36,
             "spike": false
           }
         },
@@ -1606,7 +1606,7 @@
           ],
           "coverage": {
             "count": 15,
-            "zscore": 0.33,
+            "zscore": 0.34,
             "spike": false
           }
         },
@@ -2407,7 +2407,7 @@
           ],
           "coverage": {
             "count": 14,
-            "zscore": 1.75,
+            "zscore": 1.71,
             "spike": false
           }
         }
@@ -2935,7 +2935,7 @@
           ],
           "coverage": {
             "count": 9,
-            "zscore": -0.02,
+            "zscore": 0.0,
             "spike": false
           }
         },
@@ -2974,7 +2974,7 @@
           ],
           "coverage": {
             "count": 11,
-            "zscore": 0.36,
+            "zscore": 0.38,
             "spike": false
           }
         },
@@ -3090,8 +3090,8 @@
             }
           ],
           "coverage": {
-            "count": 11,
-            "zscore": -0.06,
+            "count": 10,
+            "zscore": -0.22,
             "spike": false
           }
         },
@@ -3456,7 +3456,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 0.24,
+            "zscore": 0.23,
             "spike": false
           }
         },
@@ -3534,7 +3534,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.69,
+            "zscore": -0.7,
             "spike": false
           }
         },
@@ -3573,7 +3573,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -1.34,
+            "zscore": -1.36,
             "spike": false
           }
         },
@@ -3865,6 +3865,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-11-30",
+          "return_pct": 2.64,
+          "zscore": 0.65,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": 0.7,
+          "events": [
+            {
+              "source": "googlenews_semis",
+              "title": "Mirae Asset Securities' high-yield investors bought the most Samsung Electronics shares on the morni.. - 매일경제",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByZldCejZmSFZEVVd0ZUpCdEdMVnlnWWp4Z0s3ajl5SEpnTkU0ejRZWW91cW5WaUdPYVh4dHk1UmpaZHdiUVQ5RklROG5Ndnc?oc=5",
+              "sentiment": 0.732,
+              "relevance": 0.893,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_semis",
+              "title": "Japan's Nikkei Stock Average Tops 60,000 for First Time in Two Weeks, Up 1,359 Points on Semiconductor Shares; Yen Rangebound in 159 Range - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yMVpudnU2dFVhbjQ1UDFSQlZQUi1NYmQyZFBTVTQ3OTlWSkhoakdpYVlaVF9oczczS1kzZFg5SUcyV1hVWll5SFNqbHRkbGgwZzdBanBrX1F0bGgzd3ZZeThBazhtOHZGYWhzNDJfaWtRc1RUUUE?oc=5",
+              "sentiment": 0.67,
+              "relevance": 0.868,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_semis",
+              "title": "KOSPI Stagnates as Semiconductor Gains Wane, Spreading Warmth to Healthcare and Consumer Goods - 재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ickVRa3VoRTJMbkZQbTk5dTM3T3A0R1pOcVY4bHVvZGJ0SUc4cWdWY0pUaFR5Vlpka0xqZk9hTmRLTDY2b05JV1l6ZVVZOF9tLWhSRmZWVmxaTzc3Q0FVR19n?oc=5",
+              "sentiment": 0.66,
+              "relevance": 0.864,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 60,
+            "zscore": -0.01,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-11-27",
           "return_pct": 4.17,
           "zscore": 1.0,
@@ -4058,45 +4097,6 @@
             "zscore": -0.34,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-16",
-          "return_pct": -5.11,
-          "zscore": -1.25,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": -1.92,
-          "events": [
-            {
-              "source": "googlenews_semis",
-              "title": "[New York Stocks] Plunge Amid Nvidia Weakness; Wall Street's 'Fear Gauge' Soars 19% - 파이낸셜뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTR3B2YXJMdVdkNnl3dzY3Zm5hT0xOZkhQQUpybk0yaEFISmhHQUtfQ2hhQzlyLV9XckFYck0tV0Nyc3NCQXJZQTAxMjhVTERseVo4RG9PbEM?oc=5",
-              "sentiment": -0.718,
-              "relevance": 0.887,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_semis",
-              "title": "KOSPI Fails to Reclaim 5,300 Level as AI Funding Worries Weigh on Chip Stocks - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4MS1mMzB2MnROZjUwcEo0eW9tbzhIVzJnOTNySHNHNUo4VU5IUFRJbDRib0xGNk9fb0w1c1FFYnBMLXlfTmNLRHZPbktfU3RCWDZ1UWRsTGtReDAxWTVIQjd4UFc2RnNDTnVMZWNFQ0FQcU9wanc?oc=5",
-              "sentiment": -0.681,
-              "relevance": 0.872,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_semis",
-              "title": "Live Take | Semiconductor Index Plunges 5% as AI Capex Forecasts Slashed. More Pain Ahead? - Moomoo",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVGY4VlVtUUZ2Z0dSdGtva0dIWlFBYUVHT1lNQ1hGLVVyc3VUc00zRWZTUnBRakJ6Tk9nQThtUTUxWk1va0M0YkVuTGJnUnVOX0FTRFY0S24zbEE5Z2s4SFpCdUJSY1ZubzI3Z2tYdVEzRmRncDRua3dJN0V2R3ktQXowVFY4Y3NYR3ZMQzVhMHRERnktWGc4S1Fpb1NZazdac1IybnRtZ1pRQmppZFFYWHRxdzNhQQ?oc=5",
-              "sentiment": -0.67,
-              "relevance": 0.868,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 111,
-            "zscore": 1.87,
-            "spike": false
-          }
         }
       ]
     },
@@ -4179,7 +4179,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": 0.36,
+            "zscore": 0.33,
             "spike": false
           }
         },
@@ -4218,8 +4218,8 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 2.6,
-            "spike": true
+            "zscore": 2.46,
+            "spike": false
           }
         },
         {
@@ -4257,7 +4257,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.68,
+            "zscore": -0.66,
             "spike": false
           }
         },
@@ -4296,7 +4296,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": 0.42,
+            "zscore": 0.38,
             "spike": false
           }
         },
@@ -4335,7 +4335,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.96,
+            "zscore": 0.89,
             "spike": false
           }
         }
@@ -4381,7 +4381,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.16,
+            "zscore": 0.14,
             "spike": false
           }
         },
@@ -4420,7 +4420,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.22,
+            "zscore": 0.21,
             "spike": false
           }
         },
@@ -4459,7 +4459,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.59,
+            "zscore": -0.58,
             "spike": false
           }
         },
@@ -4498,7 +4498,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.46,
+            "zscore": 0.43,
             "spike": false
           }
         },
@@ -4537,7 +4537,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.51,
+            "zscore": -0.5,
             "spike": false
           }
         },
@@ -4576,7 +4576,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.55,
+            "zscore": -0.54,
             "spike": false
           }
         }
@@ -4863,7 +4863,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.17,
+            "zscore": -0.16,
             "spike": false
           }
         },
@@ -4902,7 +4902,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 0.77,
+            "zscore": 0.78,
             "spike": false
           }
         },
@@ -4941,7 +4941,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.44,
+            "zscore": -1.43,
             "spike": false
           }
         },
@@ -4980,7 +4980,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.28,
+            "zscore": 0.29,
             "spike": false
           }
         },
@@ -5019,7 +5019,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": -0.03,
+            "zscore": -0.02,
             "spike": false
           }
         },
@@ -5070,6 +5070,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-11-30",
+          "return_pct": 2.99,
+          "zscore": 1.22,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": 0.7,
+          "events": [
+            {
+              "source": "googlenews_robotics",
+              "title": "Xtend AI Robotics (XTND) Stock Looks Below Fair Value On Its 84% Slump - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVENTX1k5OVBTTFhraEc4TmxqRzNvR1B3V0RURTBQQjE0YkFXeFpoT3VaWHY1MlFhLU9fWlhOOWlXbzdiRk9LVXBtZ1o3eVRtRURnUy1qSUVqei0yVDAzVTJCN3UwY3o0N25KM3BnMC1seWhBN0tubUtJY0tERGpudXFVT1JEZ3FhdmpEcTJEazV3bHlVWDBkbFNxVjk4ZVR1X0ZIbUltS0hHb2J4RlpQcVo2dmFmS05vaVNIaHBfZVB3MXpnRDBMQ0t0VjhlZHd0akZUeG9B0gHbAUFVX3lxTE1pU3RVU1VKekVrM3pFYjN0c0IyREg4eFFPYUU5YVl6b2VUUG9IQkRfa2pPZGdNTkkxNVp3QlFmeF9Pdng3eURHV01yTXkzLV9mQlNmUUh0em8yQ05MalZ4ZFY5MXBlMjNoeDhPdzMybGxyZ3VCNUo0WUU3NF9DYTFqUWFHRDVOZDdCeTBtYU93WTFGX2pQTElNaWRER0V1LW1UZzFEcWxwa0tRQUdfUkx3bkNMOG5pYTktS04zWmtoMVhYQ0xGQ0JJNzZkVVgxSUNQS1Y5ZmY0WE93Zw?oc=5",
+              "sentiment": 0.572,
+              "relevance": 0.629,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_robotics",
+              "title": "Xtend AI Robotics (XTND) Stock Looks Below Fair Value On Its 84% Slump - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaVN0VVNVSnpFazN6RWIzdHNCMkRIOHhRT2FFOWFZem9lVFBvSEJEX2tqT2RnTU5JMTVad0JRZnhfT3Z4N3lER1dNck15My1fZkJTZlFIdHpvMkNOTGpWeGRWOTFwZTIzaHg4T3czMmxscmd1QjVKNFlFNzRfQ2ExalFhR0Q1TmQ3QnkwbWFPd1kxRl9qUExJTWlkREdFdS1tVGcxRHFscGtLUUFHX1JMd25DTDhuaWE5LUtOM1praDFYWENMRkNCSTc2ZFVYMUlDUEtWOWZmNFhPd2fSAdsBQVVfeXFMTWlTdFVTVUp6RWszekViM3RzQjJESDh4UU9hRTlhWXpvZVRQb0hCRF9rak9kZ01OSTE1WndCUWZ4X092eDd5REdXTXJNeTMtX2ZCU2ZRSHR6bzJDTkxqVnhkVjkxcGUyM2h4OE93MzJsbHJndUI1SjRZRTc0X0NhMWpRYUdENU5kN0J5MG1hT3dZMUZfalBMSU1pZERHRXUtbVRnMURxbHBrS1FBR19STHduQ0w4bmlhOS1LTjNaa2gxWFhDTEZDQkk3NmRVWDFJQ1BLVjlmZjRYT3dn?oc=5",
+              "sentiment": 0.572,
+              "relevance": 0.629,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_robotics",
+              "title": "Xtend AI Robotics (NYSE:XTND) - Stock Analysis - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwMnZZUkRxZm1XbkwzZzcyclhRdnFtelhMTmFWVzd0RHcyVDd4ckM1TENUSExrUk1VbUFoU3RqV1ZDZzduWGl3c1J5ZU53aFBWQktCcGZjS1ZYTGxkMmxjRFBWUVNiZzM0VE92LXRQOS1CT245M2hZMXdfS1RLQQ?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 1,
+            "zscore": -0.63,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-11-27",
           "return_pct": 3.52,
           "zscore": 1.52,
@@ -5095,16 +5134,16 @@
             },
             {
               "source": "googlenews_robotics",
-              "title": "Xtend AI Robotics (NYSE:XTND) - Stock Analysis - Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwMnZZUkRxZm1XbkwzZzcyclhRdnFtelhMTmFWVzd0RHcyVDd4ckM1TENUSExrUk1VbUFoU3RqV1ZDZzduWGl3c1J5ZU53aFBWQktCcGZjS1ZYTGxkMmxjRFBWUVNiZzM0VE92LXRQOS1CT245M2hZMXdfS1RLQQ?oc=5",
+              "title": "Faraday Future (FFAI) Stock: Eyes $41 Million Robotics Stake Amid Physical AI Expansion - Blockonomi",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGlHQnB3aHY1OVQ3cDJmYUJXM2NlcC1yWUYyUVUtNjgtdHlPdTBXN2Y3NHU0UXlKWVdOMExIX3h5ejZTOTdUbUJFRzVlRTFxTDdyN1l4dGhQRXFYaTNwRU90R090YWdjd2JFM0N1Y1BUOExKYTRUQWpoSWVjNDFzdXBZRlAwb1QyeGZEcWtsLV9RVTFUT3J1enNlRFNESzg3cEZkcmd0czhPUWM?oc=5",
               "sentiment": 0.0,
               "relevance": 0.6,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": 0.0,
+            "count": 2,
+            "zscore": -0.35,
             "spike": false
           }
         },
@@ -5263,45 +5302,6 @@
             "zscore": 2.57,
             "spike": true
           }
-        },
-        {
-          "date": "2026-11-09",
-          "return_pct": 2.67,
-          "zscore": 1.68,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": 2.35,
-          "events": [
-            {
-              "source": "googlenews_fed",
-              "title": "Best high-yield savings interest rates today, Monday, November 9, 2026: Earn up to 4.4% APY - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeTZtaGNmd0lpZFFrVWY1dEM0aEdDNDJ1bEREOWRfdHZIOEM3dkpVaHU4T2dpdHpGRG8wejNnbGdadDVQbGVHRmNLVC1Vb3FfVU5jVzFscG56Q1VxcERNcWJvdWNNQlVtY0R2U2hfSkM2RTF6M080TVZhM2hpUzZ2a0JqZ2taVTR3OHlhQ19QYTRLcVNkalN3cEhtbHNjakpOZFlGb2RXTTBvUnlTcllwU1lMcHd1cUZiNzRxX0xPWkdMZTJfMk15M1RsSEZJUFpzM240SmtlYmdlUUNxbm11U1ZCZHBBdEpRMVRCN1hvcW8?oc=5",
-              "sentiment": 0.802,
-              "relevance": 0.921,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_robotics",
-              "title": "This stock is the best way to invest in AI and robotics at the same time - MarketWise",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3llZTRqbnBvVmFtTE1lZGJFQzRHMnhTTmRvRWVzMjJYb2ZWV2FLVDZ6U0p0VTVOR0Rzc3BNMXhZSF9qeFlRX1dsRzZYWmM2Z2NnaGNRNzZrSkFHajVtWVZ1dktCc1hjVFdPdVBfVmx6QmdDSkY5TzhRX2luR0VKbDl0VkNnRHZaSFZ5Ulozc1hZX3Z5WVRaUjE2Wk9BVVhETi1uc19JaU9ocnVpYk1GR3I5dw?oc=5",
-              "sentiment": 0.637,
-              "relevance": 0.855,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Gold gains over 1% as as US Dollar pares post-NFP gains, US CPI in focus - FXStreet",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaGtxdFc5Z2EzT2ZqUlhJQXM2alBIaFVxS0lZbVMwQ2l0aVE5eFdlVmVEal8xTVRGR2R0RkI3dUNFN1htekptY0NCM1FvYUxiWUd6U3lYQ25pbG9nWnA2YmZ2eXY2eVdIVnl5QlBPS1AzaXJXWXdLeE5IekFmNjVpUUFjWUdpa1FYTU5sd3ZuMmRZUXdnaTRKb3VvdFZFdkVhN19VbXhKOFBXckwteFY3b1p6Yw?oc=5",
-              "sentiment": 0.586,
-              "relevance": 0.834,
-              "event_type": "inflation"
-            }
-          ],
-          "coverage": {
-            "count": 4,
-            "zscore": 0.33,
-            "spike": false
-          }
         }
       ]
     },
@@ -5312,12 +5312,20 @@
       "moves": [
         {
           "date": "2026-11-30",
-          "return_pct": 3.03,
-          "zscore": 1.15,
+          "return_pct": 4.24,
+          "zscore": 1.59,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": 0.21,
+          "market_return_pct": 0.7,
           "events": [
+            {
+              "source": "googlenews_cyber",
+              "title": "Best Cybersecurity Stocks To Keep An Eye On - November 30th - MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUFVMTi1tLU1CcGRSOWJLLTJrMGQtU1RuaFU5MjRzTURnX1dwQ2Q3ajJ0VVQxSlpkYUZNdmJwZU5yWmlaWUNjc2IxR2ZfSDNqYjhvcFJ1V2s4TWR3MElVQVh2eGxiZUg2Yy1aU1ZkZ1ZSaWFMdXJLZ0gwU0p0M3g4THRhcnhDOTgyZzNWS25KUjNrOFEyMEhBNHpOalMwZzV0RkZpS2xZYlBlMVd3TE4xRlpRQ2RGbUU?oc=5",
+              "sentiment": 0.637,
+              "relevance": 0.855,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_cyber",
               "title": "Far EasTone Subsidiary uSecure to Debut on Taiwan's Emerging Stock Board Dec. 1 at NT$65 per Share; 2025 EPS Was NT$5.11 - BigGo Finance",
@@ -5328,24 +5336,16 @@
             },
             {
               "source": "googlenews_cyber",
-              "title": "CrowdStrike to buy Zscaler for $44B, expanding AI cybersecurity reach despite stock dilution risks. - Pluang",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkhtSVljNVIzZ0RxUUpFSnZmS1pWX1lJOE9NWk5pYjBjYXFycktaYTNmd01VTGFTRUU5TEtna3BxVDU0ZXZNRnFGMlRmSEZJR0hybHQteHNhcTU2YjdIWFBPbU9IOUUzX0FlNDdCYnYxVlpmM3d6Smo1d2otYTBfUFpIeko0YkhUQVlF?oc=5",
-              "sentiment": 0.23,
-              "relevance": 0.692,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_cyber",
-              "title": "CrowdStrike Is Buying Zscaler for $43.9 Billion. Don’t Get Too Comfortable Yet. - Barchart.com",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQURxbVI0M1J3cTRJM3gxTG5uU0s3YkxMMzVuR1hmRjc3QWRxWHpQVDcyelFlNEZlQ3Q3ZUVldjRZeTdaV3hhNWw2d2k4VGdkajFYMjE5aXZJLUNyTEVEVDJGT0RLSjVGVnRBOTlNMklwTGNmTVhLeVVzeUVKaThvazlYUlVLS2RGdkhreFJtWU9ueTFXZ1dzMy1kNmRDaVpNUDI2blQxQjJYbF9JWWQ2RVlaZTJINzRoWVhN?oc=5",
-              "sentiment": 0.511,
-              "relevance": 0.604,
+              "title": "CrowdStrike shares skyrocket, what you need to know - StockStory",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdU9yMGpDandBWmd4UFRvYXpFbzU3Z2dFZkhlX05xYjByckcwNUFoNllhTUMyUW1yeVlfZ2xfQ0c4c1pIX3VzNEZoa1NteTRPdS1uMXlPdHlqYlFvWk9kQXBPVUJYc2FVeG5BbjZEMEpOQ19FdXI3aVVZWXFmdmQ4QVR5dXpTVk1jRE80b2xOcXJGS0RFWXpUU3I1b2hfbWttNF9QeGYxN2dvYVVjUWdwVDBR?oc=5",
+              "sentiment": 0.296,
+              "relevance": 0.718,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 6,
-            "zscore": -0.69,
+            "count": 13,
+            "zscore": -0.32,
             "spike": false
           }
         },
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-11-30",
-      "return_pct": -2.36,
-      "zscore": -0.66,
+      "return_pct": -2.77,
+      "zscore": -0.83,
       "max_abs_z_recent": 1.45,
       "recent_days": 10,
       "benchmark": "BTC",
@@ -6041,8 +6041,8 @@
     },
     "equity": {
       "date": "2026-11-30",
-      "return_pct": 0.21,
-      "zscore": 0.24,
+      "return_pct": 0.7,
+      "zscore": 0.53,
       "max_abs_z_recent": 3.73,
       "recent_days": 10,
       "benchmark": "SPX",
