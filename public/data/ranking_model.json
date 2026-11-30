@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T07:15:08.272807+00:00",
+  "generated_at": "2026-11-30T07:10:50.240316+00:00",
   "title": "Modello di ranking ETF — stato della validazione",
   "status": "ok",
   "status_reason": null,
@@ -44,14 +44,14 @@
       "best_brier": 0.25581124588071824,
       "climatology_brier": 0.2500590428922457
     },
-    "age_days": 80.3
+    "age_days": 94.3
   },
   "scenario": {
     "scenario_id": "etf_top5",
     "initial_cash": 10000.0,
     "cash": 1250.38,
-    "equity": 7504.26,
-    "return_pct": -24.96,
+    "equity": 7373.64,
+    "return_pct": -26.26,
     "realized_pnl": -246.61,
     "fees_paid": 69.45,
     "positions": [
@@ -70,148 +70,148 @@
         "value": null
       }
     ],
-    "last_processed": "2026-11-14 00:00:00+00:00",
-    "equity_points": 82,
+    "last_processed": "2026-11-28 00:00:00+00:00",
+    "equity_points": 95,
     "started_at": "2026-08-21 04:00:00+00:00"
   },
   "benchmarks": {
     "start": "2026-08-21 04:00:00+00:00",
     "initial_capital": 10000.0,
     "spy_buy_and_hold": {
-      "equity": 9876.24,
-      "return_pct": -1.24,
-      "points": 60
+      "equity": 9535.19,
+      "return_pct": -4.65,
+      "points": 69
     },
     "equal_weight": {
-      "equity": 9503.8,
-      "return_pct": -4.96,
-      "points": 60
+      "equity": 9268.99,
+      "return_pct": -7.31,
+      "points": 69
     }
   },
   "freshness": [
     {
       "name": "SPY",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "TECH",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "ENERGY",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "FINANCE",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "HEALTH",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "INDUSTRIAL",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "UTILITIES",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "STAPLES",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "DISCRETIONARY",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "MATERIALS",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "REALESTATE",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "COMMSERV",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "SEMIS",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "URANIUM",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "CLEANENERGY",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "OILGAS",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "DEFENSE",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "ROBOTICS",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "CYBER",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "BIOTECH",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     },
     {
       "name": "GOLD_MINERS",
-      "last_timestamp": "2026-11-13 05:00:00+00:00",
+      "last_timestamp": "2026-11-27 05:00:00+00:00",
       "age_days": 3.09,
       "is_fresh": true
     }
@@ -219,40 +219,40 @@
   "scoreboard": [
     {
       "horizon_days": 20,
-      "n_resolved": 180,
-      "n_pending": 80,
+      "n_resolved": 200,
+      "n_pending": 100,
       "selected": {
-        "n": 45,
-        "hit_rate": 0.3556,
-        "mean_excess": -0.01108
+        "n": 50,
+        "hit_rate": 0.34,
+        "mean_excess": -0.012558
       },
       "universe": {
-        "n": 180,
-        "hit_rate": 0.3778,
-        "mean_excess": -0.011779
+        "n": 200,
+        "hit_rate": 0.395,
+        "mean_excess": -0.010302
       },
       "caveat": "Conteggi grezzi, non un verdetto: la regola è già stata misurata come indistinguibile dal caso, quindi un hit rate sopra 0,5 su poche settimane è compatibile con la fortuna."
     },
     {
       "horizon_days": 60,
-      "n_resolved": 0,
+      "n_resolved": 40,
       "n_pending": 260,
       "selected": {
-        "n": 0,
-        "hit_rate": null,
-        "mean_excess": null
+        "n": 10,
+        "hit_rate": 0.4,
+        "mean_excess": -0.034249
       },
       "universe": {
-        "n": 0,
-        "hit_rate": null,
-        "mean_excess": null
+        "n": 40,
+        "hit_rate": 0.425,
+        "mean_excess": -0.035408
       },
       "caveat": "Conteggi grezzi, non un verdetto: la regola è già stata misurata come indistinguibile dal caso, quindi un hit rate sopra 0,5 su poche settimane è compatibile con la fortuna."
     }
   ],
   "ledger": {
     "path": "data/predictions/etf_ranking.jsonl",
-    "rows": 520
+    "rows": 600
   },
   "disclaimer": "Portafoglio VIRTUALE (paper trading): nessun denaro reale, nessuna raccomandazione di acquisto o vendita. La regola di selezione è stata misurata come NON predittiva (ADR-034): serve a validare l'infrastruttura di misura, non a generare rendimento."
 }
