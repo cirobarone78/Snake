@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:54:00+00:00",
+  "generated_at": "2026-12-01T09:41:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -8,6 +8,45 @@
       "name": "Bitcoin",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-01",
+          "return_pct": 2.68,
+          "zscore": 1.5,
+          "classification": "asset-specific",
+          "severity": "notable",
+          "market_return_pct": 2.68,
+          "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Is Solana ready to outperform Bitcoin in December after SOL/BTC’s 7% gains? - Cryptonews.net",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jODc4ckc3T2poVzFSNHJMcm5GbVAtNXRVRTVMSHZYb0JjcUFYSWNYSkRObC01LXNzTDc1OEpucUFVM29kbDlET2xNUlRsYzNkOFRjNEJiN2ZfQU0?oc=5",
+              "sentiment": 0.599,
+              "relevance": 0.84,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlFnUFFJOUljM21iRXpGUTNzVzJFTTJqRU1HZ3VaN1VRMTczWlJ5d1c5TDJYbW91Q3haal8wS0JYaGswc194RTdUeUZRd0J2cHZNVkhlNFdjMmtEZlA4V25QZlo1anZRcmlQLXJCYjIyYnlFSUo3Mk42U0NRWXVpek1DRkEzeXZvSWg2RGNDMFg4b0Q1QmJDa0dsWExUYkRweUtCTkQ0LW1lQm92dDhuY0I1UHE2NFVW?oc=5",
+              "sentiment": 0.477,
+              "relevance": 0.791,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Trump Media plans Bitcoin sales after securing $450M BTC-backed financing - Crypto News",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMGRLTTdpQ3lvNkpuRFN6Vk42YTJkOTBiWVE4OTBSUXNSckd3RDQzdTVoNVUtdml5cEdGLUYxUzZxelkwNnF2cmNDbHduYWVtT1d6dk83dlNKQzl3dnlHMEthOEZmT2FmZDFzLW1KbnE0UjU4NWt1ajhXcDd2Xzk2b0tQZFdRMTVzWlh0cVhiNF95T2xLejdlZw?oc=5",
+              "sentiment": 0.318,
+              "relevance": 0.727,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 48,
+            "zscore": -2.29,
+            "spike": false
+          }
+        },
         {
           "date": "2026-11-20",
           "return_pct": -5.01,
@@ -200,45 +239,6 @@
           "coverage": {
             "count": 132,
             "zscore": 1.41,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-04",
-          "return_pct": 3.96,
-          "zscore": 2.95,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": 3.96,
-          "events": [
-            {
-              "source": "googlenews_btc",
-              "title": "Crypto dips on Democrat midterm wins, Binance hack dent optimism - Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS3JsNVJtbHo2MlJrX1owdjEzaFFEVmhLa2xSYWh4UUU1bTVmenM1VXhvOE1pbm1GdmtZVzR2Tl9hbXZYLVdLUnVHX3Z0bEU3UnBCenBjdVpXaTlyRWsyM3o2OGZhVmZVVzFQZWhwcjQxTVo2Q2xfRURYWkw0TzliekhUaTdVSGcwdFE?oc=5",
-              "sentiment": 0.817,
-              "relevance": 0.927,
-              "event_type": "hack"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Airlangga cites manufacturing growth and trade surplus as economic outlook improves - Indonesia Business Post",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ3B3d0RHeU80aTBIa0JKNmpXcFdTVEYyLXh2aFdNZ3NRalV4eUNaSXlFM2dBVXV6LUdCbGtReFR5TFRmMzB0QmdTMnFoZVZQZ2xRangxSjVpSkJaT21JcTdxUG52WHhNRjNUTjl2dkRCckhEWWdPLTljWnRZT0NyTm1TSUpLNnFFMVVBdVpDdnBybXJnNVkwZnhZTUxLRHl2WWIzR1pQNC1lSEp0c0s5WGRwX0haMWZ2R1dWUmcxeFVESE02ZWlvZ1dwbmN6Z0lCeWU3NGxueHQ1dw?oc=5",
-              "sentiment": 0.66,
-              "relevance": 0.864,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "US Midterm 2026 Results: Democrats Win Congress as US Futures and BTC Whipsaw - BeInCrypto",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxSElmSjNxdHZIMm0xRVhLU1g2TEluWnBGMHhLMGlLMExJbmw1R2VKcnlzWjdkbldGcXM0WHp5LTkzSTJMXzJmMW5YdXJTdnFCZ2M5WEZ5a1JLOG5ZSWE4amc0VkhNSF82?oc=5",
-              "sentiment": 0.586,
-              "relevance": 0.834,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 117,
-            "zscore": 0.67,
             "spike": false
           }
         }
@@ -1442,8 +1442,8 @@
             }
           ],
           "coverage": {
-            "count": 43,
-            "zscore": -0.26,
+            "count": 42,
+            "zscore": -0.3,
             "spike": false
           }
         }
@@ -2166,7 +2166,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": -0.26,
+            "zscore": -0.27,
             "spike": false
           }
         }
@@ -2329,7 +2329,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 0.04,
+            "zscore": 0.05,
             "spike": false
           }
         },
@@ -2935,7 +2935,7 @@
           ],
           "coverage": {
             "count": 9,
-            "zscore": -0.02,
+            "zscore": 0.0,
             "spike": false
           }
         },
@@ -2974,7 +2974,7 @@
           ],
           "coverage": {
             "count": 11,
-            "zscore": 0.36,
+            "zscore": 0.38,
             "spike": false
           }
         },
@@ -3090,8 +3090,8 @@
             }
           ],
           "coverage": {
-            "count": 11,
-            "zscore": -0.06,
+            "count": 10,
+            "zscore": -0.22,
             "spike": false
           }
         },
@@ -3176,7 +3176,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.85,
+            "zscore": 0.81,
             "spike": false
           }
         },
@@ -3215,7 +3215,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.94,
+            "zscore": -0.93,
             "spike": false
           }
         },
@@ -3254,7 +3254,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.79,
+            "zscore": 0.75,
             "spike": false
           }
         },
@@ -3293,7 +3293,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.3,
+            "zscore": -1.28,
             "spike": false
           }
         },
@@ -3332,7 +3332,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.01,
+            "zscore": 0.0,
             "spike": false
           }
         },
@@ -5345,7 +5345,7 @@
           ],
           "coverage": {
             "count": 42,
-            "zscore": 1.22,
+            "zscore": 1.21,
             "spike": false
           }
         },
@@ -5423,7 +5423,7 @@
           ],
           "coverage": {
             "count": 59,
-            "zscore": 2.3,
+            "zscore": 2.28,
             "spike": false
           }
         },
@@ -6032,9 +6032,9 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-01",
-      "return_pct": 0.8,
-      "zscore": 0.68,
-      "max_abs_z_recent": 1.45,
+      "return_pct": 2.68,
+      "zscore": 1.5,
+      "max_abs_z_recent": 1.5,
       "recent_days": 10,
       "benchmark": "BTC",
       "days_since_last_major": 11
