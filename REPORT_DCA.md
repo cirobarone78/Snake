@@ -6,9 +6,9 @@ Motivo: è il più sotto peso rispetto al target.
 
 | # | Asset | Peso ora | Target | Scarto | Posizione nel range | Punteggio |
 |---|-------|----------|--------|--------|---------------------|-----------|
-| 1 | POL | 12.9% | 33.3% | +20.5 pp | 14% | 1.000 |
-| 2 | LINK | 40.8% | 33.3% | -7.5 pp | 26% | 0.500 |
-| 3 | SOL | 46.3% | 33.3% | -13.0 pp | 18% | 0.000 |
+| 1 | POL | 13.0% | 33.3% | +20.3 pp | 12% | 1.000 |
+| 2 | LINK | 40.0% | 33.3% | -6.6 pp | 21% | 0.500 |
+| 3 | SOL | 47.0% | 33.3% | -13.6 pp | 17% | 0.000 |
 
 ### Cosa dice la verifica storica
 
@@ -59,7 +59,7 @@ Layer 1 di smart contract; adozione DeFi finora modesta.
 Layer 1 recente, orientato a gaming e applicazioni ad alta frequenza.
 
 - **Cattura del valore**: chi mette in staking incassa le commissioni. Staking pagato dalle commissioni, ma meno della metà dell'offerta è circolante: gli sblocchi programmati sono il fattore dominante sul prezzo.
-- **Offerta**: sblocchi importanti ancora davanti — valutazione diluita 2.42 volte la capitalizzazione attuale.
+- **Offerta**: sblocchi importanti ancora davanti — valutazione diluita 2.40 volte la capitalizzazione attuale.
 - **Sviluppo**: repository non mappato: dato assente.
 - **Età**: almeno 3.1 anni.
 - ⚠️ Scheda incompleta: nota solo per l'80% dei criteri.
@@ -81,7 +81,7 @@ Rete di pagamenti e emissione di asset, focus rimesse e RWA.
 - **Cattura del valore**: serve per transare, ma non cattura ricavi. Commissioni bassissime e nessuna redistribuzione ai detentori. Una quota rilevante dell'offerta è controllata dalla fondazione.
 - **Offerta**: offerta con tetto massimo — valutazione diluita 1.41 volte la capitalizzazione attuale.
 - **Sviluppo**: repository non mappato: dato assente.
-- **Età**: almeno 11.7 anni.
+- **Età**: almeno 11.8 anni.
 - ⚠️ Scheda incompleta: nota solo per l'80% dei criteri.
 
 **XRP — XRP**
@@ -125,7 +125,7 @@ Nessun prodotto oltre i pagamenti base; nato come parodia.
 
 - capitalizzazione sotto la soglia: 27
 - stablecoin o token ancorato: 22
-- volume troppo basso rispetto alla capitalizzazione: 12
+- volume troppo basso rispetto alla capitalizzazione: 11
 - già in portafoglio: 6
 
 ## Limiti
