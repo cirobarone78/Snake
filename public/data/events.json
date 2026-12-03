@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:42:00+00:00",
+  "generated_at": "2026-12-03T12:48:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,12 +10,20 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": -7.53,
-          "zscore": -2.88,
+          "return_pct": -12.91,
+          "zscore": -5.2,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -7.53,
+          "market_return_pct": -12.91,
           "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin (BTC) Risks Falling to $40K as Anthropic’s Quantum Statement Fuels Fears - FXEmpire",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZUVjcnludFZSUHRJWndHZi1WOWV6WG5wSXdIdGZkZjVPYUhHaWxvaEU3b1FiZFNkZ2FEbUlyZFdKR1Z0cE9HajVGU3FlVWtQV3NsbGtSc3UtUVlyRjEzZVZBd2ZIMkJEQUFRS0pxaGxtelo0d1ZITy1JOVVxV1NZWG5aZm0ybEVIZ3JaN1BxaTkxNEFhNmZqTDVNcE9EVGsyak83VUVfVG1IUTNJaU9PX1BYTHJ1V29XRVhkcU9nTWh2bTJaS2c?oc=5",
+              "sentiment": -0.67,
+              "relevance": 0.868,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_macro",
               "title": "CBA Warns Australia Faces Recession Risk in 2027 - www.suaralandak.co.id",
@@ -31,19 +39,11 @@
               "sentiment": -0.649,
               "relevance": 0.859,
               "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFd2bFlDMmdxZUpldklSZHJ6OVVxei1hNk1Iclc5QmVDVGsyV0MxdDYyZ1BUWUFIUXY1UnFHdE5XbkpHM2tLTmxNR25zaFltS2hvRXNfSDhHalYtc2w5S09KVjEyZ29kX1ljMWRDZjNNVGxRVnNsMEVVZUhWa2VhcjFhbGtlbHgzcktNd25jVFh4eVk?oc=5",
-              "sentiment": -0.612,
-              "relevance": 0.845,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 39,
-            "zscore": -2.65,
+            "count": 86,
+            "zscore": -1.1,
             "spike": false
           }
         },
@@ -251,12 +251,20 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": -6.02,
-          "zscore": -1.54,
+          "return_pct": -8.5,
+          "zscore": -2.3,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -7.53,
+          "market_return_pct": -12.91,
           "events": [
+            {
+              "source": "googlenews_eth",
+              "title": "Binance’s He Yi says Bitcoin, Ethereum face no immediate quantum threat amid $100B crypto crash - Crypto News",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SVGJTM0MxdDg1d05jeWVsNTh3UFVGUXJZZEJUSjVMTkxHTlJzX3pYci1NdHRNNTJSZllQd1FhamhHa0E4bjMxcVI5d1IzcDE2bGNETnhXSnRrR0U0bXlXb1RNU1NvSWlOeldFYzdncExSVEpDWmd1dWR0TQ?oc=5",
+              "sentiment": -0.807,
+              "relevance": 0.923,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_eth",
               "title": "AI Mathematical Breakthrough Triggers Crypto Crisis: Ethereum Restructuring and Bitcoin's Dilemma - Moomoo",
@@ -272,19 +280,11 @@
               "sentiment": -0.649,
               "relevance": 0.859,
               "event_type": "macro"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "JPMorgan says inflation risks outweigh recession concerns next year, warns on Korea market's semiconductor concentration - 디지털투데이",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMnp4QU1qNExBY2s1Q0xyQ1hjUVVWV0FaNmxGUWRMRTV4NkxZdFR4cDFwZjgyXzVSX3lzbkcwbVF6RlN5NE9GZnQ2SnhicG1oYWNLcTRoNFlXRG5zVmtRdWpEUGU5dV9OeUFQZmphZk44eE9zZ2dtNUpCR2t6Vl8yRzR6TjhpemlCU255ZGRvVXc2eF9fdmhSTDJsT0lWQWpwY1N6QTlBakV0d1lWOE1EbXNUeXViWDJlakk3VW8tbU1TSFRhUlJuVFg3Y1JqdUh2QThPSlVlTUlXMTAydkFzdFlUXzJ6eUlrTzg4aw?oc=5",
-              "sentiment": -0.649,
-              "relevance": 0.859,
-              "event_type": "inflation"
             }
           ],
           "coverage": {
-            "count": 23,
-            "zscore": -2.6,
+            "count": 34,
+            "zscore": -2.06,
             "spike": false
           }
         },
@@ -492,11 +492,11 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": -6.62,
-          "zscore": -1.82,
+          "return_pct": -10.48,
+          "zscore": -3.03,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -7.53,
+          "market_return_pct": -12.91,
           "events": [
             {
               "source": "googlenews_macro",
@@ -524,8 +524,8 @@
             }
           ],
           "coverage": {
-            "count": 19,
-            "zscore": -1.91,
+            "count": 21,
+            "zscore": -1.78,
             "spike": false
           }
         },
@@ -603,7 +603,7 @@
           ],
           "coverage": {
             "count": 63,
-            "zscore": 1.0,
+            "zscore": 0.99,
             "spike": false
           }
         },
@@ -733,11 +733,11 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": -5.11,
-          "zscore": -1.38,
+          "return_pct": -6.0,
+          "zscore": -1.67,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -7.53,
+          "market_return_pct": -12.91,
           "events": [
             {
               "source": "googlenews_macro",
@@ -765,8 +765,8 @@
             }
           ],
           "coverage": {
-            "count": 4,
-            "zscore": -1.66,
+            "count": 8,
+            "zscore": -1.28,
             "spike": false
           }
         },
@@ -805,7 +805,7 @@
           ],
           "coverage": {
             "count": 32,
-            "zscore": 1.13,
+            "zscore": 1.14,
             "spike": false
           }
         },
@@ -974,11 +974,11 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": -4.57,
-          "zscore": -1.43,
+          "return_pct": -5.3,
+          "zscore": -1.69,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -7.53,
+          "market_return_pct": -12.91,
           "events": [
             {
               "source": "googlenews_macro",
@@ -1006,8 +1006,8 @@
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -0.6,
+            "count": 2,
+            "zscore": -0.46,
             "spike": false
           }
         },
@@ -1403,8 +1403,8 @@
             }
           ],
           "coverage": {
-            "count": 52,
-            "zscore": 0.4,
+            "count": 53,
+            "zscore": 0.44,
             "spike": false
           }
         },
@@ -1730,7 +1730,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 0.56,
+            "zscore": 0.55,
             "spike": false
           }
         },
@@ -2329,7 +2329,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 0.05,
+            "zscore": 0.04,
             "spike": false
           }
         },
@@ -3215,7 +3215,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.94,
+            "zscore": -0.95,
             "spike": false
           }
         },
@@ -3254,7 +3254,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.74,
+            "zscore": 0.75,
             "spike": false
           }
         },
@@ -3293,7 +3293,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.3,
+            "zscore": -1.32,
             "spike": false
           }
         },
@@ -3332,7 +3332,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": -0.01,
+            "zscore": 0.0,
             "spike": false
           }
         },
@@ -3813,8 +3813,8 @@
             }
           ],
           "coverage": {
-            "count": 6,
-            "zscore": -0.47,
+            "count": 7,
+            "zscore": -0.32,
             "spike": false
           }
         },
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 71,
-            "zscore": 0.25,
+            "count": 72,
+            "zscore": 0.28,
             "spike": false
           }
         },
@@ -5143,7 +5143,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.01,
+            "zscore": -0.02,
             "spike": false
           }
         },
@@ -6032,9 +6032,9 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-03",
-      "return_pct": -7.53,
-      "zscore": -2.88,
-      "max_abs_z_recent": 2.88,
+      "return_pct": -12.91,
+      "zscore": -5.2,
+      "max_abs_z_recent": 5.2,
       "recent_days": 10,
       "benchmark": "BTC",
       "days_since_last_major": 0
