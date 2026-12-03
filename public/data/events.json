@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:41:00+00:00",
+  "generated_at": "2026-12-03T18:44:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,12 +10,28 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": -8.19,
-          "zscore": -3.17,
+          "return_pct": -11.46,
+          "zscore": -4.57,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -8.19,
+          "market_return_pct": -11.46,
           "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "'No need to panic': CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles - The Block",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGRIVHVXMlBxeWFrOEJhSE1ncU1tTTVsNzdRUTAxMDZGdElaOEx3b1ZZLWlkdlgtWEYyM1J3Wm9Vb0I1dHBrdDNlNjZoYlZtVklJNGJIdEZqejlmU0RYQS0ybXlLbVhkdWhiRHRJeUNpSXVEUjJnTFRLSjJtZ2swNk1yM0RwQlM0UHk1M0RJV2tVdDEyd2YwczRUdlJLZGZjYTRVVXJ4ZEZiYXMwRWl4SDhxeWwtT3A1d21F?oc=5",
+              "sentiment": -0.84,
+              "relevance": 0.936,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin’s (BTC) Fear Gauge Hits Highest Level Since 2022 as Crypto Prices Crash - TipRanks",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXVCdFE1bTBWZnZ4aUJSWW42ZHJmb0prLXFRSUFOR2dET2FTY3FObFdHOXdIbzVsd3lJUjdfTmViV0dtTnJkdEh5VzdQNXF2WG5aRHBLN1lKbmNSSDZBbkluam0wMVd5bEoyYUwyYXZOR3dDUk13cVk4ZVEta09BYUNIaXoyWE5rZURqWXEzSlpUMjJTQ1Fpb3pteGd4VTFTQ3MwRnFSSEc5Zw?oc=5",
+              "sentiment": -0.71,
+              "relevance": 0.884,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_btc",
               "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ",
@@ -23,27 +39,11 @@
               "sentiment": -0.691,
               "relevance": 0.876,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Crashed Over an AI Warning That Never Said It Was Broken - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXVtSi1ZRkMxcElrTjg4SmFmUFNydS1tb1Z4dHBXdVpHSFVQRUhJeHlrMXZvQ1A2OTJXN0xTaHp5c3RNd3dVZEd2cS02V0tyaW93Vk0xSElDODUyN2V5VTlCUEtLVXltZVdrczRjWVVlbzJ4R2RYQVRtTC1qdFhDWXU1UU1qU3pPNTVuMnNCX29jd1RkTkYtNTI1cTM?oc=5",
-              "sentiment": -0.67,
-              "relevance": 0.868,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin (BTC) Risks Falling to $40K as Anthropic’s Quantum Statement Fuels Fears - FXEmpire",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZUVjcnludFZSUHRJWndHZi1WOWV6WG5wSXdIdGZkZjVPYUhHaWxvaEU3b1FiZFNkZ2FEbUlyZFdKR1Z0cE9HajVGU3FlVWtQV3NsbGtSc3UtUVlyRjEzZVZBd2ZIMkJEQUFRS0pxaGxtelo0d1ZITy1JOVVxV1NZWG5aZm0ybEVIZ3JaN1BxaTkxNEFhNmZqTDVNcE9EVGsyak83VUVfVG1IUTNJaU9PX1BYTHJ1V29XRVhkcU9nTWh2bTJaS2c?oc=5",
-              "sentiment": -0.67,
-              "relevance": 0.868,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 127,
-            "zscore": 0.26,
+            "count": 161,
+            "zscore": 1.39,
             "spike": false
           }
         },
@@ -492,11 +492,11 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": -4.31,
-          "zscore": -1.09,
+          "return_pct": -4.13,
+          "zscore": -1.04,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -8.19,
+          "market_return_pct": -11.46,
           "events": [
             {
               "source": "googlenews_macro",
@@ -524,8 +524,8 @@
             }
           ],
           "coverage": {
-            "count": 42,
-            "zscore": -0.42,
+            "count": 50,
+            "zscore": 0.09,
             "spike": false
           }
         },
@@ -973,6 +973,45 @@
       "universe": "crypto",
       "moves": [
         {
+          "date": "2026-12-03",
+          "return_pct": -8.05,
+          "zscore": -2.66,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -11.46,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "CBA Warns Australia Faces Recession Risk in 2027 - www.suaralandak.co.id",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sREd0SThsYXJMTklPNjhRRGI4b1pMWEtjTjRLS3JOVUFEY0NqOFBUb0pkcGZoRGZPQ0pTQ04ySFdKcFJNYlc4dnhCMXJEMWVzOVdYMVRtcXh4OGVYY0tvUmxzUGpPYjBiSnB6QzZLQQ?oc=5",
+              "sentiment": -0.649,
+              "relevance": 0.859,
+              "event_type": "macro"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "JPMorgan says inflation risks outweigh recession concerns next year, warns on Korea market's semiconductor concentration - 디지털투데이",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMnp4QU1qNExBY2s1Q0xyQ1hjUVVWV0FaNmxGUWRMRTV4NkxZdFR4cDFwZjgyXzVSX3lzbkcwbVF6RlN5NE9GZnQ2SnhicG1oYWNLcTRoNFlXRG5zVmtRdWpEUGU5dV9OeUFQZmphZk44eE9zZ2dtNUpCR2t6Vl8yRzR6TjhpemlCU255ZGRvVXc2eF9fdmhSTDJsT0lWQWpwY1N6QTlBakV0d1lWOE1EbXNUeXViWDJlakk3VW8tbU1TSFRhUlJuVFg3Y1JqdUh2QThPSlVlTUlXMTAydkFzdFlUXzJ6eUlrTzg4aw?oc=5",
+              "sentiment": -0.649,
+              "relevance": 0.859,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Gold Surges as Weak US Jobs Data Fuels Rally Ahead of Critical Fed Decision - Belaaz",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjlJU0tUWlYzSjlXN3ZqSlRQdGhFSjUzTGxLY2pEWGtxaUZreU1xVEZvUkVzelhkVF96LVdXcG0yUng2MzVlczRHREI0NmFhSjB1ZDhhYXgzXzZqQTFJM29MYkNMeFdjUmZYRXp6Y1d6dGV3OFVHTzYweVVtYkFPX2RlTUEtSjBoUHBZbFA4MFFUR0xPNWs3b1lFYnZLZDEx?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            }
+          ],
+          "coverage": {
+            "count": 6,
+            "zscore": 0.13,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-11-20",
           "return_pct": -4.81,
           "zscore": -1.24,
@@ -1164,45 +1203,6 @@
           "coverage": {
             "count": 11,
             "zscore": 1.82,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-03",
-          "return_pct": 5.12,
-          "zscore": 1.88,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": 0.87,
-          "events": [
-            {
-              "source": "googlenews_pol",
-              "title": "Polygon PoS Chain Tops 8.3 Billion Transactions as Polymarket Holds Over Half of DEFI TVL - Cryptonews.net",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yVW5BTE1oNkNsT3ZXLXk0ak5KakRvRkJiVXB1VWtlOF9iSWF4aVl3XzdOSllsR0ZFemtyeDd6WGNyd2owTVBrdHAxdlZ5dlh3OGl6R2prZjZOZw?oc=5",
-              "sentiment": 0.511,
-              "relevance": 0.804,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_pol",
-              "title": "Best Crypto to Buy in November 2026: Pepeto, Stellar and Polygon Compared - TechBullion",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaklYMGJ0Y2oyVS1Tb0FIeEpRSk1RWnNJUGxQYXpURVlrbjlJNnZHVDN5M3d3YkJZS3M5VmVRS0xwUHZhM283QWlOSEpTal9XQzF0aFlJTTdMazFNTUwyUjRjSkV3Z0o5UWtoZjdGbWR5VzliVnpHSmdPSkRKVk1GWnZqbEotcVFNZkRjVXRncmJwdGZGT2tVRTU4aUs?oc=5",
-              "sentiment": 0.637,
-              "relevance": 0.655,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Midterms 2026: Democrats Favored to Win as Trump Makes Final Appeal to Voters - Newsweek",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd0FLUnlHM3hzbnp5NTRIVm4waF9zcHJOSXJLcC1yYnNmN0xVTTJzbUxaS2gyZjBFeGpHZzMtdk1aOTJSOG0zRkh0LUdwdFBsYkJ4OTBBa0tCUVEyWURJU1dvWG1WQlJaRE9BaFhmcmVIYVpmUzlGaVFHR080cFJaTmFVRkpxQWU5Q0x6X3QtT3JLdDBl?oc=5",
-              "sentiment": 0.765,
-              "relevance": 0.544,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 1,
-            "zscore": -1.07,
             "spike": false
           }
         }
@@ -1472,24 +1472,24 @@
             },
             {
               "source": "googlenews_energy",
-              "title": "5 Oil and Gas Stocks That Crushed Third-Quarter Earnings Estimates - Crude Oil Prices Today | OilPrice.com",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSS12RDZhOWx3clExalhEQVFOZ2hvTW1WdHhObGV2WW8wTU9YWlVXZDUtVEVnVkVTeUFVb0dCOGdKMFNvOUw3SHcyNzBZQ2U3MzIydERIcTFLaDVqejR6OV80dlJvRHRwZmxuRzZLTjRxc0RiTGZpTkc0SS1IaVkzT1dzbmNROWotbmk2UVlySVM4WWdkT05pS2tGUDZ3eDNSUG93RnUtdERVSnk2TnfSAbMBQVVfeXFMTjNlQi02Q3c1dWlVLUFFcU1qRXoza1JDRDBPZ09hZjZlTUx2cU5nX3R6RWNmTTdYYkhaNHZoXzExS1RVT2hJLVhyNjNBZ1FkWWVjTFdlMjF3eGs4UXpPUXRtUHA4M2V2N0RfVGNxRTNOWEtXekxnNzV6dE90eVdXa3kzYlZBTDlBSlJMSnpzQXZzQkEzOXJyNDZrd0RpeGUzVEtjbUpaT24wMmVWT0hWMFQwMkE?oc=5",
-              "sentiment": -0.758,
-              "relevance": 0.703,
-              "event_type": "earnings"
-            },
-            {
-              "source": "googlenews_energy",
               "title": "Energy Stocks Slipped As Oil Prices Edged Lower - Finimize",
               "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVoxVkZDQml1UVFzYjk3T1J3eXRxTEFqVVMwYWFLWW5DdGpIcGJzNW01elNIM0p3WUJGMVNiMXprTC1uWG1pbDdlNk56TDl1b1g1dXppdzlXNlFXM1g4a2ZUQUVoZkFtZHc5UktROXpNRzdBV2ZCbkR2b3ZIekR3R19Hd1k?oc=5",
               "sentiment": -0.026,
               "relevance": 0.61,
               "event_type": "other"
+            },
+            {
+              "source": "googlenews_energy",
+              "title": "It’s not too late to add U.S. energy companies to your 401(k). They’ve been making out like bandits. - MarketWatch",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQkhhWnJ4MlA0NW1zc0JNd1ZOVW9JTFhQamVJWHpNSnBNcVBVdWEyZjhvdmFPcVZtdmt2VXhzOU1BRV9MVE1qRFFpUjg2R2dXY0V1MF9QempzOGs3MEhxUFFnNWJnTGNkcXFkXy01VEJYMXhfaG1KejR0WE84bUw1akp3Q1g1WXBkZmVaSWQwUUtlZGVhUlNua0xiY2Y2ZGJkMG1VR2NZbUdlNEFkWFItRUFGZWVOaWhnWkhyX04xelFKQ0ljQVJDQWN6SFd1cEFuQ2h3?oc=5",
+              "sentiment": 0.557,
+              "relevance": 0.6,
+              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 7,
-            "zscore": -0.59,
+            "count": 8,
+            "zscore": -0.43,
             "spike": false
           }
         },
@@ -1527,8 +1527,8 @@
             }
           ],
           "coverage": {
-            "count": 11,
-            "zscore": -0.34,
+            "count": 12,
+            "zscore": -0.19,
             "spike": false
           }
         },
@@ -1558,16 +1558,16 @@
             },
             {
               "source": "googlenews_energy",
-              "title": "Sector Update: Energy Stocks Fall Late Afternoon - Moomoo",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb1ZzcGNoOVBZWlhyY2cwNlBvVkxQQXpHaFBXenBpZ3VpTWxBRXhPYjk5cXRIZEZTelJGcHFDZWxvUk9kZnVuYS1fVmdUV1ZtcHM2X01BcTRlWGJpT0czb2M0Z3JqZUhBeXpBeHU3aVBJUndtWjgyWVdxRU9lU1FXdXVzeEtqRDJyOHJrcDRuX0NLSW8yOUE?oc=5",
-              "sentiment": 0.273,
+              "title": "The Best Energy Stocks to Buy - Morningstar",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJSURsczAwWlF1bW8yeUx4dDFRYTZhQlItUGRDLVBPWDRpNG1ObGhrVkpoLU41Qk9sMmtwWW95a0o3NGg4enlUTG1KYTlYSmt2eUJBaEdqMmdGbnpwUlZDQ3Zfb2ZqaHhw?oc=5",
+              "sentiment": 0.743,
               "relevance": 0.6,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 12,
-            "zscore": -0.22,
+            "count": 13,
+            "zscore": -0.08,
             "spike": false
           }
         },
@@ -2212,7 +2212,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": -0.22,
+            "zscore": -0.21,
             "spike": false
           }
         },
@@ -2251,7 +2251,7 @@
           ],
           "coverage": {
             "count": 16,
-            "zscore": 1.11,
+            "zscore": 1.12,
             "spike": false
           }
         },
@@ -2290,7 +2290,7 @@
           ],
           "coverage": {
             "count": 9,
-            "zscore": 0.6,
+            "zscore": 0.61,
             "spike": false
           }
         },
@@ -2329,7 +2329,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 0.04,
+            "zscore": 0.05,
             "spike": false
           }
         },
@@ -2368,7 +2368,7 @@
           ],
           "coverage": {
             "count": 17,
-            "zscore": 2.48,
+            "zscore": 2.49,
             "spike": false
           }
         },
@@ -2407,7 +2407,7 @@
           ],
           "coverage": {
             "count": 14,
-            "zscore": 1.74,
+            "zscore": 1.75,
             "spike": false
           }
         }
@@ -2453,7 +2453,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.19,
+            "zscore": -0.2,
             "spike": false
           }
         },
@@ -2492,7 +2492,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.14,
+            "zscore": 0.13,
             "spike": false
           }
         },
@@ -2504,6 +2504,14 @@
           "severity": "notable",
           "market_return_pct": -1.21,
           "events": [
+            {
+              "source": "googlenews_utilities",
+              "title": "7 Best Natural Gas Stocks and Funds to Buy | Investing - US News Money",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ2lIWHIwUEVGUi1KQS1yNUlBcmR0VE81MFJfTTN1eDFLVjdCVmNRU2swQmdRZzdiVTNTNEdLc01YUmpOSk9EOFBjcFJaZTNON2F2bnNyZ0xOcHN5YVJGQ1JWU0ZNV2JSeUY2TVVjTFZXX3FVRldXSk9HVUdKRXFZVnZUWQ?oc=5",
+              "sentiment": 0.772,
+              "relevance": 0.709,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_utilities",
               "title": "How to Invest in AI: A Strategic Guide to Stock Sectors and ETFs - Morningstar",
@@ -2519,19 +2527,11 @@
               "sentiment": 0.0,
               "relevance": 0.6,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_utilities",
-              "title": "Analysts’ Opinions Are Mixed on These Utilities Stocks: Southern Co (SO) and Edison International (EIX) - The Globe and Mail",
-              "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPTnQxOWVDY1ZTWGFBRHBNdV9OOHZXWDktaWRkRl8xUGdkRjk5TVVNUWhhY3MzMENzSmNIaDNYM1hnenI5cHZkbDIyaktFMi1YMUxHdkdKejgyZVlEUTlKN3NZWWNTcnpTNENuY0hQcW9SWUJjNEVqQ3dyYXFVekFFVzBGQm1BZlJXdEo5TzdhRzBXVUtRdHg4Q2E3MmlLY0dKMkJxWUdJYjBlMkxtN1NjNEJxb1hiVzQ4TnR6S29fZThHVWwzVjZITzBqMUJIZXNrVGxpT1FBdjM0RlVvNUZSOTRiV09CQklMN3lrN0NpR1dITm9pYXk2Z2FXX1dPU3hnTHdWbXFjeTFzSldoQmNRcg?oc=5",
-              "sentiment": 0.0,
-              "relevance": 0.6,
-              "event_type": "other"
             }
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.32,
+            "zscore": -0.33,
             "spike": false
           }
         },
@@ -3176,7 +3176,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.82,
+            "zscore": 0.77,
             "spike": false
           }
         },
@@ -3215,7 +3215,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.93,
+            "zscore": -0.94,
             "spike": false
           }
         },
@@ -3254,7 +3254,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.76,
+            "zscore": 0.71,
             "spike": false
           }
         },
@@ -3332,7 +3332,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.01,
+            "zscore": -0.01,
             "spike": false
           }
         },
@@ -3371,7 +3371,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.98,
+            "zscore": -0.99,
             "spike": false
           }
         }
@@ -3417,7 +3417,7 @@
           ],
           "coverage": {
             "count": 9,
-            "zscore": 0.92,
+            "zscore": 0.93,
             "spike": false
           }
         },
@@ -3456,7 +3456,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 0.26,
+            "zscore": 0.27,
             "spike": false
           }
         },
@@ -3495,7 +3495,7 @@
           ],
           "coverage": {
             "count": 9,
-            "zscore": 0.8,
+            "zscore": 0.81,
             "spike": false
           }
         },
@@ -3534,7 +3534,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.69,
+            "zscore": -0.68,
             "spike": false
           }
         },
@@ -3937,8 +3937,8 @@
             }
           ],
           "coverage": {
-            "count": 61,
-            "zscore": -0.06,
+            "count": 62,
+            "zscore": -0.02,
             "spike": false
           }
         },
@@ -4140,7 +4140,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -0.99,
+            "zscore": -1.0,
             "spike": false
           }
         },
@@ -4179,7 +4179,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": 0.3,
+            "zscore": 0.33,
             "spike": false
           }
         },
@@ -4191,14 +4191,6 @@
           "severity": "major",
           "market_return_pct": 4.73,
           "events": [
-            {
-              "source": "googlenews_uranium",
-              "title": "Best Nuclear Energy Stocks to Buy for November 2026 - Zacks Investment Research",
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nZmN2NGstZnJNbDd3Mll5NDVlTnZXelJJOXh6WEh6TTJ2UHE4NElWYklmMXp5WDZIRUI4cXdoOWtzTVFfa0Jsb0pGQjF6REZ2ZDJIMTVMUVZiQ0owSmRCWjZTNGsxUWNyM2F2Y1lzSWV4Q09zaURHUjBB?oc=5",
-              "sentiment": 0.743,
-              "relevance": 0.897,
-              "event_type": "other"
-            },
             {
               "source": "googlenews_macro",
               "title": "Wall Street Sees Buying Opportunities for the Brave - Bloomberg.com",
@@ -4214,11 +4206,19 @@
               "sentiment": 0.691,
               "relevance": 0.876,
               "event_type": "fed"
+            },
+            {
+              "source": "googlenews_uranium",
+              "title": "Cameco vs. Denison: Which Uranium Stock Offers Better Opportunity Today? - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbDBJbEhzRE96RExpWWdaM3ZqN21VazFsbl9QSVhwMDlYd3NWcm1LVGlIWXRtOGxGdU9sb1loU3dCZHBwbjMxbEQxTDExTFlaNVpBYmhBODdNUWxiWUt6cXhVRXBfYVowdEZXdklyOXNMQVVBTnNJOHpqeEdaZHhOM1hlSnhnQlJJTmxGaEJsNF82OUxqeGpCLUJUbFdTd1NCSjJUcmVNczBwRzlTb3NfRDd3dl93QTdiTWUzSkFqSElBMDQ?oc=5",
+              "sentiment": 0.691,
+              "relevance": 0.876,
+              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 7,
-            "zscore": 2.35,
+            "count": 6,
+            "zscore": 1.86,
             "spike": false
           }
         },
@@ -4621,8 +4621,8 @@
             }
           ],
           "coverage": {
-            "count": 32,
-            "zscore": 0.49,
+            "count": 31,
+            "zscore": 0.42,
             "spike": false
           }
         },
@@ -4661,7 +4661,7 @@
           ],
           "coverage": {
             "count": 35,
-            "zscore": 0.87,
+            "zscore": 0.88,
             "spike": false
           }
         },
@@ -4700,7 +4700,7 @@
           ],
           "coverage": {
             "count": 58,
-            "zscore": 3.56,
+            "zscore": 3.59,
             "spike": true
           }
         },
@@ -4738,8 +4738,8 @@
             }
           ],
           "coverage": {
-            "count": 36,
-            "zscore": 1.18,
+            "count": 35,
+            "zscore": 1.09,
             "spike": false
           }
         },
@@ -4777,8 +4777,8 @@
             }
           ],
           "coverage": {
-            "count": 32,
-            "zscore": 0.84,
+            "count": 31,
+            "zscore": 0.74,
             "spike": false
           }
         },
@@ -4902,7 +4902,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.38,
+            "zscore": 0.36,
             "spike": false
           }
         },
@@ -4941,7 +4941,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.4,
+            "zscore": -1.37,
             "spike": false
           }
         },
@@ -5312,11 +5312,11 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": 8.57,
-          "zscore": 3.11,
+          "return_pct": 8.81,
+          "zscore": 3.2,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": -0.37,
+          "market_return_pct": -0.07,
           "events": [
             {
               "source": "googlenews_cyber",
@@ -5336,17 +5336,17 @@
             },
             {
               "source": "googlenews_cyber",
-              "title": "Can IBM Expand Enterprise Security With Its Post-Quantum Technologies? - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeDNQS3FMRmN3cWIwZEJQZkxuS05GdTdkck5Lc3RYQXNBNnh3ZGp6WE1TR0hQOHVic2RtSnZGcHVuTDU1TnpSY1dWZlpHZWlZR0Q0WE4ySHM2NVZWakN2TktPQTFsbVpVVGZCNU9HNHpnTFZTbmZXdW5mU0l6NExoNFEwbGdLcjVyRDAtaVc4emh6S0hSaFp0N3p5bTcxOXFM?oc=5",
-              "sentiment": 0.572,
-              "relevance": 0.829,
+              "title": "Best Cybersecurity Stocks To Watch Today - December 3rd - MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3hZdXRpQm1TbWhWVUJRY0txN1NxMHFRYVRuMnhzRi00cUduTmNuaVhUSEtjTnZBQk5YVmxtRHRFa0FtWlFBdVQyV21BSEszQjV4OXNyN1lBWXRSRFp1UllBTXhJcEFRRHdnV0xqaXRmVERLOUFCTmsxd2xoUUhaMlRVZGF3NndZNTk2NWFsU3F6VFo1eW0yYlNRLWhVbnNHLTZ0SldCWmhVNW5zNWNhcEtR?oc=5",
+              "sentiment": 0.637,
+              "relevance": 0.855,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 59,
-            "zscore": 1.98,
-            "spike": false
+            "count": 97,
+            "zscore": 3.94,
+            "spike": true
           }
         },
         {
@@ -5384,7 +5384,7 @@
           ],
           "coverage": {
             "count": 46,
-            "zscore": 1.41,
+            "zscore": 1.42,
             "spike": false
           }
         },
@@ -5462,7 +5462,7 @@
           ],
           "coverage": {
             "count": 60,
-            "zscore": 2.33,
+            "zscore": 2.34,
             "spike": false
           }
         },
@@ -5500,8 +5500,8 @@
             }
           ],
           "coverage": {
-            "count": 26,
-            "zscore": 0.3,
+            "count": 25,
+            "zscore": 0.25,
             "spike": false
           }
         },
@@ -5794,12 +5794,20 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": 3.23,
-          "zscore": 0.88,
+          "return_pct": 2.78,
+          "zscore": 0.77,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": -0.37,
+          "market_return_pct": -0.07,
           "events": [
+            {
+              "source": "googlenews_gold_miners",
+              "title": "White Gold Stock Advances as Yukon Gold Resource Expansion and Exploration Prospects Support Growth Optimism - kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjlnQURCQmxIai1iQ29HdS05UEhPTEdLby04d0pJQ285WmZVTFd0bXJFam9BZjdLYzJUR1hUTTFfRkpydDYwZ0pkVDFlQTFadlFwNnhpaE5RdTFzN1RDQ2lYYVJzNnpDdjFQaVF5QWV5NDIwRTVXSVphdlVETjJYbFhURDVvakJKOUxtNVlma0l3YmRwc2NncEpFR0VxaXZoM0hVeVR5VGdFZGtwMDExN0h0QkZrdlo0ckRpT284TFUyd2RtdFRHOGdXeVVOTVJoTUluX1NB?oc=5",
+              "sentiment": 0.898,
+              "relevance": 0.959,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_gold_miners",
               "title": "Benz Mining Stock Advances as Gold Exploration Progress Strengthens Resource Growth Potential - kalkine.ca",
@@ -5815,19 +5823,11 @@
               "sentiment": 0.813,
               "relevance": 0.925,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_gold_miners",
-              "title": "Omai Gold Mines Stock Rallies as Resource Expansion and Project Development Strengthen Growth Optimism - kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONTJzSG9rMkJTUDNoWkt0Zk45SDZKOUNMaXR6dUVuNkFpYzFMWmVjSUwyRG9rUHVOQXFIS0lFcFpNWnF2ZUF6YllmUTFzRkk3WWx2NW0zY1k0cWxJbWtVazlxcmpYUUZXRmhlSmQ0ODYxcEk5dlJ6aWpDQUROWUFKUHdSTXRQN2Fvak90bTlpNkQ4cGVnejdSaERCZU40LTZKU3d5cVJCT2lDMDBEMmVzOFVyVWtSNWJZV2NsTTdTVzVOX2o3N2pyMlU5aDFkQQ?oc=5",
-              "sentiment": 0.813,
-              "relevance": 0.925,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 37,
-            "zscore": 0.19,
+            "count": 44,
+            "zscore": 0.59,
             "spike": false
           }
         },
@@ -5866,7 +5866,7 @@
           ],
           "coverage": {
             "count": 56,
-            "zscore": 1.57,
+            "zscore": 1.56,
             "spike": false
           }
         },
@@ -5944,7 +5944,7 @@
           ],
           "coverage": {
             "count": 50,
-            "zscore": 1.4,
+            "zscore": 1.39,
             "spike": false
           }
         },
@@ -5982,8 +5982,8 @@
             }
           ],
           "coverage": {
-            "count": 31,
-            "zscore": 0.12,
+            "count": 32,
+            "zscore": 0.18,
             "spike": false
           }
         },
@@ -6032,17 +6032,17 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-03",
-      "return_pct": -8.19,
-      "zscore": -3.17,
-      "max_abs_z_recent": 3.17,
+      "return_pct": -11.46,
+      "zscore": -4.57,
+      "max_abs_z_recent": 4.57,
       "recent_days": 10,
       "benchmark": "BTC",
       "days_since_last_major": 0
     },
     "equity": {
       "date": "2026-12-03",
-      "return_pct": -0.37,
-      "zscore": -0.15,
+      "return_pct": -0.07,
+      "zscore": 0.03,
       "max_abs_z_recent": 3.73,
       "recent_days": 10,
       "benchmark": "SPX",
