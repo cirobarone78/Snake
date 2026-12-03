@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:44:00+00:00",
+  "generated_at": "2026-12-03T21:37:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,11 +10,11 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": -11.46,
-          "zscore": -4.57,
+          "return_pct": -8.59,
+          "zscore": -3.34,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -11.46,
+          "market_return_pct": -8.59,
           "events": [
             {
               "source": "googlenews_btc",
@@ -42,8 +42,8 @@
             }
           ],
           "coverage": {
-            "count": 161,
-            "zscore": 1.39,
+            "count": 180,
+            "zscore": 2.02,
             "spike": false
           }
         },
@@ -491,45 +491,6 @@
       "universe": "crypto",
       "moves": [
         {
-          "date": "2026-12-03",
-          "return_pct": -4.13,
-          "zscore": -1.04,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -11.46,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "CBA Warns Australia Faces Recession Risk in 2027 - www.suaralandak.co.id",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sREd0SThsYXJMTklPNjhRRGI4b1pMWEtjTjRLS3JOVUFEY0NqOFBUb0pkcGZoRGZPQ0pTQ04ySFdKcFJNYlc4dnhCMXJEMWVzOVdYMVRtcXh4OGVYY0tvUmxzUGpPYjBiSnB6QzZLQQ?oc=5",
-              "sentiment": -0.649,
-              "relevance": 0.859,
-              "event_type": "macro"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "JPMorgan says inflation risks outweigh recession concerns next year, warns on Korea market's semiconductor concentration - 디지털투데이",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMnp4QU1qNExBY2s1Q0xyQ1hjUVVWV0FaNmxGUWRMRTV4NkxZdFR4cDFwZjgyXzVSX3lzbkcwbVF6RlN5NE9GZnQ2SnhicG1oYWNLcTRoNFlXRG5zVmtRdWpEUGU5dV9OeUFQZmphZk44eE9zZ2dtNUpCR2t6Vl8yRzR6TjhpemlCU255ZGRvVXc2eF9fdmhSTDJsT0lWQWpwY1N6QTlBakV0d1lWOE1EbXNUeXViWDJlakk3VW8tbU1TSFRhUlJuVFg3Y1JqdUh2QThPSlVlTUlXMTAydkFzdFlUXzJ6eUlrTzg4aw?oc=5",
-              "sentiment": -0.649,
-              "relevance": 0.859,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Gold Surges as Weak US Jobs Data Fuels Rally Ahead of Critical Fed Decision - Belaaz",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjlJU0tUWlYzSjlXN3ZqSlRQdGhFSjUzTGxLY2pEWGtxaUZreU1xVEZvUkVzelhkVF96LVdXcG0yUng2MzVlczRHREI0NmFhSjB1ZDhhYXgzXzZqQTFJM29MYkNMeFdjUmZYRXp6Y1d6dGV3OFVHTzYweVVtYkFPX2RlTUEtSjBoUHBZbFA4MFFUR0xPNWs3b1lFYnZLZDEx?oc=5",
-              "sentiment": -0.637,
-              "relevance": 0.855,
-              "event_type": "fed"
-            }
-          ],
-          "coverage": {
-            "count": 50,
-            "zscore": 0.09,
-            "spike": false
-          }
-        },
-        {
           "date": "2026-11-20",
           "return_pct": -5.91,
           "zscore": -1.55,
@@ -721,6 +682,45 @@
           "coverage": {
             "count": 62,
             "zscore": 1.03,
+            "spike": false
+          }
+        },
+        {
+          "date": "2026-11-05",
+          "return_pct": -6.64,
+          "zscore": -2.64,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -5.55,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "The Federal Reserve's Initial November Inflation Forecast Has Arrived, and Things Are Getting Downright Ugly for Wall Street - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNERhRGl3WEg0VVdfNTJiRG5fS0RJRmVWOS1zVm4yYWJFb3RlaFlqSW5LN2xfV0cwdVZkbGI2d2gxcWJGV1JKdTZkY2hxTTJDOFhpZVZvRGM2Q3hFSEpCR2hvRFZudG1vMlNrMDVpUDF0Y0FqMms0R0hCeFFpNjltQ1ctRXBDTnJ6NFVjXzU0dEhyZ203bjA4ZUlvWDNTODRRVWRFT0NWdzhwRGR1NlljNnhRQUkwNDVsQXMtcUM5dHgwMFVMLXlLNlZ2b2dmVm05elJIeA?oc=5",
+              "sentiment": -0.735,
+              "relevance": 0.894,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "JPMorgan warns Fed Chair Kevin Warsh his job could be in jeopardy - Rolling Out",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2V2o0NUxFaGZjYjNIUG5WVlB2R1d5TEVtNXAwdjVUZG1PYWU2V0ZodFJrZjFudjV0MEhKMjBaZ0NvelAyNmFidDRDUzNzUnJKbjJ3YWNrZ2psMFIzaWJ2N1hMNmhGNEl0X2t3eHViTU9jeFk?oc=5",
+              "sentiment": -0.542,
+              "relevance": 0.817,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "The Federal Reserve's Initial November Inflation Forecast Has Arrived, and Things Are Getting Downright Ugly for Wall Street - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFVfQVktUmNubUdnTm5YYWNwa2s4ZzRLSWxpYnZDRDJIaklIQmdFUnNnX2tOQ2plOXlXeG9BcTVpQkw5dXJrdEQ5VEJWMy0wT0h1dF9HTkdmcUdOY1RsbEd5b19waDdacG13RnRWTmtNYk9pdWFOOGZTWGhmUzJ0Y1RVWUlucE5od2xRcDB0dWFBeVN0dV9ucHlrMmh4Y1ZwV3RwUy04RHBpdmda?oc=5",
+              "sentiment": -0.511,
+              "relevance": 0.804,
+              "event_type": "inflation"
+            }
+          ],
+          "coverage": {
+            "count": 69,
+            "zscore": 1.82,
             "spike": false
           }
         }
@@ -974,11 +974,11 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": -8.05,
-          "zscore": -2.66,
+          "return_pct": -7.94,
+          "zscore": -2.62,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -11.46,
+          "market_return_pct": -8.59,
           "events": [
             {
               "source": "googlenews_macro",
@@ -1006,8 +1006,8 @@
             }
           ],
           "coverage": {
-            "count": 6,
-            "zscore": 0.13,
+            "count": 8,
+            "zscore": 0.41,
             "spike": false
           }
         },
@@ -1045,8 +1045,8 @@
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": -0.41,
+            "count": 4,
+            "zscore": -0.26,
             "spike": false
           }
         },
@@ -1085,7 +1085,7 @@
           ],
           "coverage": {
             "count": 2,
-            "zscore": -0.58,
+            "zscore": -0.57,
             "spike": false
           }
         },
@@ -1124,7 +1124,7 @@
           ],
           "coverage": {
             "count": 2,
-            "zscore": -0.67,
+            "zscore": -0.66,
             "spike": false
           }
         },
@@ -1163,7 +1163,7 @@
           ],
           "coverage": {
             "count": 2,
-            "zscore": -0.71,
+            "zscore": -0.7,
             "spike": false
           }
         },
@@ -1201,8 +1201,8 @@
             }
           ],
           "coverage": {
-            "count": 11,
-            "zscore": 1.82,
+            "count": 10,
+            "zscore": 1.52,
             "spike": false
           }
         }
@@ -2329,7 +2329,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 0.05,
+            "zscore": 0.04,
             "spike": false
           }
         },
@@ -2935,7 +2935,7 @@
           ],
           "coverage": {
             "count": 9,
-            "zscore": 0.01,
+            "zscore": 0.0,
             "spike": false
           }
         },
@@ -2973,8 +2973,8 @@
             }
           ],
           "coverage": {
-            "count": 10,
-            "zscore": 0.15,
+            "count": 11,
+            "zscore": 0.38,
             "spike": false
           }
         },
@@ -3176,7 +3176,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.77,
+            "zscore": 0.8,
             "spike": false
           }
         },
@@ -3215,7 +3215,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.94,
+            "zscore": -0.95,
             "spike": false
           }
         },
@@ -3254,7 +3254,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.71,
+            "zscore": 0.75,
             "spike": false
           }
         },
@@ -3293,7 +3293,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.3,
+            "zscore": -1.32,
             "spike": false
           }
         },
@@ -3332,7 +3332,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": -0.01,
+            "zscore": 0.0,
             "spike": false
           }
         },
@@ -3865,6 +3865,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-12-03",
+          "return_pct": 3.02,
+          "zscore": 0.68,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": 0.06,
+          "events": [
+            {
+              "source": "googlenews_semis",
+              "title": "South Korea's KOSPI Surges 17%, but Retail Investors Sell 11.5 Trillion Won While Foreigners Buy 6 Trillion Won in Semiconductors - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSYktDRzlBWTJwRFk4dG1POVF3NDVtNFV1RlF3cngyaTBUUGd5b25MVlVOYWhSWi1GZHhaZm5GVTkyR3FxRHZvQ0tJWERBbl92OWNlZmxVOVhDcWZjSTQyQlY3RDBSLTluV1BFUWwxOFJGMGxjZVE?oc=5",
+              "sentiment": 0.902,
+              "relevance": 0.961,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_semis",
+              "title": "TSMC Stalls? No Problem: PCB and Passive Component Stocks Step In to Prop Up Taiwan Market, Index Turns Positive and Rises Over 200 Points - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42b3ZKRElXR09LUXNUMm9BOUJWRVFSMlZzaEo5cHY2aHY1Sm9YS0pCeTEta1dlZGRWdWRqQlgtMHMyRzB2djFCX3lYWGloRV9zMmJSRnJxc0ZVMFZ2ZnY5MFpfQ0podTN0cHlhVjRqVGl5UnU5Vnc?oc=5",
+              "sentiment": 0.769,
+              "relevance": 0.908,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_semis",
+              "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3dQVFR4WWFMeGp0M2JfVFVfdzduUTFIMjBUZFVTLUVrdkgzQV85MzNDWmYyS2N2YkRPUk5zWmNFVmpIUmtETG1CbERORm1kZnF6WTBRUDZDRS11ajY5cVd2bTE4VWZtS3NjNC1vSEJ5aUJTMG5STlZqOVNDX1ljcXpUam5YQjR3MmRKUTVfSjZkc1ZmNTJoUjFiamh6dFdUclNXQkhzM21tbzhMMDkwVWhwbw?oc=5",
+              "sentiment": 0.599,
+              "relevance": 0.84,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 60,
+            "zscore": -0.1,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-02",
           "return_pct": -2.51,
           "zscore": -0.41,
@@ -4056,45 +4095,6 @@
           "coverage": {
             "count": 94,
             "zscore": 1.14,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-20",
-          "return_pct": -10.6,
-          "zscore": -2.75,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": -3.7,
-          "events": [
-            {
-              "source": "googlenews_semis",
-              "title": "SoftBank suffers worst day in over two years as AI sell-off hits Asian tech stocks - CNBC",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0Z3OWtzZHlQVU5iZEZqYV91VG00Vnd6M2J3dk12bUhiSmNRN21Vc3Z3Q3YyVjZLRDZjZmF4d0t3QWJDNTJzX0VfNzh6QmhueTIyUndyRkRkdWFpclpEcmVsVFpMTjRHeml3UEtQSklzcy12VVRlQ1F6WjcyNEh1UVN3b190d28zY2fSAY8BQVVfeXFMT3pEcUJ3Qmgwb3NFM3BNd1p2Rk5DYmZSaHVZcUxMeWFJZW9DQldzTXlaOHdBQ3Y4ZHhRbWVEZ0xwSVJnT1hOSWhJc0FOXzVvS3JsTWxibE9zc0xTRXlFcThPWkZHb1Fvd2pvNXM4eEtSejFMcm9oYWZXbUFzTWxEaE11ZzlCaWNYRktQUTAyLWM?oc=5",
-              "sentiment": -0.802,
-              "relevance": 0.921,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_semis",
-              "title": "TSMC Stock Slides As Taiwan Market Suffers Worst Week Since 1990: What's Going On? - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQVhxWWp0SU9TOVVGLWQ1azhrbXlnVng0QjBUNzhXS3J1Q1FSU3F4dG1ZYzlzaW0xa3I4M3FoNzVsazV4TTNCRHNOb3BNUHQxVjRRZ011a3licEdIZmdsLUdVVGVJdjZWdlp5X251Q1VhdnZETmFYa3BURGtjenZiX0dqZVZFUkREd29XNkNiM1RuR3l2Y1Q5VE9JRzZ3NEdDY1cxLWRQQlJtTFlzdjk2NzZicThkeFIydzduVjlWUXhKdXNRZkFXbHdUc2pyVnpaaTVMOWR1SQ?oc=5",
-              "sentiment": -0.802,
-              "relevance": 0.921,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_semis",
-              "title": "Stock Market Midday, Nov. 20: Nasdaq Plunges Nearly 3% as AMD and Micron Lead a Brutal Semiconductor Sell-Off - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQTI2OU91ajVQOVJDTGFqbVdseVZrcmIySkoxU0tqTm9BbjFqQmVMWXBNT0VScjFpUmJiTFJtSDl4SmhXQi1VTThGa2hsWi1VTHlGWk1kVXVEMWlrTFBTMlQ3Vk5VTWtLa18yME93NFFhcC1mZFNzZl9mXzVIOUpkcTVjcDlMWkdwSXhETzVVVUpxMk1MYm1wT01mcmpsQXJ0aGRYRTFwVnRzTk02dkx2amFFWjNteG45NTFMeXFJZjU3MjMyLXU5ZUQtOWMtS0VkbENnMkJFME9NS1JlRG1yczN4Q1Y4REM1MzZFYUtZcExOcTVqQk1Ga3BR?oc=5",
-              "sentiment": -0.791,
-              "relevance": 0.916,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 101,
-            "zscore": 1.43,
             "spike": false
           }
         }
@@ -5312,11 +5312,11 @@
       "moves": [
         {
           "date": "2026-12-03",
-          "return_pct": 8.81,
-          "zscore": 3.2,
+          "return_pct": 8.33,
+          "zscore": 3.03,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": -0.07,
+          "market_return_pct": 0.06,
           "events": [
             {
               "source": "googlenews_cyber",
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 97,
-            "zscore": 3.94,
+            "count": 117,
+            "zscore": 4.97,
             "spike": true
           }
         },
@@ -5793,45 +5793,6 @@
       "universe": "equity",
       "moves": [
         {
-          "date": "2026-12-03",
-          "return_pct": 2.78,
-          "zscore": 0.77,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": -0.07,
-          "events": [
-            {
-              "source": "googlenews_gold_miners",
-              "title": "White Gold Stock Advances as Yukon Gold Resource Expansion and Exploration Prospects Support Growth Optimism - kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjlnQURCQmxIai1iQ29HdS05UEhPTEdLby04d0pJQ285WmZVTFd0bXJFam9BZjdLYzJUR1hUTTFfRkpydDYwZ0pkVDFlQTFadlFwNnhpaE5RdTFzN1RDQ2lYYVJzNnpDdjFQaVF5QWV5NDIwRTVXSVphdlVETjJYbFhURDVvakJKOUxtNVlma0l3YmRwc2NncEpFR0VxaXZoM0hVeVR5VGdFZGtwMDExN0h0QkZrdlo0ckRpT284TFUyd2RtdFRHOGdXeVVOTVJoTUluX1NB?oc=5",
-              "sentiment": 0.898,
-              "relevance": 0.959,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_gold_miners",
-              "title": "Benz Mining Stock Advances as Gold Exploration Progress Strengthens Resource Growth Potential - kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN2FCTHhZQzVyTWduam9LeTBXWGhZTlJ3Y1R2RUNmUkx3RVA2a0VYYTFYN3JjLWNZYnpZTUY5SXg2QXZJNGhwTFloMTVFYmJFd1JuNURhUjNTSHRzYWt2RzVmU2VNSlY3bUZ5SG1UYkZ5TEYzNTJHdWwyZjRSeUNITmhOQTZoN1ZJaGxsWERVSG5CNU1Hc2l1eVVhcUdCRVNVcUttbzFqLUtDS0dFM000NWl3Z2JXUkNJUUhJN2tGMFJvdw?oc=5",
-              "sentiment": 0.852,
-              "relevance": 0.941,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_gold_miners",
-              "title": "Alphamin Resources Stock Gains Momentum as Tin Production and Strategic Mining Assets Support Growth Outlook - kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc2xObm1RbUNJSGJUdTNHZVlhWHkxejhFaFg1a2E4RHZzalU4bFhzR0hFSWJTOU9XQ2NRaXQtaFlGUnQzVGx6ZC16SFpLX2lYY0NwbzZLUEo5eEdBU3NlQTBsdUR3X09WWkxSUWlhNzN6WjJSdzRkdUJNQS1hbmtna3RBa2g4NW0xYUp0dFQyTUlmM1F0VjNFVFFoUm45dTJQcUlIQ0toVVpLdVFKYnlQczRFOFhldFl3TDg0ZzlOYWJiSVdnR1ZkZl93bEFnMFZySTU4QTRR?oc=5",
-              "sentiment": 0.813,
-              "relevance": 0.925,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 44,
-            "zscore": 0.59,
-            "spike": false
-          }
-        },
-        {
           "date": "2026-11-27",
           "return_pct": 7.16,
           "zscore": 2.02,
@@ -6025,6 +5986,45 @@
             "zscore": 1.32,
             "spike": false
           }
+        },
+        {
+          "date": "2026-11-18",
+          "return_pct": -5.97,
+          "zscore": -1.73,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": -0.23,
+          "events": [
+            {
+              "source": "googlenews_gold_miners",
+              "title": "Gold Stocks, Silver, Copper, Platinum Pounded To Lows After This 'Shock' - Investor's Business Daily",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2N0dWd3c0ktTW1VazVfNElNSU5OY1dMd2RSa0tXbDBodGlWeWdRUFRia0NtOVRzbXBFWXZUSzFodFVqWWd4N2tPbGRBVHlXOHRQbnZkQ3pkUjhKMGM3TDFvaGpFaXNsNC1rYldHTDRIb3o4OTdzMV9kUU9ZTEpObWpfTERHWF91WmRYU0QxbV8tdkNMTDZxdE5n?oc=5",
+              "sentiment": -0.527,
+              "relevance": 0.811,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_gold_miners",
+              "title": "Top Gold Stocks in Focus as Bullion Slides to a One-Year Low on Rate Hike Worries - Kalkine Media",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1otREtJVjA2QkUtVzNaMW5RQTd3MEh4RVJvNEtuVjdjMmp0TVFkR3B2OUNPS1N0MjJGeGNuZl9ydGNsMUJ6TkFjZzVUUThoSFlhQ2IwT1Z3WUJiTDJNSmFzMDBCWlVTdnBQTlB5clBXQ2dLM0VURU80N1VmdmhCRlU0cGhXdlBMU1AtMHFGbW5sWXc0NkN5d0lVY0dYNjlDY0lFYk5IVWo2OU4yMDk1RVNrYmlOejFETllacExB?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_gold_miners",
+              "title": "Gold's losing streak puts these 10 mining stocks on the oversold watchlist - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM1JZT09JZDVXSnpxSUFzR1BVT1ZxR2VYQV83UWo0RzJNN3g1V2padS1kTlFsaG9GNFJJeG1JYTZfYW1oSWxSZ1JwbmRFYkZ0R3lBX3pXMVlMc2VEOVZXemhGbEFvdUhWVWFHZEI2RV8wZ1hXMTM0TzlucHlBYnEtclJkeTBkRlhJblJqRjAtTFVJdUp1Q0FLUUxmYUE1OGs1YlJUR1dfNUtfQWxLbXpoS1V3QU9ZVDlLQzJMVS1YM20ydE9sY1k2TEpJaTZpdU1TVUtF?oc=5",
+              "sentiment": -0.382,
+              "relevance": 0.753,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 60,
+            "zscore": 2.38,
+            "spike": false
+          }
         }
       ]
     }
@@ -6032,17 +6032,17 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-03",
-      "return_pct": -11.46,
-      "zscore": -4.57,
-      "max_abs_z_recent": 4.57,
+      "return_pct": -8.59,
+      "zscore": -3.34,
+      "max_abs_z_recent": 3.34,
       "recent_days": 10,
       "benchmark": "BTC",
       "days_since_last_major": 0
     },
     "equity": {
       "date": "2026-12-03",
-      "return_pct": -0.07,
-      "zscore": 0.03,
+      "return_pct": 0.06,
+      "zscore": 0.11,
       "max_abs_z_recent": 3.73,
       "recent_days": 10,
       "benchmark": "SPX",
