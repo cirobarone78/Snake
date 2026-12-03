@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:44:00+00:00",
+  "generated_at": "2026-12-03T06:54:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -8,6 +8,45 @@
       "name": "Bitcoin",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-03",
+          "return_pct": -4.63,
+          "zscore": -1.61,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -4.63,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "CBA Warns Australia Faces Recession Risk in 2027 - www.suaralandak.co.id",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sREd0SThsYXJMTklPNjhRRGI4b1pMWEtjTjRLS3JOVUFEY0NqOFBUb0pkcGZoRGZPQ0pTQ04ySFdKcFJNYlc4dnhCMXJEMWVzOVdYMVRtcXh4OGVYY0tvUmxzUGpPYjBiSnB6QzZLQQ?oc=5",
+              "sentiment": -0.649,
+              "relevance": 0.859,
+              "event_type": "macro"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "JPMorgan says inflation risks outweigh recession concerns next year, warns on Korea market's semiconductor concentration - 디지털투데이",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMnp4QU1qNExBY2s1Q0xyQ1hjUVVWV0FaNmxGUWRMRTV4NkxZdFR4cDFwZjgyXzVSX3lzbkcwbVF6RlN5NE9GZnQ2SnhicG1oYWNLcTRoNFlXRG5zVmtRdWpEUGU5dV9OeUFQZmphZk44eE9zZ2dtNUpCR2t6Vl8yRzR6TjhpemlCU255ZGRvVXc2eF9fdmhSTDJsT0lWQWpwY1N6QTlBakV0d1lWOE1EbXNUeXViWDJlakk3VW8tbU1TSFRhUlJuVFg3Y1JqdUh2QThPSlVlTUlXMTAydkFzdFlUXzJ6eUlrTzg4aw?oc=5",
+              "sentiment": -0.649,
+              "relevance": 0.859,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFd2bFlDMmdxZUpldklSZHJ6OVVxei1hNk1Iclc5QmVDVGsyV0MxdDYyZ1BUWUFIUXY1UnFHdE5XbkpHM2tLTmxNR25zaFltS2hvRXNfSDhHalYtc2w5S09KVjEyZ29kX1ljMWRDZjNNVGxRVnNsMEVVZUhWa2VhcjFhbGtlbHgzcktNd25jVFh4eVk?oc=5",
+              "sentiment": -0.612,
+              "relevance": 0.845,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 22,
+            "zscore": -3.23,
+            "spike": false
+          }
+        },
         {
           "date": "2026-11-20",
           "return_pct": -5.01,
@@ -202,45 +241,6 @@
             "zscore": 1.41,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-04",
-          "return_pct": 3.96,
-          "zscore": 2.95,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": 3.96,
-          "events": [
-            {
-              "source": "googlenews_btc",
-              "title": "Crypto dips on Democrat midterm wins, Binance hack dent optimism - Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS3JsNVJtbHo2MlJrX1owdjEzaFFEVmhLa2xSYWh4UUU1bTVmenM1VXhvOE1pbm1GdmtZVzR2Tl9hbXZYLVdLUnVHX3Z0bEU3UnBCenBjdVpXaTlyRWsyM3o2OGZhVmZVVzFQZWhwcjQxTVo2Q2xfRURYWkw0TzliekhUaTdVSGcwdFE?oc=5",
-              "sentiment": 0.817,
-              "relevance": 0.927,
-              "event_type": "hack"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Airlangga cites manufacturing growth and trade surplus as economic outlook improves - Indonesia Business Post",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ3B3d0RHeU80aTBIa0JKNmpXcFdTVEYyLXh2aFdNZ3NRalV4eUNaSXlFM2dBVXV6LUdCbGtReFR5TFRmMzB0QmdTMnFoZVZQZ2xRangxSjVpSkJaT21JcTdxUG52WHhNRjNUTjl2dkRCckhEWWdPLTljWnRZT0NyTm1TSUpLNnFFMVVBdVpDdnBybXJnNVkwZnhZTUxLRHl2WWIzR1pQNC1lSEp0c0s5WGRwX0haMWZ2R1dWUmcxeFVESE02ZWlvZ1dwbmN6Z0lCeWU3NGxueHQ1dw?oc=5",
-              "sentiment": 0.66,
-              "relevance": 0.864,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "US Midterm 2026 Results: Democrats Win Congress as US Futures and BTC Whipsaw - BeInCrypto",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxSElmSjNxdHZIMm0xRVhLU1g2TEluWnBGMHhLMGlLMExJbmw1R2VKcnlzWjdkbldGcXM0WHp5LTkzSTJMXzJmMW5YdXJTdnFCZ2M5WEZ5a1JLOG5ZSWE4amc0VkhNSF82?oc=5",
-              "sentiment": 0.586,
-              "relevance": 0.834,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 117,
-            "zscore": 0.67,
-            "spike": false
-          }
         }
       ]
     },
@@ -249,6 +249,45 @@
       "name": "Ethereum",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-03",
+          "return_pct": -4.06,
+          "zscore": -0.94,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -4.63,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "CBA Warns Australia Faces Recession Risk in 2027 - www.suaralandak.co.id",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sREd0SThsYXJMTklPNjhRRGI4b1pMWEtjTjRLS3JOVUFEY0NqOFBUb0pkcGZoRGZPQ0pTQ04ySFdKcFJNYlc4dnhCMXJEMWVzOVdYMVRtcXh4OGVYY0tvUmxzUGpPYjBiSnB6QzZLQQ?oc=5",
+              "sentiment": -0.649,
+              "relevance": 0.859,
+              "event_type": "macro"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "JPMorgan says inflation risks outweigh recession concerns next year, warns on Korea market's semiconductor concentration - 디지털투데이",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMnp4QU1qNExBY2s1Q0xyQ1hjUVVWV0FaNmxGUWRMRTV4NkxZdFR4cDFwZjgyXzVSX3lzbkcwbVF6RlN5NE9GZnQ2SnhicG1oYWNLcTRoNFlXRG5zVmtRdWpEUGU5dV9OeUFQZmphZk44eE9zZ2dtNUpCR2t6Vl8yRzR6TjhpemlCU255ZGRvVXc2eF9fdmhSTDJsT0lWQWpwY1N6QTlBakV0d1lWOE1EbXNUeXViWDJlakk3VW8tbU1TSFRhUlJuVFg3Y1JqdUh2QThPSlVlTUlXMTAydkFzdFlUXzJ6eUlrTzg4aw?oc=5",
+              "sentiment": -0.649,
+              "relevance": 0.859,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "Will Australia start 2027 in recession? | The CommBank View - CommBank",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUVJBOWVseGpmdGxSV2szbGVvRWxza1hqX0NpWTdkdllJQVUyT2d5ZVBISW9XcDR5V1dITDBKLXNmQ1B4akM0NDJOUm1xVnhRbkV0N0xqSTNhczdMc1B2M2ZKN0FvVDBfc0xVOWVhdHFic0tTVzN1VTRvdmp6U190TnJxUFpSZml4dGhzcVhsVTdlZUUzVnZoYWdLamNURENtWHc2ZThYdEhPdGV0TFRRdw?oc=5",
+              "sentiment": -0.421,
+              "relevance": 0.769,
+              "event_type": "macro"
+            }
+          ],
+          "coverage": {
+            "count": 10,
+            "zscore": -3.24,
+            "spike": false
+          }
+        },
         {
           "date": "2026-11-21",
           "return_pct": 3.88,
@@ -275,16 +314,16 @@
             },
             {
               "source": "googlenews_eth",
-              "title": "Ethereum Price Prediction: ETH Could Experience a Relief Rally to $1.9K as Daily RSI Flashes Oversold - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0pKUlFiWUR6ZVBNVUhkNUpYS3VKZ0ZoTEd2OEcwVFpZcnc2dUR1c3I2b1lYdzVYVjR0RUVlZFROZTdqODNiZlBGZ015dE85TVFST3h6QW81WFg1eEtocXU1dkdRdEpXN2dBZTI1ZkZQOXEyUGh1eDJpZm9kRXdsQXdPVFdsVU8zeGhZUV9TcmE0eU82RENOWm1yeVBtaXdxdnc?oc=5",
-              "sentiment": 0.477,
-              "relevance": 0.791,
+              "title": "ETH Is One Small Dip Away From Trouble, But Analyst Calls Ethereum’s Strength Against Bitcoin ‘Incredibly Positive’ - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlU3bS1mb2dZNUpZNEdvd01QbU1zOWZqSnd4b0RtemNGWmd1WXBwOVlkR0N6NC0zTlpsMlhFYmhmNEZUQWY5RGR5UlhYZXJXbm9VYnE4dzJjc0pnVlZlQVJBNDR5eFoxaEFNUkcxb0tFU3VYVkZSQWpBUG04d0ZHZGw0alA5YjRHbzRmcXJGeFg?oc=5",
+              "sentiment": 0.535,
+              "relevance": 0.814,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 66,
-            "zscore": -0.42,
+            "count": 67,
+            "zscore": -0.36,
             "spike": false
           }
         },
@@ -443,45 +482,6 @@
             "zscore": 0.78,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-08",
-          "return_pct": -5.16,
-          "zscore": -2.0,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": -1.54,
-          "events": [
-            {
-              "source": "googlenews_eth",
-              "title": "Bitcoin, Ethereum, and Solana ETF Outflows Jump as Key Fear Gauge Drops After Midterms - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZDdXNVlRT2ZCX05wYXdVMU92UUtvbEF6b214dzlRVUZCY3JBMVJ0THVUUFFfQm55cUhiLW5qdkh6bm50TEdNMEt4VE1SSm45anBaUnAzcEttcDNNOXFGWG5yME15RktDMlZvTE1uZmhuSkttNVFlWU9KOEhjOXdNanpHc2Q1VnFMeGNQajUtOHllTHNNWVVDcnJYYkxiOWgyREJKUWVBWWdFN1RsbTV2VURYNnFIb3hDcmFLT000SHc1aGo1WkZtVjNadw?oc=5",
-              "sentiment": -0.494,
-              "relevance": 0.798,
-              "event_type": "etf_flow"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Bitcoin Is Heading for a Fifth Straight Losing Week. What Followed the Last Time It Lost Five in a Row? - 24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc295dWt0b21jSUFjLWd2Nll0WlpRSnRDSDdJV3RZaGhoRDRaZ1cyYVhQZm1rWk1hM0Y0Um0tZngxN1A2OHktLW5FTVJ0ejBQMDdldnBBX09hU0ZqQVNWQUg3eFAxX2M0UWhDNTZzTHhlWEVxcHo3VjZPZVoxdl8zYXVUblF4RUtHYXQxQUhHTXlPSkRkZmxEQ21jZFhFOXlrWU9vQmZXRXBwNDlMZnBrdllLTkxnSVViU0ZPaXBYTnJ4dUJ2ZTVYR1kxV3BvNnR1amZjRkl4WEI1aWoxUnpnM0VGUF95Wk4xdDdUX2E5YW5pQQ?oc=5",
-              "sentiment": -0.459,
-              "relevance": 0.784,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Bitcoin ETFs Lose $412M as Ethereum ETFs See $93M in Outflows - KuCoin",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWkhCRUdfZTc2V0JDbE9SaHNMeUNhNEpDVGRpMTJxeXZwTllVOVB5ckRmbmpTalBGLUVEV21TRHNUTHJQNXNfX1dBR2x2QUxrMWI5TUUyS0s1bkhXQk1iM252REZnQzJFVDhkMnlEeWpjQ3p3NV9MajlIcmdjZGNOajdNUVZBZzN4dEU5V3RtaVBHdVNTVmtpUQ?oc=5",
-              "sentiment": -0.402,
-              "relevance": 0.761,
-              "event_type": "etf_flow"
-            }
-          ],
-          "coverage": {
-            "count": 47,
-            "zscore": -1.42,
-            "spike": false
-          }
         }
       ]
     },
@@ -490,6 +490,45 @@
       "name": "Solana",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-03",
+          "return_pct": -6.55,
+          "zscore": -1.79,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -4.63,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "CBA Warns Australia Faces Recession Risk in 2027 - www.suaralandak.co.id",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sREd0SThsYXJMTklPNjhRRGI4b1pMWEtjTjRLS3JOVUFEY0NqOFBUb0pkcGZoRGZPQ0pTQ04ySFdKcFJNYlc4dnhCMXJEMWVzOVdYMVRtcXh4OGVYY0tvUmxzUGpPYjBiSnB6QzZLQQ?oc=5",
+              "sentiment": -0.649,
+              "relevance": 0.859,
+              "event_type": "macro"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "JPMorgan says inflation risks outweigh recession concerns next year, warns on Korea market's semiconductor concentration - 디지털투데이",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMnp4QU1qNExBY2s1Q0xyQ1hjUVVWV0FaNmxGUWRMRTV4NkxZdFR4cDFwZjgyXzVSX3lzbkcwbVF6RlN5NE9GZnQ2SnhicG1oYWNLcTRoNFlXRG5zVmtRdWpEUGU5dV9OeUFQZmphZk44eE9zZ2dtNUpCR2t6Vl8yRzR6TjhpemlCU255ZGRvVXc2eF9fdmhSTDJsT0lWQWpwY1N6QTlBakV0d1lWOE1EbXNUeXViWDJlakk3VW8tbU1TSFRhUlJuVFg3Y1JqdUh2QThPSlVlTUlXMTAydkFzdFlUXzJ6eUlrTzg4aw?oc=5",
+              "sentiment": -0.649,
+              "relevance": 0.859,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "Will Australia start 2027 in recession? | The CommBank View - CommBank",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUVJBOWVseGpmdGxSV2szbGVvRWxza1hqX0NpWTdkdllJQVUyT2d5ZVBISW9XcDR5V1dITDBKLXNmQ1B4akM0NDJOUm1xVnhRbkV0N0xqSTNhczdMc1B2M2ZKN0FvVDBfc0xVOWVhdHFic0tTVzN1VTRvdmp6U190TnJxUFpSZml4dGhzcVhsVTdlZUUzVnZoYWdLamNURENtWHc2ZThYdEhPdGV0TFRRdw?oc=5",
+              "sentiment": -0.421,
+              "relevance": 0.769,
+              "event_type": "macro"
+            }
+          ],
+          "coverage": {
+            "count": 14,
+            "zscore": -2.24,
+            "spike": false
+          }
+        },
         {
           "date": "2026-11-20",
           "return_pct": -5.91,
@@ -682,45 +721,6 @@
           "coverage": {
             "count": 62,
             "zscore": 1.03,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-05",
-          "return_pct": -6.64,
-          "zscore": -2.64,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -5.55,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "The Federal Reserve's Initial November Inflation Forecast Has Arrived, and Things Are Getting Downright Ugly for Wall Street - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNERhRGl3WEg0VVdfNTJiRG5fS0RJRmVWOS1zVm4yYWJFb3RlaFlqSW5LN2xfV0cwdVZkbGI2d2gxcWJGV1JKdTZkY2hxTTJDOFhpZVZvRGM2Q3hFSEpCR2hvRFZudG1vMlNrMDVpUDF0Y0FqMms0R0hCeFFpNjltQ1ctRXBDTnJ6NFVjXzU0dEhyZ203bjA4ZUlvWDNTODRRVWRFT0NWdzhwRGR1NlljNnhRQUkwNDVsQXMtcUM5dHgwMFVMLXlLNlZ2b2dmVm05elJIeA?oc=5",
-              "sentiment": -0.735,
-              "relevance": 0.894,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "JPMorgan warns Fed Chair Kevin Warsh his job could be in jeopardy - Rolling Out",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2V2o0NUxFaGZjYjNIUG5WVlB2R1d5TEVtNXAwdjVUZG1PYWU2V0ZodFJrZjFudjV0MEhKMjBaZ0NvelAyNmFidDRDUzNzUnJKbjJ3YWNrZ2psMFIzaWJ2N1hMNmhGNEl0X2t3eHViTU9jeFk?oc=5",
-              "sentiment": -0.542,
-              "relevance": 0.817,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "The Federal Reserve's Initial November Inflation Forecast Has Arrived, and Things Are Getting Downright Ugly for Wall Street - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFVfQVktUmNubUdnTm5YYWNwa2s4ZzRLSWxpYnZDRDJIaklIQmdFUnNnX2tOQ2plOXlXeG9BcTVpQkw5dXJrdEQ5VEJWMy0wT0h1dF9HTkdmcUdOY1RsbEd5b19waDdacG13RnRWTmtNYk9pdWFOOGZTWGhmUzJ0Y1RVWUlucE5od2xRcDB0dWFBeVN0dV9ucHlrMmh4Y1ZwV3RwUy04RHBpdmda?oc=5",
-              "sentiment": -0.511,
-              "relevance": 0.804,
-              "event_type": "inflation"
-            }
-          ],
-          "coverage": {
-            "count": 69,
-            "zscore": 1.82,
             "spike": false
           }
         }
@@ -1325,8 +1325,8 @@
             }
           ],
           "coverage": {
-            "count": 61,
-            "zscore": 0.75,
+            "count": 62,
+            "zscore": 0.8,
             "spike": false
           }
         },
@@ -1365,7 +1365,7 @@
           ],
           "coverage": {
             "count": 91,
-            "zscore": 2.03,
+            "zscore": 2.04,
             "spike": false
           }
         },
@@ -2251,7 +2251,7 @@
           ],
           "coverage": {
             "count": 16,
-            "zscore": 1.13,
+            "zscore": 1.11,
             "spike": false
           }
         },
@@ -2453,7 +2453,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.2,
+            "zscore": -0.19,
             "spike": false
           }
         },
@@ -2491,8 +2491,8 @@
             }
           ],
           "coverage": {
-            "count": 5,
-            "zscore": 0.43,
+            "count": 4,
+            "zscore": 0.14,
             "spike": false
           }
         },
@@ -3976,8 +3976,8 @@
             }
           ],
           "coverage": {
-            "count": 68,
-            "zscore": 0.19,
+            "count": 69,
+            "zscore": 0.23,
             "spike": false
           }
         },
@@ -6032,12 +6032,12 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-03",
-      "return_pct": -0.58,
-      "zscore": 0.12,
-      "max_abs_z_recent": 0.84,
+      "return_pct": -4.63,
+      "zscore": -1.61,
+      "max_abs_z_recent": 1.61,
       "recent_days": 10,
       "benchmark": "BTC",
-      "days_since_last_major": 13
+      "days_since_last_major": 0
     },
     "equity": {
       "date": "2026-12-02",
