@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:36:00+00:00",
+  "generated_at": "2026-12-04T21:34:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,11 +10,11 @@
       "moves": [
         {
           "date": "2026-12-04",
-          "return_pct": -5.99,
-          "zscore": -1.67,
+          "return_pct": -8.74,
+          "zscore": -2.63,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -5.99,
+          "market_return_pct": -8.74,
           "events": [
             {
               "source": "googlenews_btc",
@@ -42,8 +42,8 @@
             }
           ],
           "coverage": {
-            "count": 113,
-            "zscore": -0.29,
+            "count": 132,
+            "zscore": 0.26,
             "spike": false
           }
         },
@@ -81,8 +81,8 @@
             }
           ],
           "coverage": {
-            "count": 219,
-            "zscore": 3.33,
+            "count": 220,
+            "zscore": 3.36,
             "spike": true
           }
         },
@@ -249,6 +249,45 @@
       "name": "Ethereum",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-04",
+          "return_pct": -6.34,
+          "zscore": -1.61,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -8.74,
+          "events": [
+            {
+              "source": "googlenews_eth",
+              "title": "Bitcoin Drowns Below $52,000, Ethereum, XRP, Dogecoin Also Crumble as Quantum Fears Trigger Bloodbath: Co - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWRiUjFOS3ZuQ3NvR1FBUS1pUzM4U1N6UjRsX2xsUW5OMkFBQ2wzU2tOVkpkdk9XSWE0TmR6dnZBcUVpLVgxLWpyT1J4OTQtMXJucUxJTUpORzB5OVlfZEdTZHlDeXFGZzdpcHFJNVNqS2JPQm9oX3NJOWhuRnZzQzRyQ1dfSG8yLURrQ3NPX000bW9FV1BhMzJGa3lLNEhSWHVSUmtObEN4QkdpZlV4LXBB?oc=5",
+              "sentiment": -0.718,
+              "relevance": 0.887,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "About 70% of Ethereum Is Vulnerable to Quantum Attacks, 88.97 Million ETH Within Risk Zone; US Research Firm Publishes Visualization Dashboard - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SY3p5cnhZdnh6NG9fTjdCOFI1bktNZGhPYzlrV3g2OTJyMlJSMkZYOFJFdVhkUmJ1VC1fWnJwaHU5RmFFanNNNGwyQk42Yy02am1Ca3dfWnRaTW9UTDZsT2NzZW5sZzhpLUxYNnE1Qm4xZ2ZTRkE?oc=5",
+              "sentiment": -0.71,
+              "relevance": 0.884,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "Ethereum price rebounds from $1,500, but a more dangerous signal is emerging - Cryptonews.net",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzczhvSTJLc3NsZV9xcXNyS0YtRHJ6MVY3OTh4VWFJaWl5MVIyT1BJU0tGMi1wSHBGemtEM25qV2Y5aUtNanQwSzZXemZiM2o5bng2TTUwMmhFQQ?oc=5",
+              "sentiment": -0.68,
+              "relevance": 0.872,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 73,
+            "zscore": -0.16,
+            "spike": false
+          }
+        },
         {
           "date": "2026-11-21",
           "return_pct": 3.88,
@@ -443,45 +482,6 @@
             "zscore": 0.78,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-08",
-          "return_pct": -5.16,
-          "zscore": -2.0,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": -1.54,
-          "events": [
-            {
-              "source": "googlenews_eth",
-              "title": "Bitcoin, Ethereum, and Solana ETF Outflows Jump as Key Fear Gauge Drops After Midterms - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZDdXNVlRT2ZCX05wYXdVMU92UUtvbEF6b214dzlRVUZCY3JBMVJ0THVUUFFfQm55cUhiLW5qdkh6bm50TEdNMEt4VE1SSm45anBaUnAzcEttcDNNOXFGWG5yME15RktDMlZvTE1uZmhuSkttNVFlWU9KOEhjOXdNanpHc2Q1VnFMeGNQajUtOHllTHNNWVVDcnJYYkxiOWgyREJKUWVBWWdFN1RsbTV2VURYNnFIb3hDcmFLT000SHc1aGo1WkZtVjNadw?oc=5",
-              "sentiment": -0.494,
-              "relevance": 0.798,
-              "event_type": "etf_flow"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Bitcoin Is Heading for a Fifth Straight Losing Week. What Followed the Last Time It Lost Five in a Row? - 24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc295dWt0b21jSUFjLWd2Nll0WlpRSnRDSDdJV3RZaGhoRDRaZ1cyYVhQZm1rWk1hM0Y0Um0tZngxN1A2OHktLW5FTVJ0ejBQMDdldnBBX09hU0ZqQVNWQUg3eFAxX2M0UWhDNTZzTHhlWEVxcHo3VjZPZVoxdl8zYXVUblF4RUtHYXQxQUhHTXlPSkRkZmxEQ21jZFhFOXlrWU9vQmZXRXBwNDlMZnBrdllLTkxnSVViU0ZPaXBYTnJ4dUJ2ZTVYR1kxV3BvNnR1amZjRkl4WEI1aWoxUnpnM0VGUF95Wk4xdDdUX2E5YW5pQQ?oc=5",
-              "sentiment": -0.459,
-              "relevance": 0.784,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Bitcoin ETFs Lose $412M as Ethereum ETFs See $93M in Outflows - KuCoin",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWkhCRUdfZTc2V0JDbE9SaHNMeUNhNEpDVGRpMTJxeXZwTllVOVB5ckRmbmpTalBGLUVEV21TRHNUTHJQNXNfX1dBR2x2QUxrMWI5TUUyS0s1bkhXQk1iM252REZnQzJFVDhkMnlEeWpjQ3p3NV9MajlIcmdjZGNOajdNUVZBZzN4dEU5V3RtaVBHdVNTVmtpUQ?oc=5",
-              "sentiment": -0.402,
-              "relevance": 0.761,
-              "event_type": "etf_flow"
-            }
-          ],
-          "coverage": {
-            "count": 47,
-            "zscore": -1.42,
-            "spike": false
-          }
         }
       ]
     },
@@ -492,11 +492,11 @@
       "moves": [
         {
           "date": "2026-12-04",
-          "return_pct": -8.26,
-          "zscore": -2.3,
+          "return_pct": -10.82,
+          "zscore": -3.11,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -5.99,
+          "market_return_pct": -8.74,
           "events": [
             {
               "source": "googlenews_macro",
@@ -524,8 +524,8 @@
             }
           ],
           "coverage": {
-            "count": 22,
-            "zscore": -1.71,
+            "count": 27,
+            "zscore": -1.39,
             "spike": false
           }
         },
@@ -732,6 +732,45 @@
       "universe": "crypto",
       "moves": [
         {
+          "date": "2026-12-04",
+          "return_pct": -6.08,
+          "zscore": -1.66,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -8.74,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist - MarketWatch",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5",
+              "sentiment": -0.625,
+              "relevance": 0.85,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "US loses jobs in November, missing expectations ahead of Fed meeting - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNl9xS2liMTM3d3ZiSGJrUmxrb1Q0LXY3d1hOQkd4T21yd3FNb0F5WWd5OVQ4Y3JBQ1RERDE0TnQzRkFjT2hOVWlmZ0hITGJZSVF2TnlZZUMzWVIyN1FiZFBQT3JtUWtIYngtTjNNWXdnVURFa25jd3pVWTFZdmxDQzJhY2lHd3RnYy1GZWJ4SEdyWi1CUmtLLWs5SQ?oc=5",
+              "sentiment": -0.542,
+              "relevance": 0.817,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "Why unhappy US consumers are spending $17.5m every minute - The Guardian",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVmZ4WEFXaEhkQl9fbXlJR2R6R0pnLVY0LVN1TkRtajFZMV9DM1J2aGNrV2hWSE1SSFUzVlNDY3VtYnd1LUVnRkxiREJGQ0FBbXZYd09xMjEteDFqaXZtTVQ5N2NXdVBaWVBEOWFTUFY0ZmpQSmhJLWEzLS1BcXdBM3RNUQ?oc=5",
+              "sentiment": -0.421,
+              "relevance": 0.769,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 9,
+            "zscore": -1.16,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-11-20",
           "return_pct": -5.11,
           "zscore": -1.1,
@@ -788,24 +827,24 @@
             },
             {
               "source": "googlenews_link",
-              "title": "What Will 1,000 Chainlink (LINK) Be Worth by 2028? - 24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnY2c1lVa0llQ0EyR3poNzFHcV9jbkVIWWFqYnlfT0RUMEh6WkpDcGM4SmZfSnlWa3BKTHpoTUZKR2doeHpJQnFOMVdtREFna0JBalUzVUs1cld6NW1ZRkRDWDdzV2FzWlRLRGJ2aHlycGFFV3kxRUhYVzlkNlcyWEVFUGxOX3hLcmdWZlR4dkhVcWpCdDVQeUVhVklPVTJ1bzRCUC1mUWc?oc=5",
+              "title": "What Will 1,000 Chainlink (LINK) Be Worth by 2028? - Webull",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oSnFoNkJlTVhkYWthLXlicHNjSFJYZ3ZlaHZKOFN5YS1IZVBPTXBSbnlOV3dnYk83NllZSUdlRW93d3BfQ3ZhM2lyajN0d1hFUHZrUk02TmE?oc=5",
               "sentiment": 0.226,
               "relevance": 0.691,
               "event_type": "other"
             },
             {
               "source": "googlenews_link",
-              "title": "Chainlink Expands Influence with 10 New Integrations - Coinfomania",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMmJnUWxRVHlvdWhiVjFSNmdtTXNfb1FXVkY4YVoxWnVndF9iREs0YkhsZ3Y4em9FN20zRVBFakp0ODZTVC04cktiNlhsOXlJWF91MVQ5Tk1iSnBKOXUwSHhMaWJVeUhwSkswVWcycTMxUE4ySHpOdnRqZUtCSENmWHBwWQ?oc=5",
-              "sentiment": 0.103,
-              "relevance": 0.641,
+              "title": "What Will 1,000 Chainlink (LINK) Be Worth by 2028? - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnY2c1lVa0llQ0EyR3poNzFHcV9jbkVIWWFqYnlfT0RUMEh6WkpDcGM4SmZfSnlWa3BKTHpoTUZKR2doeHpJQnFOMVdtREFna0JBalUzVUs1cld6NW1ZRkRDWDdzV2FzWlRLRGJ2aHlycGFFV3kxRUhYVzlkNlcyWEVFUGxOX3hLcmdWZlR4dkhVcWpCdDVQeUVhVklPVTJ1bzRCUC1mUWc?oc=5",
+              "sentiment": 0.226,
+              "relevance": 0.691,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 17,
-            "zscore": -0.39,
+            "count": 18,
+            "zscore": -0.29,
             "spike": false
           }
         },
@@ -925,45 +964,6 @@
             "zscore": 1.7,
             "spike": false
           }
-        },
-        {
-          "date": "2026-10-30",
-          "return_pct": 7.96,
-          "zscore": 3.08,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": -0.74,
-          "events": [
-            {
-              "source": "googlenews_link",
-              "title": "Best Crypto To Buy: Chainlink Powers Five Minute Crypto Bets While AlphaPepe Offers Early Entry for 100x Hunters - openPR.com",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVdmRldQd3lRV0Q2MnpXVWZKbWpJTHdCenJCT2c1Zll5NG5vTFlPUU1XWlZYSE9PQjNRQk4xeHN0c0NwVmIwbElQUU84YUpZQjhicjlhV3duWWE4aktuaVY2ZGtfVndQUjQyMllicFFydlpJZWZLUXhHakVUV3hIV0RNVDhzam5WODhBSEdiQld5Nm1aYjM5NmxBVQ?oc=5",
-              "sentiment": 0.637,
-              "relevance": 0.855,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_link",
-              "title": "Hanwha Investment & Securities Signs MOU With Chainlink on Real-World Asset Tokenization - bloomingbit",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54bmdMNl9RcXp1Um1sdU9TdFFzYjYyVzJkOGJfU01TbUsySi01TTN6TWRRVkFDdk9WRC10eE9NcnZDT3ZnbjR1anRYUWxKTVdWUXZfaA?oc=5",
-              "sentiment": 0.572,
-              "relevance": 0.829,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_link",
-              "title": "Chainlink rallies as enterprises integrate network for tokenized asset solutions - Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMW1jUGxSUloxY1c4cEpDMFpPWTQ4dTNNZ2pFMkJzdTB1MUxEOTl1b3pNUktfTVQtZzBSTzNOcTh0YVFQS2ZuX1NVZTczd2x5b3UwZFNhamxUMHdrdHM1MFl2R25ndm0zeUl1dHpKS2lzQV9ydUZQd3NmRGhGZFpudTJCSm1vd0FJNmJBZjNsS20td1hNaFRMOWdvNTZ3elpnS2hjbFZB?oc=5",
-              "sentiment": 0.494,
-              "relevance": 0.798,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 28,
-            "zscore": 1.36,
-            "spike": false
-          }
         }
       ]
     },
@@ -1006,8 +1006,8 @@
             }
           ],
           "coverage": {
-            "count": 11,
-            "zscore": 0.84,
+            "count": 12,
+            "zscore": 1.0,
             "spike": false
           }
         },
@@ -1215,40 +1215,40 @@
       "moves": [
         {
           "date": "2026-12-04",
-          "return_pct": -3.39,
-          "zscore": -0.93,
+          "return_pct": -3.76,
+          "zscore": -1.04,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": -1.43,
+          "market_return_pct": -1.47,
           "events": [
             {
               "source": "googlenews_tech",
-              "title": "Why Is Nebius Stock Falling Friday? - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkFFODBYUWQ2MnRab1ppMEFoVWZGY2ZTcHZ4V0JnZUVyVkJtcHplNEVaalgzTWNoNGF5MU1UcUo1SVVpM0g4QmRYWmFrYXNvY3NZZnhpcHBVRDRQQkpqcWpCcHVHZ05CaGdvWngzRWU2TFdiTU95Y1BhcThnbnhQMUZ3SjdVV19mNldiRlQ1QTZKWjNIRHRxQUpFNA?oc=5",
-              "sentiment": -0.153,
-              "relevance": 0.661,
-              "event_type": "other"
+              "title": "Weak non-farm payrolls ease rate-hike pressure, but AI demand uncertainties continue to weigh on tech stocks! Focus next week on the Federal Reserve and CPI data. - Moomoo",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNnlUbGdTa3kzTTh2YW9wMnB4b245eDZPU2Y4a0dGVDNHYUQ5V1N0M2d2cW01bFJMWEs0WkdiWEFoVGRXLWNCNzdkMGNkV2xlVnh4SkVrZXhXaV8tLWVoZkNyeTJwSkpoRlNZNUlqcHVySFhqQnZ5YUpaTmlYMEtOejNRZnZOTVNoNUxmd2o4d3ZXbnAwSHoyMDI3bEV3UQ?oc=5",
+              "sentiment": -0.713,
+              "relevance": 0.885,
+              "event_type": "inflation"
             },
             {
               "source": "googlenews_tech",
-              "title": "Bitcoin slides to near $50,000, as Asian tech stocks tank - Yahoo Finance Singapore",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZm8zU0xPVUY5djNEUzU0Z1ZGcnZsSDlwUHpORnJoTUJfRmJsNjlhRk8tb2xiX21YMEtWTEpsTFFWNGZYZldtUjlSUjFYSmZGaUhLekhrbWxWWlFyOS1RZDRZV0x2N040N2RDTGQ0MWVFSE5ZRnNnci1Dc1hGS2FKNWFxZ20?oc=5",
-              "sentiment": 0.0,
-              "relevance": 0.6,
-              "event_type": "other"
+              "title": "Wall St set for cautious open before payrolls data as AI fears dominate - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTc0WGg3VEo1dHVSdlBUSFFyNVFOOGQxelR1NTRpOVozSUloSlZUWmt1azlFSlk2VnlWRXVoYkQ5bzJyNTVJWERhb3RFTE5YNF9ibElXclJOR09OeDY2VHRHY2tUcnNxNWVRNFA3d01lZzhrT2ZmbWU2N1ZDUExZdk9MX3Z5MFJYSDhLa2VLOA?oc=5",
+              "sentiment": -0.572,
+              "relevance": 0.829,
+              "event_type": "macro"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist - MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5",
-              "sentiment": -0.625,
-              "relevance": 0.51,
+              "source": "googlenews_tech",
+              "title": "Unusual Machines sheds 11% amid weak technology-sector session (UMAC:NYSE) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMkZBNEY0UzVWVnhaWXVDWkptNXB2T292WlY1NllndG1tQWF6YmFqd0F1cXRpQ2o2NkRpZGhNd2EwNzlrM19Ec1dIeTA2WC1Na2tjQ0xpd1lBSW01M3ZCQTFvcWFaQVF4Q3Jxcjg2ajAzaVdDLVhhamN0UUFFUF96eUZUZ1BBTFBvc3JNTG9QeElxSDVIaHE2bFVXLTFEdXFLSW9xTzNrZHk2Wjg?oc=5",
+              "sentiment": -0.44,
+              "relevance": 0.776,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 2,
-            "zscore": -1.45,
+            "count": 21,
+            "zscore": -0.62,
             "spike": false
           }
         },
@@ -1365,7 +1365,7 @@
           ],
           "coverage": {
             "count": 62,
-            "zscore": 0.79,
+            "zscore": 0.8,
             "spike": false
           }
         },
@@ -1404,7 +1404,7 @@
           ],
           "coverage": {
             "count": 91,
-            "zscore": 2.03,
+            "zscore": 2.04,
             "spike": false
           }
         },
@@ -1472,24 +1472,24 @@
             },
             {
               "source": "googlenews_energy",
-              "title": "5 Oil and Gas Stocks That Crushed Third-Quarter Earnings Estimates - Crude Oil Prices Today | OilPrice.com",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSS12RDZhOWx3clExalhEQVFOZ2hvTW1WdHhObGV2WW8wTU9YWlVXZDUtVEVnVkVTeUFVb0dCOGdKMFNvOUw3SHcyNzBZQ2U3MzIydERIcTFLaDVqejR6OV80dlJvRHRwZmxuRzZLTjRxc0RiTGZpTkc0SS1IaVkzT1dzbmNROWotbmk2UVlySVM4WWdkT05pS2tGUDZ3eDNSUG93RnUtdERVSnk2TnfSAbMBQVVfeXFMTjNlQi02Q3c1dWlVLUFFcU1qRXoza1JDRDBPZ09hZjZlTUx2cU5nX3R6RWNmTTdYYkhaNHZoXzExS1RVT2hJLVhyNjNBZ1FkWWVjTFdlMjF3eGs4UXpPUXRtUHA4M2V2N0RfVGNxRTNOWEtXekxnNzV6dE90eVdXa3kzYlZBTDlBSlJMSnpzQXZzQkEzOXJyNDZrd0RpeGUzVEtjbUpaT24wMmVWT0hWMFQwMkE?oc=5",
-              "sentiment": -0.758,
-              "relevance": 0.703,
-              "event_type": "earnings"
-            },
-            {
-              "source": "googlenews_energy",
               "title": "Energy Stocks Slipped As Oil Prices Edged Lower - Finimize",
               "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVoxVkZDQml1UVFzYjk3T1J3eXRxTEFqVVMwYWFLWW5DdGpIcGJzNW01elNIM0p3WUJGMVNiMXprTC1uWG1pbDdlNk56TDl1b1g1dXppdzlXNlFXM1g4a2ZUQUVoZkFtZHc5UktROXpNRzdBV2ZCbkR2b3ZIekR3R19Hd1k?oc=5",
               "sentiment": -0.026,
               "relevance": 0.61,
               "event_type": "other"
+            },
+            {
+              "source": "googlenews_energy",
+              "title": "It’s not too late to add U.S. energy companies to your 401(k). They’ve been making out like bandits. - MarketWatch",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQkhhWnJ4MlA0NW1zc0JNd1ZOVW9JTFhQamVJWHpNSnBNcVBVdWEyZjhvdmFPcVZtdmt2VXhzOU1BRV9MVE1qRFFpUjg2R2dXY0V1MF9QempzOGs3MEhxUFFnNWJnTGNkcXFkXy01VEJYMXhfaG1KejR0WE84bUw1akp3Q1g1WXBkZmVaSWQwUUtlZGVhUlNua0xiY2Y2ZGJkMG1VR2NZbUdlNEFkWFItRUFGZWVOaWhnWkhyX04xelFKQ0ljQVJDQWN6SFd1cEFuQ2h3?oc=5",
+              "sentiment": 0.557,
+              "relevance": 0.6,
+              "event_type": "other"
             }
           ],
           "coverage": {
             "count": 7,
-            "zscore": -0.6,
+            "zscore": -0.58,
             "spike": false
           }
         },
@@ -1528,7 +1528,7 @@
           ],
           "coverage": {
             "count": 11,
-            "zscore": -0.34,
+            "zscore": -0.33,
             "spike": false
           }
         },
@@ -1566,8 +1566,8 @@
             }
           ],
           "coverage": {
-            "count": 13,
-            "zscore": -0.07,
+            "count": 12,
+            "zscore": -0.22,
             "spike": false
           }
         },
@@ -1589,24 +1589,24 @@
             },
             {
               "source": "googlenews_energy",
-              "title": "7 Best Energy ETFs to Buy Now | Investing - US News Money",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YaUE2X1loYXhnN2p3Mmh3c0hOaHpuOF9SZ1RaMGEwbkRSc0xZWUU1bU5XYjBra1poVjJsakZUZnA1YktJMEJGRHJxcnUzTFZkQWVXTVlvYnV0R291V1FwaVc5VFpteXc5X0JCNEJuMTRqUWR3aDRlNnhuQlZ5Zw?oc=5",
-              "sentiment": 0.743,
+              "title": "Sigenergy Ranks as a BloombergNEF Tier 1 Energy Storage Manufacturer in Q4 2026 - markets.businessinsider.com",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZE43LWU4NVpRTzFEN180aG1NOFNZSlY4V0JFQkFFd3ZJVVFGWXdiYXotZDdGVW8tX0V3M1dXQmhMTnE1anZHcmJ2cGFTekptWkxLVUQ2QTEwenlLaVNvUGp1Uk9aYUZWWmNWVlk4VWYzU1ctS0tlcXFrREx4SXRzUEJqWHdGdGJxSkJIbVI1QmU5SzBsNGNSNVhBbWRCX3VkLTRZcFBlQWdWU294bURHckpEdmlNTzZQb0ZzSkFmS2dfLWJ2cFJaejZxdzV5b20wZkFYSA?oc=5",
+              "sentiment": 0.273,
               "relevance": 0.6,
-              "event_type": "etf_flow"
+              "event_type": "other"
             },
             {
               "source": "googlenews_energy",
-              "title": "Sigenergy Ranks as a BloombergNEF Tier 1 Energy Storage Manufacturer in Q4 2026 - markets.businessinsider.com",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZE43LWU4NVpRTzFEN180aG1NOFNZSlY4V0JFQkFFd3ZJVVFGWXdiYXotZDdGVW8tX0V3M1dXQmhMTnE1anZHcmJ2cGFTekptWkxLVUQ2QTEwenlLaVNvUGp1Uk9aYUZWWmNWVlk4VWYzU1ctS0tlcXFrREx4SXRzUEJqWHdGdGJxSkJIbVI1QmU5SzBsNGNSNVhBbWRCX3VkLTRZcFBlQWdWU294bURHckpEdmlNTzZQb0ZzSkFmS2dfLWJ2cFJaejZxdzV5b20wZkFYSA?oc=5",
+              "title": "State Street Energy Select Sector SPDR (XLE) Adds Exxon and Chevron on Oct. 29 - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXRPRVVHa1J6Nm50cWVuQ3BYQl80QVJtcEFTN3dFYlo1bTJoblZBLXFaOW5NaUhaaXBtVnZhUUVpTDI0THQwaG9rZ1REdXUtbktIaElYZ3dHVHJFWVc0elNReXVqTDN5cmpTTDlqSVZWOGlLRy1EZzdJQ3kxLXJDbFh1WWxGdHRiZzZYVE1tcWVYR0gw?oc=5",
               "sentiment": 0.273,
               "relevance": 0.6,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 15,
-            "zscore": 0.34,
+            "count": 14,
+            "zscore": 0.2,
             "spike": false
           }
         },
@@ -1684,7 +1684,7 @@
           ],
           "coverage": {
             "count": 17,
-            "zscore": 0.62,
+            "zscore": 0.63,
             "spike": false
           }
         }
@@ -2166,7 +2166,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": -0.25,
+            "zscore": -0.26,
             "spike": false
           }
         }
@@ -2935,7 +2935,7 @@
           ],
           "coverage": {
             "count": 9,
-            "zscore": 0.02,
+            "zscore": 0.01,
             "spike": false
           }
         },
@@ -2973,8 +2973,8 @@
             }
           ],
           "coverage": {
-            "count": 10,
-            "zscore": 0.15,
+            "count": 11,
+            "zscore": 0.38,
             "spike": false
           }
         },
@@ -3293,7 +3293,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.39,
+            "zscore": -1.36,
             "spike": false
           }
         },
@@ -3332,7 +3332,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.0,
+            "zscore": 0.01,
             "spike": false
           }
         },
@@ -3371,7 +3371,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -1.0,
+            "zscore": -0.98,
             "spike": false
           }
         }
@@ -3775,7 +3775,7 @@
           ],
           "coverage": {
             "count": 8,
-            "zscore": -0.14,
+            "zscore": -0.15,
             "spike": false
           }
         },
@@ -3866,11 +3866,11 @@
       "moves": [
         {
           "date": "2026-12-04",
-          "return_pct": -5.01,
-          "zscore": -0.89,
+          "return_pct": -6.05,
+          "zscore": -1.09,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": -1.43,
+          "market_return_pct": -1.47,
           "events": [
             {
               "source": "googlenews_semis",
@@ -3882,24 +3882,24 @@
             },
             {
               "source": "googlenews_semis",
+              "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5",
+              "sentiment": -0.421,
+              "relevance": 0.769,
+              "event_type": "earnings"
+            },
+            {
+              "source": "googlenews_semis",
               "title": "A bolt from the blue overnight in the U.S.… \"This is a limit-up amid the Bitcoin crash\" - 머니투데이",
               "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOQ0laLUNYb3Y1U3h3ZUl1NG5wWHd4MGpCc2FLRnJwQmIwOUJWNllENnVMakxwWkoxa3dwREhncTI5V0xPVV92cVEtZnFCLVAyX29SSlZnUFNNVmozTkpxU0VPZHZqS3JMdzBOOA?oc=5",
               "sentiment": -0.402,
               "relevance": 0.761,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_semis",
-              "title": "KOSPI and KOSDAQ Close Down 5% on OpenAI Shock - 조선일보",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUVXSHloTGVvZlItVy04aF9mdWQycDVuMzhOdThBMXE4OThxSWV1U3dCVHZuekNKMnhsUUxqR2h0TW02Rkc0SnlEck5DTWc0V0FtbWR5ZjI0NzZJZjdkRlVvVkNMbTAzRHRyZFVfZ0dkQkk1MTNSckFrUDZwOGREOWJmR25xWm1TSHYwcHdR?oc=5",
-              "sentiment": -0.382,
-              "relevance": 0.753,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 69,
-            "zscore": 0.25,
+            "count": 74,
+            "zscore": 0.42,
             "spike": false
           }
         },
@@ -4107,11 +4107,11 @@
       "moves": [
         {
           "date": "2026-12-04",
-          "return_pct": -3.07,
-          "zscore": -0.79,
+          "return_pct": -3.71,
+          "zscore": -0.97,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": -1.43,
+          "market_return_pct": -1.47,
           "events": [
             {
               "source": "googlenews_uranium",
@@ -4381,7 +4381,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.18,
+            "zscore": 0.17,
             "spike": false
           }
         },
@@ -4419,8 +4419,8 @@
             }
           ],
           "coverage": {
-            "count": 4,
-            "zscore": 0.16,
+            "count": 3,
+            "zscore": -0.09,
             "spike": false
           }
         },
@@ -4498,7 +4498,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.55,
+            "zscore": -0.56,
             "spike": false
           }
         },
@@ -4622,7 +4622,7 @@
           ],
           "coverage": {
             "count": 32,
-            "zscore": 0.49,
+            "zscore": 0.48,
             "spike": false
           }
         },
@@ -4661,7 +4661,7 @@
           ],
           "coverage": {
             "count": 35,
-            "zscore": 0.87,
+            "zscore": 0.86,
             "spike": false
           }
         },
@@ -4700,7 +4700,7 @@
           ],
           "coverage": {
             "count": 58,
-            "zscore": 3.57,
+            "zscore": 3.53,
             "spike": true
           }
         },
@@ -4739,7 +4739,7 @@
           ],
           "coverage": {
             "count": 36,
-            "zscore": 1.19,
+            "zscore": 1.17,
             "spike": false
           }
         },
@@ -4777,8 +4777,8 @@
             }
           ],
           "coverage": {
-            "count": 31,
-            "zscore": 0.73,
+            "count": 32,
+            "zscore": 0.82,
             "spike": false
           }
         },
@@ -4816,8 +4816,8 @@
             }
           ],
           "coverage": {
-            "count": 46,
-            "zscore": 2.53,
+            "count": 47,
+            "zscore": 2.64,
             "spike": true
           }
         }
@@ -5071,11 +5071,11 @@
       "moves": [
         {
           "date": "2026-12-04",
-          "return_pct": -2.96,
-          "zscore": -1.01,
+          "return_pct": -3.34,
+          "zscore": -1.14,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": -1.43,
+          "market_return_pct": -1.47,
           "events": [
             {
               "source": "googlenews_robotics",
@@ -5086,25 +5086,25 @@
               "event_type": "earnings"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist - MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5",
-              "sentiment": -0.625,
-              "relevance": 0.51,
+              "source": "googlenews_robotics",
+              "title": "Xtend AI Robotics (NYSE:XTND) - Stock Analysis - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwMnZZUkRxZm1XbkwzZzcyclhRdnFtelhMTmFWVzd0RHcyVDd4ckM1TENUSExrUk1VbUFoU3RqV1ZDZzduWGl3c1J5ZU53aFBWQktCcGZjS1ZYTGxkMmxjRFBWUVNiZzM0VE92LXRQOS1CT245M2hZMXdfS1RLQQ?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
               "event_type": "other"
             },
             {
-              "source": "googlenews_macro",
-              "title": "US loses jobs in November, missing expectations ahead of Fed meeting - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNl9xS2liMTM3d3ZiSGJrUmxrb1Q0LXY3d1hOQkd4T21yd3FNb0F5WWd5OVQ4Y3JBQ1RERDE0TnQzRkFjT2hOVWlmZ0hITGJZSVF2TnlZZUMzWVIyN1FiZFBQT3JtUWtIYngtTjNNWXdnVURFa25jd3pVWTFZdmxDQzJhY2lHd3RnYy1GZWJ4SEdyWi1CUmtLLWs5SQ?oc=5",
-              "sentiment": -0.542,
-              "relevance": 0.49,
-              "event_type": "fed"
+              "source": "googlenews_robotics",
+              "title": "What Is Lifting Xtend AI Robotics (NYSE:XTND) Penny Stock 7% as a USD 40.5 Million STRIKER Order Anchors Its Backlog? - kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRlR1dTgwcWdSMWdRSEwxNFpHZnk1WXdENWpvcUlaaFJDdzI0Z3JCeVNidlRNbjVwaUs2dm5mdnRxVld0dnpaVFg3MUdOMzRMdS1wZklLZGUyMkkxcms2TnllUEhfbWRySjhEdE12NWhlLTEydzRwNTRRUWxjLXdqZC1zTDJPNWVBY19ERzlEeDdGcDVJVE0tckYyUUZWcUVaaUdld01tSTJROHQ3eW85Qi1TcVQ3MmR3OFJfaGRSQlJfR3lFMVpmWnhBM1hVRENVVFUxLVM2NFhDQ0xFUFVXdElsbzV5aDRSY3VOOGJ0Y1M?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
+              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -0.63,
+            "count": 3,
+            "zscore": 0.1,
             "spike": false
           }
         },
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 156,
-            "zscore": 6.98,
+            "count": 155,
+            "zscore": 6.93,
             "spike": true
           }
         },
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-04",
-      "return_pct": -5.99,
-      "zscore": -1.67,
+      "return_pct": -8.74,
+      "zscore": -2.63,
       "max_abs_z_recent": 4.11,
       "recent_days": 10,
       "benchmark": "BTC",
@@ -6041,8 +6041,8 @@
     },
     "equity": {
       "date": "2026-12-04",
-      "return_pct": -1.43,
-      "zscore": -0.77,
+      "return_pct": -1.47,
+      "zscore": -0.8,
       "max_abs_z_recent": 3.73,
       "recent_days": 10,
       "benchmark": "SPX",
