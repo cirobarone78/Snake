@@ -1,29 +1,29 @@
 # 🧭 Screener narrative crypto
 
-_Foto del momento (snapshot: **2026-12-03 07:16 UTC**) — **non è una previsione.**_
+_Foto del momento (snapshot: **2026-12-04 07:08 UTC**) — **non è una previsione.**_
 
 ## 🔥 Narrative in forza ora
 
 | # | Narrativa | Segnale | Forza | 24h | Mcap | Coin guida |
 |--:|---|:-:|--:|--:|--:|---|
-| 1 | Crypto-Backed Tokens | hot | 1.00 | +16.1% | $282M | wrapped-steth, wrapped-bitcoin, wrapped-beacon-eth |
-| 2 | Robinhood Chain Stocks Ecosystem | hot | 0.96 | +1.1% | $154M | spdr-s-p-500-etf-trust-robinhood-tokenized-stock, nvidia-robinhood-tokenized-stock, spacex-robinhood-tokenized-stock |
-| 3 | Tokenized Exchange-Traded Funds (ETFs) | hot | 0.95 | +2.1% | $895M | semicon-bull-3x-etf-bstocks-tokenized-stock, nasdaq-xstock, sp500-xstock |
-| 4 | Tokenized Exchange-Traded Product (ETPs) | hot | 0.95 | +2.1% | $895M | semicon-bull-3x-etf-bstocks-tokenized-stock, nasdaq-xstock, sp500-xstock |
-| 5 | Reality Ecosystem | hot | 0.93 | +0.1% | $205M | spacex-reality-protocol, nvidia-rstock-2, invesco-qqq-rstock |
-| 6 | Bank-Issued Stablecoin | hot | 0.90 | -0.4% | $221M | societe-generale-forge-eurcv, eurite, usd-coinvertible |
-| 7 | Remora Markets Tokenized rStocks | hot | 0.89 | -0.6% | $177M | nvidia-rstock-2, invesco-qqq-rstock, alphabet-rstock |
-| 8 | Data Availability | hot | 0.89 | +0.3% | $4.8B | near, celestia, unibase |
+| 1 | Crypto-Backed Tokens | hot | 0.99 | +16.7% | $331M | wrapped-steth, wrapped-bitcoin, wrapped-beacon-eth |
+| 2 | Bridged-Tokens | hot | 0.95 | +1.9% | $308M | binance-bridged-usdt-bnb-smart-chain, usdt0, binance-bridged-usdc-bnb-smart-chain |
+| 3 | PolitiFi | hot | 0.94 | +1.9% | $323M | official-trump, melania-meme, constitutiondao |
+| 4 | Rollup | hot | 0.92 | +4.6% | $1.6B | arbitrum, starknet, optimism |
+| 5 | Bitcoin Sidechains | hot | 0.92 | +2.3% | $795M | blockstack, starknet, merlin-chain |
+| 6 | Data Availability | hot | 0.90 | +4.4% | $5.0B | near, celestia, unibase |
+| 7 | SideChain | hot | 0.88 | +1.3% | $1.0B | blockstack, starknet, gnosis |
+| 8 | Tokenized Exchange-Traded Funds (ETFs) | hot | 0.87 | +1.1% | $882M | semicon-bull-3x-etf-bstocks-tokenized-stock, sp500-xstock, nasdaq-xstock |
 
 ## 📉 In calo / rischio ora
 
 | Narrativa | 24h | Mcap | Coin guida |
 |---|--:|--:|---|
-| TimeFi | -14.1% | $758M | pieverse |
-| Trading Card RWA Platform | -12.9% | $144M | collector-crypt, collect-on-fanable, charred-treasures |
-| DeFAI | -11.1% | $619M | derive, velvet, cortex-2 |
-| Venice Ecosystem | -10.6% | $1.2B | venice-token, diem, dolphin-2 |
-| Options | -9.7% | $1.8B | rain, derive, hegic |
+| Prediction Markets | -11.4% | $1.3B | rain, overtime, dexsport |
+| Fan Token | -11.1% | $135M | fight-2, croatian-ff-fan-token, galatasaray-fan-token |
+| Gambling (GambleFi) | -10.1% | $1.7B | rain, shuffle-2, rollbit-coin |
+| Proof of Work (PoW) | -9.6% | $1072.1B | bitcoin, zcash, dogecoin |
+| Robinhood Chain Meme | -9.6% | $145M | cash-cat, degen-base, little-john |
 
 ---
 > **Forza** = mossa 24h + turnover (volume/market-cap), robusta agli outlier; micro-cap filtrate come rumore. Questa è la **rotazione attuale**, non una previsione: il potere predittivo storico richiede l'accumulo della history (in corso).
