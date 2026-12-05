@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:35:00+00:00",
+  "generated_at": "2026-12-05T12:36:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -8,6 +8,45 @@
       "name": "Bitcoin",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-05",
+          "return_pct": -6.97,
+          "zscore": -1.46,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -6.97,
+          "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSkVkak1vUTdPeUVwSG9QSXltU3FPd2R4ckNpSllNRFYyQVVfMnE5SG04aTZWcC1sbHRjU1ZYeXpPZWxrTFBUR05ad1Jhakhwclg3Z0JwMTNhYVdyN3V0ZzFtVUxkX0QzLUpFNXk1LVhLOTh4SXVXbEpLeXdDZkRiREt4WFF4N3ZYZGJicE5YQ2FlUGw0cEFXaW4wYVBLaWh4?oc=5",
+              "sentiment": -0.511,
+              "relevance": 0.804,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "If History Is Any Guide, This Cryptocurrency Will Skyrocket in Price in 2027 - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWlOTFpsVnVZbDFvdzZrb0NvUVJTR3BnSkNjYlZhRC1xc01LanF4VnJ3M0R4SDBqZGhsRUFncklVVC04UlJjazlXaXg2SUxIZW9YM0lRRTlJVnY3TFJfMll2NFd4cTRPLUlTTmktQzR5TEhPNjVxWDVDeDBmcTN1TEdKbDFSbFpyenU4UzlZMDNlYVNTM2tFWkR0eDB5YkN5N0ZMQ0h3Z3l3TWxzZmxJZHdxM2UyLV9MM3c?oc=5",
+              "sentiment": -0.44,
+              "relevance": 0.776,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMUNONVh3djNTNXVwaVRuWGxXYVpRVzFNaGFmekdiSjd3a0Q3aGpaWThZZ0tZMWlsNER4LTF5Z1FNNk8yU0k4eWdCOWtEVDJ2eEc5WFpOeVpfZnhXaDFiSDlmRXFhNmNOTkxWU0g2dGJHemhUNGRRem9tbEM2eE9LNEszUnZZa21vTHppem50dy1zaHpKajRPU2V0VjFCdW1sUFQ3akZoTmdhbmhQaC1obzRhSmlDSXhEU2xSRTVvd2lFZVppZzY3ZkxwbzlOb1ZYVTU1Znl6ZG9uZllKSWYyZ3Zkb04?oc=5",
+              "sentiment": -0.856,
+              "relevance": 0.742,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 30,
+            "zscore": -2.64,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-04",
           "return_pct": -14.03,
@@ -18,7 +57,7 @@
           "events": [
             {
               "source": "googlenews_btc",
-              "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls. - Yahoo Finance",
+              "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls - Yahoo Finance",
               "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMUNONVh3djNTNXVwaVRuWGxXYVpRVzFNaGFmekdiSjd3a0Q3aGpaWThZZ0tZMWlsNER4LTF5Z1FNNk8yU0k4eWdCOWtEVDJ2eEc5WFpOeVpfZnhXaDFiSDlmRXFhNmNOTkxWU0g2dGJHemhUNGRRem9tbEM2eE9LNEszUnZZa21vTHppem50dy1zaHpKajRPU2V0VjFCdW1sUFQ3akZoTmdhbmhQaC1obzRhSmlDSXhEU2xSRTVvd2lFZVppZzY3ZkxwbzlOb1ZYVTU1Znl6ZG9uZllKSWYyZ3Zkb04?oc=5",
               "sentiment": -0.856,
               "relevance": 0.942,
@@ -42,8 +81,8 @@
             }
           ],
           "coverage": {
-            "count": 174,
-            "zscore": 1.47,
+            "count": 175,
+            "zscore": 1.49,
             "spike": false
           }
         },
@@ -202,45 +241,6 @@
             "zscore": 1.0,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-12",
-          "return_pct": -3.54,
-          "zscore": -1.77,
-          "classification": "market-wide",
-          "severity": "notable",
-          "market_return_pct": -3.54,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "U.S. inflation is already bad enough. It might get worse. - MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYzl0dDJxRWlxV2ZHNHpHZTBZakRfSnAwNHV4cXYxTEFYSnNBbG81c0U1aFAtWUlmZU5oWk5uZzJ3RXJDek1IQ2doWXgtQlBCX2tZcE8xTDRNcGltUDRVWFlvTzhKejR0WEtld0hyTHJROHh4bzZvZmQ1bEcxWFlZaXpUSjhsUkxhZzRod0ZvLXhyNjFTSzdrNGFXT0lNZw?oc=5",
-              "sentiment": -0.765,
-              "relevance": 0.906,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Price Analysis: Can BTC Hold $70K After a Brutal $10K Weekly Drop? - CryptoPotato",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd1ctLW5FSmM1ZlZRYk5qdFN4WkhMcTJ3Q20talBlb0tlVm5ZS1RpeXpkWEczcVlUZElQUWFVa0lKTlFkMXRhdW5OM2ZQWVhudFFsc3ZjcnY5bTlQZFBKRTgzZXdvMFJwMVNOM2RzNGhJMVd2a3VnQmF6SzdLcWo4MnVSNzI2WDJfVnp2V1BMcVMxSnRaSGZCZ0lyemo?oc=5",
-              "sentiment": -0.735,
-              "relevance": 0.894,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Gained 7% in September, but NEAR and Arbitrum Reportedly Surged 187% and 137% - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR044NkY4NHp5Mi00OEZKMGduX3BMcmxaQjVIZHROWkVCNTRTc0w1SjBsMHhDV09HVDAxRTVJVzl4b09hSXJDZVE2ZHFFVTdpdEFqZi1kT2xrNGM2YnhNVjVvR2ZOUzFac2VEeHE4SE8xTXRaaGk2QnpJVUNmaHhxd21SNDZKaDRzN2NLb1M1WWY1Sjd5Z2lWR1FPYk4?oc=5",
-              "sentiment": -0.705,
-              "relevance": 0.882,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 119,
-            "zscore": 0.61,
-            "spike": false
-          }
         }
       ]
     },
@@ -249,6 +249,45 @@
       "name": "Ethereum",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-05",
+          "return_pct": -6.12,
+          "zscore": -1.25,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -6.97,
+          "events": [
+            {
+              "source": "googlenews_eth",
+              "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkNaYmtadzU5VmFiTWdjYl94U0RjdjBiNVVLY2JXTXVZQ3FncUNGdk5ROFYtUFFHeDVuNDRNSmF6RWZZeDNrOEYtU1pLaVV2Q1hjTWJQd1B6dFBDTnRqVDIyc0k1WlkwTnFxN0d6S1hxRlhNUTV5c2FScEQ3aVFfR3lubm9ETkRmaWtCZzlkcDJVSTZReW1md1VZQ25oNDVpaVZMTTBmWVVUZEpBMzZpenNPRFpscXPSAbwBQVVfeXFMUG4zWHhuelpwREg5clFQVDRKdFM0Z05hWUtWdDhYWG13ZUlnTDEzNVlDbjR0cEdlSlUxbFFLY0FUWk9CbmJicWc0a2tMUFhLdzNhbWpCZ0VUTWtEdkNQZFN1UnZIUmhyQjBmVUZocUpMbGRORnhBNU1QS1hkNjYtSDQtbVcxdUZSV1N2NlE3d1RVWWhUbTFkM2JZWkU1QThya2FoTW4zcmdobDhja2wyZVFISlI5LTlHLUpvWFE?oc=5",
+              "sentiment": -0.71,
+              "relevance": 0.884,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "Crypto Today: Losses deepen for Bitcoin, Ethereum, XRP as quantum fears persist - www.tmgm.com",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkEwN0VvdUhtUjZNdlc2NE1vd2Z2MkN2OW1xcGtPVWNzUXBOVDFmYlp0UGZYRXpSWlltTEV4MUZaZDJPakE1dHc3ekVVTUQwUUZJZFZDLTVqdjJ0OTRUQXRBQklEcjBhbHZZb2RQUnlXa3lQR3NETVducVpOV1VpZWluMDFndE0tb3NXa2xYdzMxQzk5SXc2cU93WHNRNFpOYjRfRHVJX3pfMU5TRkp2bHVnN0dZMkpaczFucGhNZDlDY1pQYzJrN05yaXNvMXQybUZfRkRkSWVPSGIxQUE?oc=5",
+              "sentiment": -0.67,
+              "relevance": 0.868,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "Ethereum lost 12.26% in a single session to $1,413.95, its lowest level in this year-long slide - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZG1JTjBqREcxRnFSeG8wMGMxc0Zjell1UmpKRXJXX2pyVV80SXJ4WWo0V2lYaHZFMm1JWGI3bWxOQXgtWEtacTdEcWxpLWxRcmdRN0Y4VmxNUk9LNUR2OWpJVGZrQWh0SzFfYjluQ3IxdjF3MGo3bVBuN0lvRXhmMmEzQm54WXlacXQyME5jcFZmMTVObkdLbXd0ZkhkeXRLUmdIMlNXQ2h4X1gtZ0drallxb200aGhjWmc1SjNpWmR6U19TUnBV?oc=5",
+              "sentiment": -0.599,
+              "relevance": 0.84,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 21,
+            "zscore": -2.69,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-04",
           "return_pct": -12.33,
@@ -283,8 +322,8 @@
             }
           ],
           "coverage": {
-            "count": 88,
-            "zscore": 0.56,
+            "count": 90,
+            "zscore": 0.66,
             "spike": false
           }
         },
@@ -443,45 +482,6 @@
             "zscore": -0.08,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-13",
-          "return_pct": -4.42,
-          "zscore": -1.48,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -4.34,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "Peter Schiff Warns US Economy is in ‘Final Stages’ of Collapse, Says AI Boom is Masking Broader Recession - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOOFBobFdwYVN1eHNoS01yTkE4SWcwaVBlbUNGU2dlWW5FZHJpX25ZM1EtLUw4TWJXc3VHcy0ybW9id2NIblI5RFRMVEZWQXlZUkVBOUt1X3c0bHlzZmM2WkxZaHB4TENkNkRLNHpZZ0RMMVJUN1oza3diWlF1U1I3QlB3bUZpbEo0VkY2M3U3RlNFZ0cta01fdTdmVm5kS0tmLTFwMV9TU1FVMnZyRmc0UVVTM1AzT2piY0w0YV9KdVB2Y3hTR2ZnUExzVjFBS1FjSThyWlljYm4yMVlRWERBMDBsQTVHazAwQUdiNE1zTmZJOXJvTk1iZXBxM0VlaEVJWjNPLW9BbmpjRHlMZ2dlXzhRai1ha0VOdHZjUlNZeTdCTlpiWl91XzhtX3dXQQ?oc=5",
-              "sentiment": -0.751,
-              "relevance": 0.9,
-              "event_type": "macro"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Fed’s Collins Says Inflation Fight Outweighs Housing Woes - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLWNWM3ptZWVMSTZ2Nm1jY2JQU1pXZ3l1Q01qdzAwV1YwbGxPN2JIY19pTmNiTmV5eFA3c1lkQklsX2JKV1BuM2haS09HU21XSk5DT3FvRG5vSkEyNGlLalJMNTZfQ3hCTlM5SVBGY3NBb2xDTloyYmtidHdKNE5YZnNUREI3dk5ZQ01UdVpKaC1MQkJJbkF0V2o5QS1RQQ?oc=5",
-              "sentiment": -0.67,
-              "relevance": 0.868,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "‘Everybody needs to prepare’: Market expert warns of December shock that puts Americans at high risk. Act by Dec. 8 - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMHNuQmQ5eXJHTHlsSnJEUkFGaDFZT2tUNDRjTzI2Z3ZjdFJwUUo3eXktSEFvRWFER2hsUTZvWHc3M0RPRzdsbGJTelRYczU4RzVLNFJzTDFaenFmQ3piRDRsQnQwOG1EM21mVDBYYXZjN3d5aTFGdndUckVJUWNOclFwdExnb2JQSmpjdmUyaFY4M3JYQkFqSXZSNnp0TGFkN2Z1Yg?oc=5",
-              "sentiment": -0.625,
-              "relevance": 0.85,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 89,
-            "zscore": 0.78,
-            "spike": false
-          }
         }
       ]
     },
@@ -490,6 +490,45 @@
       "name": "Solana",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-05",
+          "return_pct": -4.52,
+          "zscore": -0.71,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -6.97,
+          "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "AI-driven inflation pressures Federal Reserve on rate decisions - Crypto Briefing",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTJoblZKV0RqNlV6MS1DTllsZ1JBaXFtU051V2FnTFpzV2w0RUNtY1h4WEVHTW5aNXBrdVBFZU5IUHl0akFGMmNyYklFd05RZFd6R29PUklYTHRCQ1haZjRHemRXRkNCZWJBNll0VF9WSHV0aDA2WUNkaHN1Uk4xeExZRkxBVWdpYTM3TGdENXAtUXRaUEE?oc=5",
+              "sentiment": -0.318,
+              "relevance": 0.727,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Eyes turn to Fed rate decision after surprise US job losses - Anadolu Ajansı",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFhsSzRsVE9LcmhIc2xaX19yN2E5aHZRVThqdkhJNHA3b1Zlbk1IVzFJZ1JkYkpXZXN6RFlkOWRGUUY2MnZ5bWVBYWtkSUVieDA0aWpGSWJYczNUbVZQeFBnck9ueXVWbkFvV2ZrRVdrNDZobWR4SEhiUGd1WGhZQS1NdkdjOG9EeDFrZF9vTlFJWmxwRG1pbGZHRXJQZ2NSaWc?oc=5",
+              "sentiment": -0.153,
+              "relevance": 0.661,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist - MarketWatch",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5",
+              "sentiment": -0.625,
+              "relevance": 0.65,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 2,
+            "zscore": -2.92,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-04",
           "return_pct": -16.3,
@@ -507,19 +546,19 @@
               "event_type": "other"
             },
             {
+              "source": "googlenews_fed",
+              "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike - Global Finance Magazine",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5",
+              "sentiment": -0.625,
+              "relevance": 0.85,
+              "event_type": "fed"
+            },
+            {
               "source": "googlenews_sol",
               "title": "Solana unveils post-quantum plans after FUD triggers 12% price drop for SOL — Is $56 next? - AMBCrypto",
               "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSFB5QzU0UlMwU0QtdzhFS2g2UjRSOGttR2ppV2loQzJER19Bbm1KUEZCRTdPM21LbWVXb1R5ZTltdTZLSE1ZaFZqa3RtQ3EwZzhTZkJhQ2pBYjd5VUhZS29lRzRxeENacUlqQVliSnBLU1h5M2pueHkzRk9KU2RhRkZFZXhYZE9sYkdiY2hQRXhRMVRmb3BFbVg0TTZfMmJwUGJSUjVwaHdJREFZ?oc=5",
               "sentiment": -0.604,
               "relevance": 0.841,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Ethereum and Solana Have Formed Death Crosses: What Does History Say Happens Next? - 24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUHoyNlFJWnFaYTFORmVEZjJzSlBoZnF6N0YxRnRZakhMLXlVYVNHNTd0bmI4aVFUTW5zWDJYTnFUVHpUV1B6MzRrNG4wWXBDcWdIVU9JdXZQSVBrQ04tdmtZcXgzZXVqU2M1SG5tZS1uS0xUY1g1MDlLaldORTFrRkNRbzRJMmtmVTlrcmZuZlQtX00tSVdpR0tsRnI2UVgzdndiQmNCaEl4aEs2eFdmZ0pBb0JJSHhyS2owNmhLNHg4dUhVc1B0anBJOURKVHFlOXltaktn?oc=5",
-              "sentiment": -0.599,
-              "relevance": 0.84,
               "event_type": "other"
             }
           ],
@@ -684,45 +723,6 @@
             "zscore": -0.41,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-13",
-          "return_pct": -4.37,
-          "zscore": -1.59,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -4.34,
-          "events": [
-            {
-              "source": "googlenews_sol",
-              "title": "Solana price faces a brutal death cross: could SOL crash below $70? - Invezz",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUzMxTDVQc3FEczNURGo0eWlfZ21Da0dJSFo1bjlmaG1NMVBGYnFDdGNRRDZYeDFlVlNJYjRzb2ZhcTBrNkFiSWhZLVpXRVp4UVR6dlRtN3dNODBoUTJqTFlMMU5JWXdyYm95Q29qTlB4X0hrMDBFZktMX1BvdGNhai1XNG9uZWN6MEZIZ043UHZXTjhiWThUVkV6aUpHYWE5WWc?oc=5",
-              "sentiment": -0.893,
-              "relevance": 0.957,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Solana price faces a brutal death cross: could SOL crash below $70? - Cryptonews.net",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rQ1NGelhVWThvSVJUXzl3S09rek8zc3k1cl9sS1VnZ1hSelhULVdEMU1lXzNRRHNtX0lHMVNUbE1oTGtIcmFUSUtxU0NYZ1RWOGpxMGhiRVdtRUE?oc=5",
-              "sentiment": -0.893,
-              "relevance": 0.957,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Peter Schiff Warns US Economy is in ‘Final Stages’ of Collapse, Says AI Boom is Masking Broader Recession - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOOFBobFdwYVN1eHNoS01yTkE4SWcwaVBlbUNGU2dlWW5FZHJpX25ZM1EtLUw4TWJXc3VHcy0ybW9id2NIblI5RFRMVEZWQXlZUkVBOUt1X3c0bHlzZmM2WkxZaHB4TENkNkRLNHpZZ0RMMVJUN1oza3diWlF1U1I3QlB3bUZpbEo0VkY2M3U3RlNFZ0cta01fdTdmVm5kS0tmLTFwMV9TU1FVMnZyRmc0UVVTM1AzT2piY0w0YV9KdVB2Y3hTR2ZnUExzVjFBS1FjSThyWlljYm4yMVlRWERBMDBsQTVHazAwQUdiNE1zTmZJOXJvTk1iZXBxM0VlaEVJWjNPLW9BbmpjRHlMZ2dlXzhRai1ha0VOdHZjUlNZeTdCTlpiWl91XzhtX3dXQQ?oc=5",
-              "sentiment": -0.751,
-              "relevance": 0.9,
-              "event_type": "macro"
-            }
-          ],
-          "coverage": {
-            "count": 62,
-            "zscore": 1.03,
-            "spike": false
-          }
         }
       ]
     },
@@ -731,6 +731,45 @@
       "name": "Chainlink",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-05",
+          "return_pct": -4.58,
+          "zscore": -0.88,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -6.97,
+          "events": [
+            {
+              "source": "googlenews_link",
+              "title": "LINK slides over 11% amid strong selling pressure and negative technical signals - Traders Union",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZzBxOUNjT3FUNzB2LXFiS015R1RCUzdjdkk1Uldqcld1REZVR3ZDek5sQTBsMHdDZV9uZGV0X3NQWUlfdVRtZGVkdG4tQVdpcUpZYzhhVE5jMmVtcm8zd3VqYnNEZ3pCR2FkaEVuTXlfMW9NLU1zRElMMTRCbktOSFRMeTdLMXVuSXo5Q3ZKY1pWR0hlMWg2M294S3J6QU5GeXdpQnJn?oc=5",
+              "sentiment": -0.382,
+              "relevance": 0.753,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "AI-driven inflation pressures Federal Reserve on rate decisions - Crypto Briefing",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTJoblZKV0RqNlV6MS1DTllsZ1JBaXFtU051V2FnTFpzV2w0RUNtY1h4WEVHTW5aNXBrdVBFZU5IUHl0akFGMmNyYklFd05RZFd6R29PUklYTHRCQ1haZjRHemRXRkNCZWJBNll0VF9WSHV0aDA2WUNkaHN1Uk4xeExZRkxBVWdpYTM3TGdENXAtUXRaUEE?oc=5",
+              "sentiment": -0.318,
+              "relevance": 0.727,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Eyes turn to Fed rate decision after surprise US job losses - Anadolu Ajansı",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFhsSzRsVE9LcmhIc2xaX19yN2E5aHZRVThqdkhJNHA3b1Zlbk1IVzFJZ1JkYkpXZXN6RFlkOWRGUUY2MnZ5bWVBYWtkSUVieDA0aWpGSWJYczNUbVZQeFBnck9ueXVWbkFvV2ZrRVdrNDZobWR4SEhiUGd1WGhZQS1NdkdjOG9EeDFrZF9vTlFJWmxwRG1pbGZHRXJQZ2NSaWc?oc=5",
+              "sentiment": -0.153,
+              "relevance": 0.661,
+              "event_type": "fed"
+            }
+          ],
+          "coverage": {
+            "count": 4,
+            "zscore": -1.59,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-04",
           "return_pct": -12.44,
@@ -748,25 +787,25 @@
               "event_type": "other"
             },
             {
+              "source": "googlenews_fed",
+              "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike - Global Finance Magazine",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5",
+              "sentiment": -0.625,
+              "relevance": 0.85,
+              "event_type": "fed"
+            },
+            {
               "source": "googlenews_macro",
               "title": "US loses jobs in November, missing expectations ahead of Fed meeting - Yahoo Finance",
               "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNl9xS2liMTM3d3ZiSGJrUmxrb1Q0LXY3d1hOQkd4T21yd3FNb0F5WWd5OVQ4Y3JBQ1RERDE0TnQzRkFjT2hOVWlmZ0hITGJZSVF2TnlZZUMzWVIyN1FiZFBQT3JtUWtIYngtTjNNWXdnVURFa25jd3pVWTFZdmxDQzJhY2lHd3RnYy1GZWJ4SEdyWi1CUmtLLWs5SQ?oc=5",
               "sentiment": -0.542,
               "relevance": 0.817,
               "event_type": "fed"
-            },
-            {
-              "source": "googlenews_link",
-              "title": "LINK weakens as downward momentum and seller pressure prevail - Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkJ5S1Y1ZjE4aFc2MjlTeVpTN09vYnpybUF3VGJqQkVRR1ZIVFc2aUlQcWNaVHZMLXNranJ3WXhMQzdJRG4zMFNYdzNvWWlXLXowcVVwR0FYUlVFN0J2U3VqMGlmN3BzOHJjRUVUdzdXRGpHQ0FQSDNfa3QxS2ZzZU9PVU9yblBvOUNDZzNCNTJ2RXRWb0ZWUHl5WjBUUEpWX2lqRg?oc=5",
-              "sentiment": -0.542,
-              "relevance": 0.817,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 13,
-            "zscore": -0.78,
+            "count": 14,
+            "zscore": -0.69,
             "spike": false
           }
         },
@@ -925,45 +964,6 @@
             "zscore": -1.59,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-05",
-          "return_pct": -6.92,
-          "zscore": -1.9,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -5.55,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "The Federal Reserve's Initial November Inflation Forecast Has Arrived, and Things Are Getting Downright Ugly for Wall Street - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNERhRGl3WEg0VVdfNTJiRG5fS0RJRmVWOS1zVm4yYWJFb3RlaFlqSW5LN2xfV0cwdVZkbGI2d2gxcWJGV1JKdTZkY2hxTTJDOFhpZVZvRGM2Q3hFSEpCR2hvRFZudG1vMlNrMDVpUDF0Y0FqMms0R0hCeFFpNjltQ1ctRXBDTnJ6NFVjXzU0dEhyZ203bjA4ZUlvWDNTODRRVWRFT0NWdzhwRGR1NlljNnhRQUkwNDVsQXMtcUM5dHgwMFVMLXlLNlZ2b2dmVm05elJIeA?oc=5",
-              "sentiment": -0.735,
-              "relevance": 0.894,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "JPMorgan warns Fed Chair Kevin Warsh his job could be in jeopardy - Rolling Out",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2V2o0NUxFaGZjYjNIUG5WVlB2R1d5TEVtNXAwdjVUZG1PYWU2V0ZodFJrZjFudjV0MEhKMjBaZ0NvelAyNmFidDRDUzNzUnJKbjJ3YWNrZ2psMFIzaWJ2N1hMNmhGNEl0X2t3eHViTU9jeFk?oc=5",
-              "sentiment": -0.542,
-              "relevance": 0.817,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "The Federal Reserve's Initial November Inflation Forecast Has Arrived, and Things Are Getting Downright Ugly for Wall Street - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFVfQVktUmNubUdnTm5YYWNwa2s4ZzRLSWxpYnZDRDJIaklIQmdFUnNnX2tOQ2plOXlXeG9BcTVpQkw5dXJrdEQ5VEJWMy0wT0h1dF9HTkdmcUdOY1RsbEd5b19waDdacG13RnRWTmtNYk9pdWFOOGZTWGhmUzJ0Y1RVWUlucE5od2xRcDB0dWFBeVN0dV9ucHlrMmh4Y1ZwV3RwUy04RHBpdmda?oc=5",
-              "sentiment": -0.511,
-              "relevance": 0.804,
-              "event_type": "inflation"
-            }
-          ],
-          "coverage": {
-            "count": 33,
-            "zscore": 1.7,
-            "spike": false
-          }
         }
       ]
     },
@@ -972,6 +972,45 @@
       "name": "Polygon",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-05",
+          "return_pct": -5.66,
+          "zscore": -1.29,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -6.97,
+          "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "AI-driven inflation pressures Federal Reserve on rate decisions - Crypto Briefing",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTJoblZKV0RqNlV6MS1DTllsZ1JBaXFtU051V2FnTFpzV2w0RUNtY1h4WEVHTW5aNXBrdVBFZU5IUHl0akFGMmNyYklFd05RZFd6R29PUklYTHRCQ1haZjRHemRXRkNCZWJBNll0VF9WSHV0aDA2WUNkaHN1Uk4xeExZRkxBVWdpYTM3TGdENXAtUXRaUEE?oc=5",
+              "sentiment": -0.318,
+              "relevance": 0.727,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Eyes turn to Fed rate decision after surprise US job losses - Anadolu Ajansı",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFhsSzRsVE9LcmhIc2xaX19yN2E5aHZRVThqdkhJNHA3b1Zlbk1IVzFJZ1JkYkpXZXN6RFlkOWRGUUY2MnZ5bWVBYWtkSUVieDA0aWpGSWJYczNUbVZQeFBnck9ueXVWbkFvV2ZrRVdrNDZobWR4SEhiUGd1WGhZQS1NdkdjOG9EeDFrZF9vTlFJWmxwRG1pbGZHRXJQZ2NSaWc?oc=5",
+              "sentiment": -0.153,
+              "relevance": 0.661,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_pol",
+              "title": "POL falls as sellers dominate short-term trend - Traders Union",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkpiZUxjNHR1WVNrMDlUTHVTN0xabll2SHNaZlFXdVhGdE9wbDlUbXBWa3V1UFlmU0FScHgwNmVFbUhNdWM0UzUtMkpQSWR1X1hUNWM2M19MR0tYOG16Y0UzUlFqYlh2VExLcVVTM3VKYVk1bGxhd0hvS2JhanJpdTFiaXVKaU1nNzMwMG1hQzZLc3RqTTZSdnBHZmlDVEVkQno0RnV3?oc=5",
+              "sentiment": -0.128,
+              "relevance": 0.651,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 2,
+            "zscore": -0.49,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-04",
           "return_pct": -10.81,
@@ -989,25 +1028,25 @@
               "event_type": "other"
             },
             {
+              "source": "googlenews_fed",
+              "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike - Global Finance Magazine",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5",
+              "sentiment": -0.625,
+              "relevance": 0.85,
+              "event_type": "fed"
+            },
+            {
               "source": "googlenews_macro",
               "title": "US loses jobs in November, missing expectations ahead of Fed meeting - Yahoo Finance",
               "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNl9xS2liMTM3d3ZiSGJrUmxrb1Q0LXY3d1hOQkd4T21yd3FNb0F5WWd5OVQ4Y3JBQ1RERDE0TnQzRkFjT2hOVWlmZ0hITGJZSVF2TnlZZUMzWVIyN1FiZFBQT3JtUWtIYngtTjNNWXdnVURFa25jd3pVWTFZdmxDQzJhY2lHd3RnYy1GZWJ4SEdyWi1CUmtLLWs5SQ?oc=5",
               "sentiment": -0.542,
               "relevance": 0.817,
               "event_type": "fed"
-            },
-            {
-              "source": "googlenews_pol",
-              "title": "POL falls as seller pressure intensifies near session low - Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa1kwZ2pBU2xwMlN1QTNRaTZicGoxTGtyMnVtdkFfVmxJcHRmVFRSdTJKTWlyZG04aXFpby1HVEluaXpOY1hEcnFkdGktWTdYME1vbThhSXMyQnFBWW4tMS0tMnJfcVFFUFZLQk44eV9xUm9wVWJjXzNVNE5mN2REbkxyLUt1cmpRdFAwSWlNU0h3OHFEOHVJdjF2SWtlUWdGcUpzMUdn?oc=5",
-              "sentiment": -0.511,
-              "relevance": 0.804,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 8,
-            "zscore": 0.36,
+            "count": 9,
+            "zscore": 0.51,
             "spike": false
           }
         },
@@ -1045,8 +1084,8 @@
             }
           ],
           "coverage": {
-            "count": 12,
-            "zscore": 1.0,
+            "count": 11,
+            "zscore": 0.85,
             "spike": false
           }
         },
@@ -1164,45 +1203,6 @@
           "coverage": {
             "count": 2,
             "zscore": -0.66,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-13",
-          "return_pct": -4.55,
-          "zscore": -1.32,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -4.34,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "Peter Schiff Warns US Economy is in ‘Final Stages’ of Collapse, Says AI Boom is Masking Broader Recession - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOOFBobFdwYVN1eHNoS01yTkE4SWcwaVBlbUNGU2dlWW5FZHJpX25ZM1EtLUw4TWJXc3VHcy0ybW9id2NIblI5RFRMVEZWQXlZUkVBOUt1X3c0bHlzZmM2WkxZaHB4TENkNkRLNHpZZ0RMMVJUN1oza3diWlF1U1I3QlB3bUZpbEo0VkY2M3U3RlNFZ0cta01fdTdmVm5kS0tmLTFwMV9TU1FVMnZyRmc0UVVTM1AzT2piY0w0YV9KdVB2Y3hTR2ZnUExzVjFBS1FjSThyWlljYm4yMVlRWERBMDBsQTVHazAwQUdiNE1zTmZJOXJvTk1iZXBxM0VlaEVJWjNPLW9BbmpjRHlMZ2dlXzhRai1ha0VOdHZjUlNZeTdCTlpiWl91XzhtX3dXQQ?oc=5",
-              "sentiment": -0.751,
-              "relevance": 0.9,
-              "event_type": "macro"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Fed’s Collins Says Inflation Fight Outweighs Housing Woes - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLWNWM3ptZWVMSTZ2Nm1jY2JQU1pXZ3l1Q01qdzAwV1YwbGxPN2JIY19pTmNiTmV5eFA3c1lkQklsX2JKV1BuM2haS09HU21XSk5DT3FvRG5vSkEyNGlLalJMNTZfQ3hCTlM5SVBGY3NBb2xDTloyYmtidHdKNE5YZnNUREI3dk5ZQ01UdVpKaC1MQkJJbkF0V2o5QS1RQQ?oc=5",
-              "sentiment": -0.67,
-              "relevance": 0.868,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "‘Everybody needs to prepare’: Market expert warns of December shock that puts Americans at high risk. Act by Dec. 8 - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMHNuQmQ5eXJHTHlsSnJEUkFGaDFZT2tUNDRjTzI2Z3ZjdFJwUUo3eXktSEFvRWFER2hsUTZvWHc3M0RPRzdsbGJTelRYczU4RzVLNFJzTDFaenFmQ3piRDRsQnQwOG1EM21mVDBYYXZjN3d5aTFGdndUckVJUWNOclFwdExnb2JQSmpjdmUyaFY4M3JYQkFqSXZSNnp0TGFkN2Z1Yg?oc=5",
-              "sentiment": -0.625,
-              "relevance": 0.85,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 2,
-            "zscore": -0.7,
             "spike": false
           }
         }
@@ -3495,7 +3495,7 @@
           ],
           "coverage": {
             "count": 9,
-            "zscore": 0.82,
+            "zscore": 0.79,
             "spike": false
           }
         },
@@ -3573,7 +3573,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -1.35,
+            "zscore": -1.34,
             "spike": false
           }
         },
@@ -3612,7 +3612,7 @@
           ],
           "coverage": {
             "count": 14,
-            "zscore": 1.4,
+            "zscore": 1.38,
             "spike": false
           }
         }
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 87,
-            "zscore": 0.87,
+            "count": 88,
+            "zscore": 0.9,
             "spike": false
           }
         },
@@ -4015,8 +4015,8 @@
             }
           ],
           "coverage": {
-            "count": 63,
-            "zscore": 0.01,
+            "count": 64,
+            "zscore": 0.04,
             "spike": false
           }
         },
@@ -4130,11 +4130,11 @@
               "event_type": "other"
             },
             {
-              "source": "googlenews_macro",
-              "title": "US loses jobs in November, missing expectations ahead of Fed meeting - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNl9xS2liMTM3d3ZiSGJrUmxrb1Q0LXY3d1hOQkd4T21yd3FNb0F5WWd5OVQ4Y3JBQ1RERDE0TnQzRkFjT2hOVWlmZ0hITGJZSVF2TnlZZUMzWVIyN1FiZFBQT3JtUWtIYngtTjNNWXdnVURFa25jd3pVWTFZdmxDQzJhY2lHd3RnYy1GZWJ4SEdyWi1CUmtLLWs5SQ?oc=5",
-              "sentiment": -0.542,
-              "relevance": 0.49,
+              "source": "googlenews_fed",
+              "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike - Global Finance Magazine",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5",
+              "sentiment": -0.625,
+              "relevance": 0.51,
               "event_type": "fed"
             }
           ],
@@ -5103,8 +5103,8 @@
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": 0.1,
+            "count": 4,
+            "zscore": 0.48,
             "spike": false
           }
         },
@@ -5143,7 +5143,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.67,
+            "zscore": -0.65,
             "spike": false
           }
         },
@@ -5173,16 +5173,16 @@
             },
             {
               "source": "googlenews_robotics",
-              "title": "XTEND AI Robotics (XTND) Stock Price, News & Analysis - MarketBeat",
-              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NTElYdC05bElKc0Y2M2stNXJxV04zczEyNzFmMzVyZDFWa2M2MnhOSzQzVHh4SHkwdFB3bnhWRk1GRTY4MzNWckplaUZNT1dZdGh2Mzhhaw?oc=5",
+              "title": "Faraday Future (FFAI) Stock: Eyes $41 Million Robotics Stake Amid Physical AI Expansion - Blockonomi",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGlHQnB3aHY1OVQ3cDJmYUJXM2NlcC1yWUYyUVUtNjgtdHlPdTBXN2Y3NHU0UXlKWVdOMExIX3h5ejZTOTdUbUJFRzVlRTFxTDdyN1l4dGhQRXFYaTNwRU90R090YWdjd2JFM0N1Y1BUOExKYTRUQWpoSWVjNDFzdXBZRlAwb1QyeGZEcWtsLV9RVTFUT3J1enNlRFNESzg3cEZkcmd0czhPUWM?oc=5",
               "sentiment": 0.0,
               "relevance": 0.6,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": -0.02,
+            "count": 2,
+            "zscore": -0.37,
             "spike": false
           }
         },
@@ -6032,12 +6032,12 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-05",
-      "return_pct": -2.11,
-      "zscore": -0.08,
+      "return_pct": -6.97,
+      "zscore": -1.46,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
-      "days_since_last_major": 1
+      "days_since_last_major": 0
     },
     "equity": {
       "date": "2026-12-04",
