@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:35:00+00:00",
+  "generated_at": "2026-12-05T06:40:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,11 +10,11 @@
       "moves": [
         {
           "date": "2026-12-05",
-          "return_pct": -16.13,
-          "zscore": -5.22,
+          "return_pct": -15.52,
+          "zscore": -5.0,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -16.13,
+          "market_return_pct": -15.52,
           "events": [
             {
               "source": "googlenews_btc",
@@ -26,7 +26,7 @@
             },
             {
               "source": "googlenews_btc",
-              "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls - Yahoo Finance",
+              "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls. - Yahoo Finance",
               "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMUNONVh3djNTNXVwaVRuWGxXYVpRVzFNaGFmekdiSjd3a0Q3aGpaWThZZ0tZMWlsNER4LTF5Z1FNNk8yU0k4eWdCOWtEVDJ2eEc5WFpOeVpfZnhXaDFiSDlmRXFhNmNOTkxWU0g2dGJHemhUNGRRem9tbEM2eE9LNEszUnZZa21vTHppem50dy1zaHpKajRPU2V0VjFCdW1sUFQ3akZoTmdhbmhQaC1obzRhSmlDSXhEU2xSRTVvd2lFZVppZzY3ZkxwbzlOb1ZYVTU1Znl6ZG9uZllKSWYyZ3Zkb04?oc=5",
               "sentiment": -0.856,
               "relevance": 0.742,
@@ -42,8 +42,8 @@
             }
           ],
           "coverage": {
-            "count": 8,
-            "zscore": -3.27,
+            "count": 12,
+            "zscore": -3.15,
             "spike": false
           }
         },
@@ -81,8 +81,8 @@
             }
           ],
           "coverage": {
-            "count": 220,
-            "zscore": 3.36,
+            "count": 219,
+            "zscore": 3.33,
             "spike": true
           }
         },
@@ -251,11 +251,11 @@
       "moves": [
         {
           "date": "2026-12-05",
-          "return_pct": -13.69,
-          "zscore": -3.88,
+          "return_pct": -12.94,
+          "zscore": -3.65,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -16.13,
+          "market_return_pct": -15.52,
           "events": [
             {
               "source": "googlenews_eth",
@@ -283,8 +283,8 @@
             }
           ],
           "coverage": {
-            "count": 5,
-            "zscore": -3.47,
+            "count": 9,
+            "zscore": -3.27,
             "spike": false
           }
         },
@@ -492,11 +492,11 @@
       "moves": [
         {
           "date": "2026-12-05",
-          "return_pct": -17.55,
-          "zscore": -5.23,
+          "return_pct": -16.62,
+          "zscore": -4.93,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -16.13,
+          "market_return_pct": -15.52,
           "events": [
             {
               "source": "googlenews_macro",
@@ -733,11 +733,11 @@
       "moves": [
         {
           "date": "2026-12-05",
-          "return_pct": -14.41,
-          "zscore": -4.27,
+          "return_pct": -12.95,
+          "zscore": -3.81,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -16.13,
+          "market_return_pct": -15.52,
           "events": [
             {
               "source": "googlenews_macro",
@@ -974,12 +974,20 @@
       "moves": [
         {
           "date": "2026-12-05",
-          "return_pct": -11.0,
-          "zscore": -3.44,
+          "return_pct": -11.05,
+          "zscore": -3.45,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -16.13,
+          "market_return_pct": -15.52,
           "events": [
+            {
+              "source": "googlenews_pol",
+              "title": "POL falls as sellers dominate short-term trend - Traders Union",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkpiZUxjNHR1WVNrMDlUTHVTN0xabll2SHNaZlFXdVhGdE9wbDlUbXBWa3V1UFlmU0FScHgwNmVFbUhNdWM0UzUtMkpQSWR1X1hUNWM2M19MR0tYOG16Y0UzUlFqYlh2VExLcVVTM3VKYVk1bGxhd0hvS2JhanJpdTFiaXVKaU1nNzMwMG1hQzZLc3RqTTZSdnBHZmlDVEVkQno0RnV3?oc=5",
+              "sentiment": -0.128,
+              "relevance": 0.651,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_macro",
               "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist - MarketWatch",
@@ -995,19 +1003,11 @@
               "sentiment": -0.542,
               "relevance": 0.617,
               "event_type": "fed"
-            },
-            {
-              "source": "googlenews_pol",
-              "title": "POL falls as seller pressure intensifies near session low - Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa1kwZ2pBU2xwMlN1QTNRaTZicGoxTGtyMnVtdkFfVmxJcHRmVFRSdTJKTWlyZG04aXFpby1HVEluaXpOY1hEcnFkdGktWTdYME1vbThhSXMyQnFBWW4tMS0tMnJfcVFFUFZLQk44eV9xUm9wVWJjXzNVNE5mN2REbkxyLUt1cmpRdFAwSWlNU0h3OHFEOHVJdjF2SWtlUWdGcUpzMUdn?oc=5",
-              "sentiment": -0.511,
-              "relevance": 0.604,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 0,
-            "zscore": null,
+            "count": 1,
+            "zscore": -0.63,
             "spike": false
           }
         },
@@ -1247,8 +1247,8 @@
             }
           ],
           "coverage": {
-            "count": 26,
-            "zscore": -0.4,
+            "count": 29,
+            "zscore": -0.27,
             "spike": false
           }
         },
@@ -1365,7 +1365,7 @@
           ],
           "coverage": {
             "count": 62,
-            "zscore": 0.8,
+            "zscore": 0.79,
             "spike": false
           }
         },
@@ -1404,7 +1404,7 @@
           ],
           "coverage": {
             "count": 91,
-            "zscore": 2.04,
+            "zscore": 2.03,
             "spike": false
           }
         },
@@ -2251,7 +2251,7 @@
           ],
           "coverage": {
             "count": 16,
-            "zscore": 1.13,
+            "zscore": 1.15,
             "spike": false
           }
         },
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 84,
-            "zscore": 0.77,
+            "count": 85,
+            "zscore": 0.8,
             "spike": false
           }
         },
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 157,
-            "zscore": 7.03,
+            "count": 159,
+            "zscore": 7.13,
             "spike": true
           }
         },
@@ -6032,9 +6032,9 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-05",
-      "return_pct": -16.13,
-      "zscore": -5.22,
-      "max_abs_z_recent": 5.22,
+      "return_pct": -15.52,
+      "zscore": -5.0,
+      "max_abs_z_recent": 5.0,
       "recent_days": 10,
       "benchmark": "BTC",
       "days_since_last_major": 0
