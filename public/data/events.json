@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:34:00+00:00",
+  "generated_at": "2026-12-06T00:50:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -8,6 +8,45 @@
       "name": "Bitcoin",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-06",
+          "return_pct": -5.01,
+          "zscore": -0.9,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -5.01,
+          "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin heading to worst weekly drop since 2020 (BTC-USD) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZldRV1BMWlhwSXhLY0FnR3V1UXFFUkRHck44NHN1RXJhaURRM1R0Q1p1MGVfNUV1bzE4V21tdTNaMDM4UmtRTENQOWhQTzJvenU4eHk1enJDR1FJbHlwMzF6d3BYbnJ4VGltbHFrSjFpbkFWdjZEdUFmelhZUHZnZWNzZVF1LVFTNlE?oc=5",
+              "sentiment": -0.735,
+              "relevance": 0.694,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
+              "sentiment": -0.599,
+              "relevance": 0.64,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin (BTC) Price Today: Glassnode Spots FTX-Level Panic as BTC Battles $40K Breakdown Risks - Brave New Coin",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYlBLdWNfSkFrMDhTMlNTY1FBWERCWHFYd0plME1HUF9FY3RTMnJIVkpEVW1MbVhWQ2N6djRCY2pUbTB5VWhvNGVXcTQ5cXUwQ184YTZNemZhSXlnNU9xTlZBenFtUjZiQlNHQXBkQlBmZ1lTU1FXVVpHZE90dFZUY2dtUHl0WlNqajY5dGRUVDlmX0xDYTRwbUlnNHlRdlpVVHo4Y1F1dFV1dDFtalBpbkN0eHFmaEVlb2tfV21lVktwZw?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.623,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 1,
+            "zscore": -3.28,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-04",
           "return_pct": -14.03,
@@ -18,7 +57,7 @@
           "events": [
             {
               "source": "googlenews_btc",
-              "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls - Yahoo Finance",
+              "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls. - Yahoo Finance",
               "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMUNONVh3djNTNXVwaVRuWGxXYVpRVzFNaGFmekdiSjd3a0Q3aGpaWThZZ0tZMWlsNER4LTF5Z1FNNk8yU0k4eWdCOWtEVDJ2eEc5WFpOeVpfZnhXaDFiSDlmRXFhNmNOTkxWU0g2dGJHemhUNGRRem9tbEM2eE9LNEszUnZZa21vTHppem50dy1zaHpKajRPU2V0VjFCdW1sUFQ3akZoTmdhbmhQaC1obzRhSmlDSXhEU2xSRTVvd2lFZVppZzY3ZkxwbzlOb1ZYVTU1Znl6ZG9uZllKSWYyZ3Zkb04?oc=5",
               "sentiment": -0.856,
               "relevance": 0.942,
@@ -42,8 +81,8 @@
             }
           ],
           "coverage": {
-            "count": 176,
-            "zscore": 1.52,
+            "count": 178,
+            "zscore": 1.58,
             "spike": false
           }
         },
@@ -202,45 +241,6 @@
             "zscore": 1.0,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-12",
-          "return_pct": -3.54,
-          "zscore": -1.77,
-          "classification": "market-wide",
-          "severity": "notable",
-          "market_return_pct": -3.54,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "U.S. inflation is already bad enough. It might get worse. - MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYzl0dDJxRWlxV2ZHNHpHZTBZakRfSnAwNHV4cXYxTEFYSnNBbG81c0U1aFAtWUlmZU5oWk5uZzJ3RXJDek1IQ2doWXgtQlBCX2tZcE8xTDRNcGltUDRVWFlvTzhKejR0WEtld0hyTHJROHh4bzZvZmQ1bEcxWFlZaXpUSjhsUkxhZzRod0ZvLXhyNjFTSzdrNGFXT0lNZw?oc=5",
-              "sentiment": -0.765,
-              "relevance": 0.906,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Price Analysis: Can BTC Hold $70K After a Brutal $10K Weekly Drop? - CryptoPotato",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd1ctLW5FSmM1ZlZRYk5qdFN4WkhMcTJ3Q20talBlb0tlVm5ZS1RpeXpkWEczcVlUZElQUWFVa0lKTlFkMXRhdW5OM2ZQWVhudFFsc3ZjcnY5bTlQZFBKRTgzZXdvMFJwMVNOM2RzNGhJMVd2a3VnQmF6SzdLcWo4MnVSNzI2WDJfVnp2V1BMcVMxSnRaSGZCZ0lyemo?oc=5",
-              "sentiment": -0.735,
-              "relevance": 0.894,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Gained 7% in September, but NEAR and Arbitrum Reportedly Surged 187% and 137% - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR044NkY4NHp5Mi00OEZKMGduX3BMcmxaQjVIZHROWkVCNTRTc0w1SjBsMHhDV09HVDAxRTVJVzl4b09hSXJDZVE2ZHFFVTdpdEFqZi1kT2xrNGM2YnhNVjVvR2ZOUzFac2VEeHE4SE8xTXRaaGk2QnpJVUNmaHhxd21SNDZKaDRzN2NLb1M1WWY1Sjd5Z2lWR1FPYk4?oc=5",
-              "sentiment": -0.705,
-              "relevance": 0.882,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 119,
-            "zscore": 0.61,
-            "spike": false
-          }
         }
       ]
     },
@@ -250,19 +250,19 @@
       "universe": "crypto",
       "moves": [
         {
-          "date": "2026-12-05",
-          "return_pct": -5.12,
-          "zscore": -0.96,
+          "date": "2026-12-06",
+          "return_pct": -5.7,
+          "zscore": -1.13,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -3.52,
+          "market_return_pct": -5.01,
           "events": [
             {
               "source": "googlenews_eth",
               "title": "Crypto Fear and Greed Index Has Hit an All-Time Low as Liquidations Hit $4 Billion - Benzinga",
               "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZDZDZFBSQUtHZUk0enVuNXNHLVQxSFJKbkdjWVlyMmhwamM3cE8xU0RCQ1RGVFduQUtmbFFuajRPMkptYnZGRXlTNFFWM1EteFZQV3pteXhHaGJHREszXzY1Q2dQdV85VmYyOHUyVVd1XzdlbGdHdGVRLTBrZS1WT1ZVTEsyakZPdFkwbGJrYTVReUVvNDJaaEJsZ0NGMjFUTkxzUXJrYjY4WVRpbFdWRG5kWUtzRXJuRVhOY3FDWV9UUGs?oc=5",
               "sentiment": -0.791,
-              "relevance": 0.916,
+              "relevance": 0.716,
               "event_type": "other"
             },
             {
@@ -270,7 +270,7 @@
               "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
               "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkNaYmtadzU5VmFiTWdjYl94U0RjdjBiNVVLY2JXTXVZQ3FncUNGdk5ROFYtUFFHeDVuNDRNSmF6RWZZeDNrOEYtU1pLaVV2Q1hjTWJQd1B6dFBDTnRqVDIyc0k1WlkwTnFxN0d6S1hxRlhNUTV5c2FScEQ3aVFfR3lubm9ETkRmaWtCZzlkcDJVSTZReW1md1VZQ25oNDVpaVZMTTBmWVVUZEpBMzZpenNPRFpscXPSAbwBQVVfeXFMUG4zWHhuelpwREg5clFQVDRKdFM0Z05hWUtWdDhYWG13ZUlnTDEzNVlDbjR0cEdlSlUxbFFLY0FUWk9CbmJicWc0a2tMUFhLdzNhbWpCZ0VUTWtEdkNQZFN1UnZIUmhyQjBmVUZocUpMbGRORnhBNU1QS1hkNjYtSDQtbVcxdUZSV1N2NlE3d1RVWWhUbTFkM2JZWkU1QThya2FoTW4zcmdobDhja2wyZVFISlI5LTlHLUpvWFE?oc=5",
               "sentiment": -0.71,
-              "relevance": 0.884,
+              "relevance": 0.684,
               "event_type": "other"
             },
             {
@@ -278,13 +278,13 @@
               "title": "Crypto Today: Losses deepen for Bitcoin, Ethereum, XRP as quantum fears persist - www.tmgm.com",
               "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkEwN0VvdUhtUjZNdlc2NE1vd2Z2MkN2OW1xcGtPVWNzUXBOVDFmYlp0UGZYRXpSWlltTEV4MUZaZDJPakE1dHc3ekVVTUQwUUZJZFZDLTVqdjJ0OTRUQXRBQklEcjBhbHZZb2RQUnlXa3lQR3NETVducVpOV1VpZWluMDFndE0tb3NXa2xYdzMxQzk5SXc2cU93WHNRNFpOYjRfRHVJX3pfMU5TRkp2bHVnN0dZMkpaczFucGhNZDlDY1pQYzJrN05yaXNvMXQybUZfRkRkSWVPSGIxQUE?oc=5",
               "sentiment": -0.67,
-              "relevance": 0.868,
+              "relevance": 0.668,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 38,
-            "zscore": -1.87,
+            "count": 1,
+            "zscore": -3.42,
             "spike": false
           }
         },
@@ -757,11 +757,11 @@
             },
             {
               "source": "googlenews_macro",
-              "title": "US loses jobs in November, missing expectations ahead of Fed meeting - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNl9xS2liMTM3d3ZiSGJrUmxrb1Q0LXY3d1hOQkd4T21yd3FNb0F5WWd5OVQ4Y3JBQ1RERDE0TnQzRkFjT2hOVWlmZ0hITGJZSVF2TnlZZUMzWVIyN1FiZFBQT3JtUWtIYngtTjNNWXdnVURFa25jd3pVWTFZdmxDQzJhY2lHd3RnYy1GZWJ4SEdyWi1CUmtLLWs5SQ?oc=5",
-              "sentiment": -0.542,
-              "relevance": 0.817,
-              "event_type": "fed"
+              "title": "What November’s Shock 6,000 Job Loss Means for Workers in 2027 - Newsweek",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmM3bU04dmwyeXh5MmE4RzgyWE1tVV9TQk85dTRIdnlVMldEczh4WnFMM1JiQUc2Y05QWC04VU9NZFpSZm5tVHU2QkltX1k5UHF4aXNHRk4yOGoxVnlMYWNSeVU4N3RFVFBJQU9fTlM1SlhpUDFNRmVaaEk4OFViaENqYlNnb3MwTGp4SUxsMzk?oc=5",
+              "sentiment": -0.599,
+              "relevance": 0.84,
+              "event_type": "other"
             }
           ],
           "coverage": {
@@ -998,11 +998,11 @@
             },
             {
               "source": "googlenews_macro",
-              "title": "US loses jobs in November, missing expectations ahead of Fed meeting - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNl9xS2liMTM3d3ZiSGJrUmxrb1Q0LXY3d1hOQkd4T21yd3FNb0F5WWd5OVQ4Y3JBQ1RERDE0TnQzRkFjT2hOVWlmZ0hITGJZSVF2TnlZZUMzWVIyN1FiZFBQT3JtUWtIYngtTjNNWXdnVURFa25jd3pVWTFZdmxDQzJhY2lHd3RnYy1GZWJ4SEdyWi1CUmtLLWs5SQ?oc=5",
-              "sentiment": -0.542,
-              "relevance": 0.817,
-              "event_type": "fed"
+              "title": "What November’s Shock 6,000 Job Loss Means for Workers in 2027 - Newsweek",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmM3bU04dmwyeXh5MmE4RzgyWE1tVV9TQk85dTRIdnlVMldEczh4WnFMM1JiQUc2Y05QWC04VU9NZFpSZm5tVHU2QkltX1k5UHF4aXNHRk4yOGoxVnlMYWNSeVU4N3RFVFBJQU9fTlM1SlhpUDFNRmVaaEk4OFViaENqYlNnb3MwTGp4SUxsMzk?oc=5",
+              "sentiment": -0.599,
+              "relevance": 0.84,
+              "event_type": "other"
             }
           ],
           "coverage": {
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 89,
-            "zscore": 0.94,
+            "count": 90,
+            "zscore": 0.97,
             "spike": false
           }
         },
@@ -3937,8 +3937,8 @@
             }
           ],
           "coverage": {
-            "count": 74,
-            "zscore": 0.37,
+            "count": 75,
+            "zscore": 0.4,
             "spike": false
           }
         },
@@ -5143,7 +5143,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.65,
+            "zscore": -0.67,
             "spike": false
           }
         },
@@ -5182,7 +5182,7 @@
           ],
           "coverage": {
             "count": 2,
-            "zscore": -0.37,
+            "zscore": -0.38,
             "spike": false
           }
         },
@@ -5220,8 +5220,8 @@
             }
           ],
           "coverage": {
-            "count": 7,
-            "zscore": 1.47,
+            "count": 6,
+            "zscore": 1.11,
             "spike": false
           }
         },
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 160,
-            "zscore": 7.18,
+            "count": 161,
+            "zscore": 7.24,
             "spike": true
           }
         },
@@ -6031,9 +6031,9 @@
   ],
   "market_pulse": {
     "crypto": {
-      "date": "2026-12-05",
-      "return_pct": -3.52,
-      "zscore": -0.48,
+      "date": "2026-12-06",
+      "return_pct": -5.01,
+      "zscore": -0.9,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
@@ -6046,7 +6046,7 @@
       "max_abs_z_recent": 3.73,
       "recent_days": 10,
       "benchmark": "SPX",
-      "days_since_last_major": 1
+      "days_since_last_major": 2
     }
   }
 }
