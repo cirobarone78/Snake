@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:41:00+00:00",
+  "generated_at": "2026-12-06T09:35:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -8,6 +8,45 @@
       "name": "Bitcoin",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-05",
+          "return_pct": -5.16,
+          "zscore": -0.95,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -5.16,
+          "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin heading to worst weekly drop since 2020 (BTC-USD) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZldRV1BMWlhwSXhLY0FnR3V1UXFFUkRHck44NHN1RXJhaURRM1R0Q1p1MGVfNUV1bzE4V21tdTNaMDM4UmtRTENQOWhQTzJvenU4eHk1enJDR1FJbHlwMzF6d3BYbnJ4VGltbHFrSjFpbkFWdjZEdUFmelhZUHZnZWNzZVF1LVFTNlE?oc=5",
+              "sentiment": -0.735,
+              "relevance": 0.894,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
+              "sentiment": -0.599,
+              "relevance": 0.84,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin (BTC) Price Today: Glassnode Spots FTX-Level Panic as BTC Battles $40K Breakdown Risks - Brave New Coin",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYlBLdWNfSkFrMDhTMlNTY1FBWERCWHFYd0plME1HUF9FY3RTMnJIVkpEVW1MbVhWQ2N6djRCY2pUbTB5VWhvNGVXcTQ5cXUwQ184YTZNemZhSXlnNU9xTlZBenFtUjZiQlNHQXBkQlBmZ1lTU1FXVVpHZE90dFZUY2dtUHl0WlNqajY5dGRUVDlmX0xDYTRwbUlnNHlRdlpVVHo4Y1F1dFV1dDFtalBpbkN0eHFmaEVlb2tfV21lVktwZw?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 75,
+            "zscore": -1.39,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-04",
           "return_pct": -14.03,
@@ -81,8 +120,8 @@
             }
           ],
           "coverage": {
-            "count": 219,
-            "zscore": 3.32,
+            "count": 218,
+            "zscore": 3.29,
             "spike": true
           }
         },
@@ -202,45 +241,6 @@
             "zscore": 1.0,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-12",
-          "return_pct": -3.54,
-          "zscore": -1.77,
-          "classification": "market-wide",
-          "severity": "notable",
-          "market_return_pct": -3.54,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "U.S. inflation is already bad enough. It might get worse. - MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYzl0dDJxRWlxV2ZHNHpHZTBZakRfSnAwNHV4cXYxTEFYSnNBbG81c0U1aFAtWUlmZU5oWk5uZzJ3RXJDek1IQ2doWXgtQlBCX2tZcE8xTDRNcGltUDRVWFlvTzhKejR0WEtld0hyTHJROHh4bzZvZmQ1bEcxWFlZaXpUSjhsUkxhZzRod0ZvLXhyNjFTSzdrNGFXT0lNZw?oc=5",
-              "sentiment": -0.765,
-              "relevance": 0.906,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Price Analysis: Can BTC Hold $70K After a Brutal $10K Weekly Drop? - CryptoPotato",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd1ctLW5FSmM1ZlZRYk5qdFN4WkhMcTJ3Q20talBlb0tlVm5ZS1RpeXpkWEczcVlUZElQUWFVa0lKTlFkMXRhdW5OM2ZQWVhudFFsc3ZjcnY5bTlQZFBKRTgzZXdvMFJwMVNOM2RzNGhJMVd2a3VnQmF6SzdLcWo4MnVSNzI2WDJfVnp2V1BMcVMxSnRaSGZCZ0lyemo?oc=5",
-              "sentiment": -0.735,
-              "relevance": 0.894,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Gained 7% in September, but NEAR and Arbitrum Reportedly Surged 187% and 137% - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR044NkY4NHp5Mi00OEZKMGduX3BMcmxaQjVIZHROWkVCNTRTc0w1SjBsMHhDV09HVDAxRTVJVzl4b09hSXJDZVE2ZHFFVTdpdEFqZi1kT2xrNGM2YnhNVjVvR2ZOUzFac2VEeHE4SE8xTXRaaGk2QnpJVUNmaHhxd21SNDZKaDRzN2NLb1M1WWY1Sjd5Z2lWR1FPYk4?oc=5",
-              "sentiment": -0.705,
-              "relevance": 0.882,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 119,
-            "zscore": 0.61,
-            "spike": false
-          }
         }
       ]
     },
@@ -249,6 +249,84 @@
       "name": "Ethereum",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-06",
+          "return_pct": 5.15,
+          "zscore": 1.98,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": 2.48,
+          "events": [
+            {
+              "source": "googlenews_eth",
+              "title": "USDT Is Now Worth More Than Ether, With $5 Billion Less Supply Than in November - Cryptonews.net",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yY0MtNE5GcHZieVIwQkk5aWpLQTZ3ZXpTZEZtb2RvUzQ4bUw3YjhGcWh0OFp4SjV5b2JFcG1jZ2c2Y25ZQmZQTWVxQkUyMUVBWVU2X3lVXzhUdw?oc=5",
+              "sentiment": 0.226,
+              "relevance": 0.691,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjZFUTRkbUxvNTRpNV9OMGNMS3E4QUdBc3lsbEV3dWJLNUYyRXJrSXpmT1BQWkRmcVQ4ako4Sko0RnI5eXJKY3lpNmFSclVlWVpxOUYwSEVTNDRScUsyZFJEYndmbDJCZGk2Nl9FdXB4bXFxNWNVMHZ1enFORDNObHNyYkhDTS1pSGhzeHhtVG1FdGxwSERHQTlxbw?oc=5",
+              "sentiment": 0.202,
+              "relevance": 0.681,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "ETH price range on Dec 5, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0JHZEl6MVpWTFduRkhvSzVMNWF3aFhrZ2V3VEsydkVHY1VZTEFpWVo0VTVJX3lNS19XbXNISFhnM095U2tnSGVyOUphbGN2OWxWaVAxZ3gyMWtaTGVHVkVad1ZNS3RWZEtEV05BY1VFYmVlSkM4SEhqMEZGTHJld3ZtN3FaUS1MMVE1YjMyYWQ1eE42dVN3a1NOSHVaOUR4TzdGQk15czRpZ2RJUWxpLXN1MmM?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 14,
+            "zscore": -2.84,
+            "spike": false
+          }
+        },
+        {
+          "date": "2026-12-05",
+          "return_pct": -5.98,
+          "zscore": -1.21,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -5.16,
+          "events": [
+            {
+              "source": "googlenews_eth",
+              "title": "Crypto Fear and Greed Index Has Hit an All-Time Low as Liquidations Hit $4 Billion - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZDZDZFBSQUtHZUk0enVuNXNHLVQxSFJKbkdjWVlyMmhwamM3cE8xU0RCQ1RGVFduQUtmbFFuajRPMkptYnZGRXlTNFFWM1EteFZQV3pteXhHaGJHREszXzY1Q2dQdV85VmYyOHUyVVd1XzdlbGdHdGVRLTBrZS1WT1ZVTEsyakZPdFkwbGJrYTVReUVvNDJaaEJsZ0NGMjFUTkxzUXJrYjY4WVRpbFdWRG5kWUtzRXJuRVhOY3FDWV9UUGs?oc=5",
+              "sentiment": -0.791,
+              "relevance": 0.916,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkNaYmtadzU5VmFiTWdjYl94U0RjdjBiNVVLY2JXTXVZQ3FncUNGdk5ROFYtUFFHeDVuNDRNSmF6RWZZeDNrOEYtU1pLaVV2Q1hjTWJQd1B6dFBDTnRqVDIyc0k1WlkwTnFxN0d6S1hxRlhNUTV5c2FScEQ3aVFfR3lubm9ETkRmaWtCZzlkcDJVSTZReW1md1VZQ25oNDVpaVZMTTBmWVVUZEpBMzZpenNPRFpscXPSAbwBQVVfeXFMUG4zWHhuelpwREg5clFQVDRKdFM0Z05hWUtWdDhYWG13ZUlnTDEzNVlDbjR0cEdlSlUxbFFLY0FUWk9CbmJicWc0a2tMUFhLdzNhbWpCZ0VUTWtEdkNQZFN1UnZIUmhyQjBmVUZocUpMbGRORnhBNU1QS1hkNjYtSDQtbVcxdUZSV1N2NlE3d1RVWWhUbTFkM2JZWkU1QThya2FoTW4zcmdobDhja2wyZVFISlI5LTlHLUpvWFE?oc=5",
+              "sentiment": -0.71,
+              "relevance": 0.884,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "Crypto Today: Losses deepen for Bitcoin, Ethereum, XRP as quantum fears persist - www.tmgm.com",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkEwN0VvdUhtUjZNdlc2NE1vd2Z2MkN2OW1xcGtPVWNzUXBOVDFmYlp0UGZYRXpSWlltTEV4MUZaZDJPakE1dHc3ekVVTUQwUUZJZFZDLTVqdjJ0OTRUQXRBQklEcjBhbHZZb2RQUnlXa3lQR3NETVducVpOV1VpZWluMDFndE0tb3NXa2xYdzMxQzk5SXc2cU93WHNRNFpOYjRfRHVJX3pfMU5TRkp2bHVnN0dZMkpaczFucGhNZDlDY1pQYzJrN05yaXNvMXQybUZfRkRkSWVPSGIxQUE?oc=5",
+              "sentiment": -0.67,
+              "relevance": 0.868,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 43,
+            "zscore": -1.63,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-04",
           "return_pct": -12.33,
@@ -284,7 +362,7 @@
           ],
           "coverage": {
             "count": 94,
-            "zscore": 0.85,
+            "zscore": 0.84,
             "spike": false
           }
         },
@@ -404,84 +482,6 @@
             "zscore": -0.33,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-14",
-          "return_pct": -8.22,
-          "zscore": -2.91,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -6.04,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "The Fed’s battle against inflation risks turning into a forever war as Iran 'status quo' drags on - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFhBZVFvQ2d4VVoyVWdpN1dwaTlCVDljbERKamxwb0N1SWQ5SkVfa3BzZkh5N01wUTY0YTZ1aFZidFVwTnJqNXF2TTJDc25EbWREWHBXZWl6NFVVRnVlZjAxbi1oYkxpWXU2QTNUUWpZcGNzc0RidU9lNnFuM2hhSlpmT0VpWnJtNjl4WGtLamdrRi1VdW9CT1Y2cmV3SS1UVlhFdUw1VmFyRm8?oc=5",
-              "sentiment": -0.852,
-              "relevance": 0.941,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "New Inflation Data Offers Terrible News for President Donald Trump's Economy and the AI-Driven Bull Market - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTI3LUt2NGFnSVBuTkx4aFNIcHRiN09hczRaQlR0SEU0TnVKbXQyUThZRHowQzBQSy1kYURNc2IzSk5DbEdZdnRFUFlNUHk1cjB6NDYwQkw1b3FEa054dmN2U1JITHVkUC1VWWlQOWc3di0zNnRtRUVKOTVyR21fMkd0Wm9OVjRLZFJadlN4SUNpYkIxV2tMTEw2bklHQi1EZU8xME93R0xoZ2N3S01hOFBFajhYVzZDWk1nVFlZTWtlTXhaRHp4SQ?oc=5",
-              "sentiment": -0.718,
-              "relevance": 0.887,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Money advice: We want to know if a recession is coming. It’s the wrong question - SMH.com.au",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHNBQ0xOM3QzTkVUMlZubEhpTnVrUzVWWGQzY0VZQUh1SlNvRDdqeW4xWDU0NnZ5ZFN2LVVCSTBDSjE1ejhxX2ViWWpDcjJkUHN0bWFRM1NWT0dVRlN6Y2ZRYjBuZmZhSkNteXgtbkE5N09EcWZ2RXZFODBJajF1N05zNlJYemFOUFRiWlRVVWZ4Q0FsM1lBSTdBdzNTbFk4d3JQVWNRX29zOE1uRnBUbWg5MFhVeUI4RDVPSVY3Vmw5MW5tdlo0MjRaM05zdlBrUG9B?oc=5",
-              "sentiment": -0.681,
-              "relevance": 0.872,
-              "event_type": "macro"
-            }
-          ],
-          "coverage": {
-            "count": 72,
-            "zscore": -0.08,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-13",
-          "return_pct": -4.42,
-          "zscore": -1.48,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -4.34,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "Peter Schiff Warns US Economy is in ‘Final Stages’ of Collapse, Says AI Boom is Masking Broader Recession - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOOFBobFdwYVN1eHNoS01yTkE4SWcwaVBlbUNGU2dlWW5FZHJpX25ZM1EtLUw4TWJXc3VHcy0ybW9id2NIblI5RFRMVEZWQXlZUkVBOUt1X3c0bHlzZmM2WkxZaHB4TENkNkRLNHpZZ0RMMVJUN1oza3diWlF1U1I3QlB3bUZpbEo0VkY2M3U3RlNFZ0cta01fdTdmVm5kS0tmLTFwMV9TU1FVMnZyRmc0UVVTM1AzT2piY0w0YV9KdVB2Y3hTR2ZnUExzVjFBS1FjSThyWlljYm4yMVlRWERBMDBsQTVHazAwQUdiNE1zTmZJOXJvTk1iZXBxM0VlaEVJWjNPLW9BbmpjRHlMZ2dlXzhRai1ha0VOdHZjUlNZeTdCTlpiWl91XzhtX3dXQQ?oc=5",
-              "sentiment": -0.751,
-              "relevance": 0.9,
-              "event_type": "macro"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Fed’s Collins Says Inflation Fight Outweighs Housing Woes - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLWNWM3ptZWVMSTZ2Nm1jY2JQU1pXZ3l1Q01qdzAwV1YwbGxPN2JIY19pTmNiTmV5eFA3c1lkQklsX2JKV1BuM2haS09HU21XSk5DT3FvRG5vSkEyNGlLalJMNTZfQ3hCTlM5SVBGY3NBb2xDTloyYmtidHdKNE5YZnNUREI3dk5ZQ01UdVpKaC1MQkJJbkF0V2o5QS1RQQ?oc=5",
-              "sentiment": -0.67,
-              "relevance": 0.868,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "‘Everybody needs to prepare’: Market expert warns of December shock that puts Americans at high risk. Act by Dec. 8 - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMHNuQmQ5eXJHTHlsSnJEUkFGaDFZT2tUNDRjTzI2Z3ZjdFJwUUo3eXktSEFvRWFER2hsUTZvWHc3M0RPRzdsbGJTelRYczU4RzVLNFJzTDFaenFmQ3piRDRsQnQwOG1EM21mVDBYYXZjN3d5aTFGdndUckVJUWNOclFwdExnb2JQSmpjdmUyaFY4M3JYQkFqSXZSNnp0TGFkN2Z1Yg?oc=5",
-              "sentiment": -0.625,
-              "relevance": 0.85,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 89,
-            "zscore": 0.78,
-            "spike": false
-          }
         }
       ]
     },
@@ -490,6 +490,45 @@
       "name": "Solana",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-06",
+          "return_pct": 4.26,
+          "zscore": 1.41,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": 2.48,
+          "events": [
+            {
+              "source": "googlenews_sol",
+              "title": "Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Traders Union",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZGtUY2pJNElIcjBqc19zaXJKU2diVzRuSFZ6U1J1OE9RNUNlOGdwZlB2cUxib1pUR2EtUDFON2doQ3BkZkxHWHNIaGUwTHkxenlVX1UyWnFiWlZDOEFzbHp1dVcyTmt1QnlJX1U1WmxMOFdCZl9UNmFjY2JrLTVEdjNraXNidVRmR1lHa3RJS2pWNUZMVEVVSlNIcHZaZC1Jemc?oc=5",
+              "sentiment": 0.459,
+              "relevance": 0.784,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_sol",
+              "title": "Can Solana sustain support with quantum security in focus and calls for cryptographic upgrades? - Traders Union",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0NIU0V5UEE2cTVjMGtHQ3hFY05EX2htUWF5OTdNamJaRmljNVdVSlo3UHFLVmRfNzZEbHM4SHBaZE9FSVFsQ2tvLXVHTUNLVUtJTWJLMjh2TDB4enVhOHBvMjNmb0hkbFBYUXNRalhnNDhnbnkwbXZvZHhDSG9FMFRsR21Ma0hEZl81bzAzSUU5UjR4V2x3?oc=5",
+              "sentiment": 0.625,
+              "relevance": 0.65,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_sol",
+              "title": "Is Solana the Crypto to Beat in 2027? - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1pGLWNGdFZleTNMUDBOeXpMQzRvd1BQVFV1RjBpeEFVWDBOaGpVWUp0SklINkJHcXV6aTZfTEVqQjRCZHB6RGNUckI0WmxKS1IxbkhXNHRXZWJGU0c5ci1mX1VqcEhDM000QUEyUzg0TEdTb2puZ0M5allfcl9kTTNnOE1LQQ?oc=5",
+              "sentiment": -0.44,
+              "relevance": 0.6,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 3,
+            "zscore": -2.58,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-04",
           "return_pct": -16.3,
@@ -682,45 +721,6 @@
           "coverage": {
             "count": 42,
             "zscore": -0.41,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-13",
-          "return_pct": -4.37,
-          "zscore": -1.59,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -4.34,
-          "events": [
-            {
-              "source": "googlenews_sol",
-              "title": "Solana price faces a brutal death cross: could SOL crash below $70? - Invezz",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUzMxTDVQc3FEczNURGo0eWlfZ21Da0dJSFo1bjlmaG1NMVBGYnFDdGNRRDZYeDFlVlNJYjRzb2ZhcTBrNkFiSWhZLVpXRVp4UVR6dlRtN3dNODBoUTJqTFlMMU5JWXdyYm95Q29qTlB4X0hrMDBFZktMX1BvdGNhai1XNG9uZWN6MEZIZ043UHZXTjhiWThUVkV6aUpHYWE5WWc?oc=5",
-              "sentiment": -0.893,
-              "relevance": 0.957,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Solana price faces a brutal death cross: could SOL crash below $70? - Cryptonews.net",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rQ1NGelhVWThvSVJUXzl3S09rek8zc3k1cl9sS1VnZ1hSelhULVdEMU1lXzNRRHNtX0lHMVNUbE1oTGtIcmFUSUtxU0NYZ1RWOGpxMGhiRVdtRUE?oc=5",
-              "sentiment": -0.893,
-              "relevance": 0.957,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Peter Schiff Warns US Economy is in ‘Final Stages’ of Collapse, Says AI Boom is Masking Broader Recession - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOOFBobFdwYVN1eHNoS01yTkE4SWcwaVBlbUNGU2dlWW5FZHJpX25ZM1EtLUw4TWJXc3VHcy0ybW9id2NIblI5RFRMVEZWQXlZUkVBOUt1X3c0bHlzZmM2WkxZaHB4TENkNkRLNHpZZ0RMMVJUN1oza3diWlF1U1I3QlB3bUZpbEo0VkY2M3U3RlNFZ0cta01fdTdmVm5kS0tmLTFwMV9TU1FVMnZyRmc0UVVTM1AzT2piY0w0YV9KdVB2Y3hTR2ZnUExzVjFBS1FjSThyWlljYm4yMVlRWERBMDBsQTVHazAwQUdiNE1zTmZJOXJvTk1iZXBxM0VlaEVJWjNPLW9BbmpjRHlMZ2dlXzhRai1ha0VOdHZjUlNZeTdCTlpiWl91XzhtX3dXQQ?oc=5",
-              "sentiment": -0.751,
-              "relevance": 0.9,
-              "event_type": "macro"
-            }
-          ],
-          "coverage": {
-            "count": 62,
-            "zscore": 1.03,
             "spike": false
           }
         }
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 161,
-            "zscore": 7.24,
+            "count": 162,
+            "zscore": 7.29,
             "spike": true
           }
         },
@@ -6032,12 +6032,12 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-06",
-      "return_pct": -3.53,
-      "zscore": -0.48,
+      "return_pct": 2.48,
+      "zscore": 1.22,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
-      "days_since_last_major": 2
+      "days_since_last_major": 0
     },
     "equity": {
       "date": "2026-12-04",
