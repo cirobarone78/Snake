@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:35:00+00:00",
+  "generated_at": "2026-12-06T12:35:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -8,6 +8,45 @@
       "name": "Bitcoin",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-06",
+          "return_pct": 7.53,
+          "zscore": 2.66,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 7.53,
+          "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. - Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2dGRkdKazRsY0N5S2pGeUJZbXd5dk9IUVczNms3Vmg2UWI5VFAxcFVla2UtWk1KbkpNdVI4N1Z3bU1yREFRTmx2MHFCdU5zUXhHOXRTYlBtZnY5RE56V1g1V3UyanoteGlBenk4Y1N6RDF1R29mSjFRaW1LRUJZeE9OV2JVLVpKQkg0MHU2c0pHdTNnTHROVVdWZHdncGFvU1V6QUNKbkp0SmtsSEJv?oc=5",
+              "sentiment": 0.778,
+              "relevance": 0.911,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Gold prices rebounded strongly, optimism returned, but investors were divided ahead of the Fed's interest rate decision. - Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObGh4Ni1kc1ZDMk9GVVBVdnFYbzBNbGZTNWRsT3haNGdLdXE0dnFjbEl4VHJ4VHVxczZJTUJZWkFCVUEwUk1tckpGSlRaS2pqc0VPcGRRSFJQR3E2SHZpTnlkWlRNY2RDNHRub3ptZXB1NURCUFNqa1RhQm9FWnVVdm1vN0lFdE1sZ0JTMVNXalZVNUNHaFNidVBRY2FseVRnN1NTTDNFS3RIZHJIQ01IV25NQlhzenExOXVzVkhCN1ZRZndG?oc=5",
+              "sentiment": 0.778,
+              "relevance": 0.911,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "What Is BYC Crypto? An 11% Gain on Just $53 in Trading - Bitcoin Foundation",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3B6aUZEQWd5SV8wV2g5dDZ1bnliMDRzYWlLLWxLc3pnaXpLdHRVQ1hGVEtleS12S3lyd0lKamstZ3A2Y0t6WEU5by1uU01tX1lKRy1sSElZOTgyQ2ZoNFBmaUJtXzczOUpGNkNSeGdKcUFBYldic25WT0t1cDlUeXltbVBzNXZUOFlWbXFMZDNxM0J4TmlWRnQ0aEFua0s0MVRBcU1aT3pQVjA?oc=5",
+              "sentiment": 0.527,
+              "relevance": 0.811,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 45,
+            "zscore": -2.11,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-05",
           "return_pct": -5.16,
@@ -42,8 +81,8 @@
             }
           ],
           "coverage": {
-            "count": 75,
-            "zscore": -1.39,
+            "count": 77,
+            "zscore": -1.33,
             "spike": false
           }
         },
@@ -81,8 +120,8 @@
             }
           ],
           "coverage": {
-            "count": 179,
-            "zscore": 1.61,
+            "count": 178,
+            "zscore": 1.58,
             "spike": false
           }
         },
@@ -202,45 +241,6 @@
             "zscore": -1.38,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-13",
-          "return_pct": -4.34,
-          "zscore": -2.05,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -4.34,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "Peter Schiff Warns US Economy is in ‘Final Stages’ of Collapse, Says AI Boom is Masking Broader Recession - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOOFBobFdwYVN1eHNoS01yTkE4SWcwaVBlbUNGU2dlWW5FZHJpX25ZM1EtLUw4TWJXc3VHcy0ybW9id2NIblI5RFRMVEZWQXlZUkVBOUt1X3c0bHlzZmM2WkxZaHB4TENkNkRLNHpZZ0RMMVJUN1oza3diWlF1U1I3QlB3bUZpbEo0VkY2M3U3RlNFZ0cta01fdTdmVm5kS0tmLTFwMV9TU1FVMnZyRmc0UVVTM1AzT2piY0w0YV9KdVB2Y3hTR2ZnUExzVjFBS1FjSThyWlljYm4yMVlRWERBMDBsQTVHazAwQUdiNE1zTmZJOXJvTk1iZXBxM0VlaEVJWjNPLW9BbmpjRHlMZ2dlXzhRai1ha0VOdHZjUlNZeTdCTlpiWl91XzhtX3dXQQ?oc=5",
-              "sentiment": -0.751,
-              "relevance": 0.9,
-              "event_type": "macro"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Nakamoto Reports Negative Q3 Revenue as Bitcoin Options Losses Rise - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQm1SMFhmTmpkNXMzeWVNaUJRSS1lV2RpVDdzRXZEM2QyS3BIaVNhNy1nSDFyM1luUXpVRU1sMWJlVjlVcy1BOTNpZm5hRkdUM0x0Vml5b0J0dXBrM29fQ0JnZHlfVVRUS1pUTzFIZEx2WUVJdTF3RnQyNk53WTRRb2t1NWxHOXQ4ZjNSR3ZfYnVHN2NHZGxLOGZQX0lyeGhMNlVZ?oc=5",
-              "sentiment": -0.751,
-              "relevance": 0.9,
-              "event_type": "earnings"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Critical Thresholds for Bitcoin (BTC) Revealed! Is the Bull Market in Danger, or Will It Continue Where It Left Off? Two Analysts Explain! - Cryptonews.net",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WNXBFTC1aZFdxOWk5WUtHdVR2bmVLY1pVeVZzTTN3LXhLejZrYnlRbVhpLTZqRFlWSG14WV9zaTZPVHFqSllidFMyVklrR2k5TzNyNURfd3U?oc=5",
-              "sentiment": -0.742,
-              "relevance": 0.897,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 126,
-            "zscore": 1.0,
-            "spike": false
-          }
         }
       ]
     },
@@ -251,12 +251,28 @@
       "moves": [
         {
           "date": "2026-12-06",
-          "return_pct": 5.15,
-          "zscore": 1.98,
-          "classification": "asset-specific",
+          "return_pct": 7.98,
+          "zscore": 2.8,
+          "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 2.48,
+          "market_return_pct": 7.53,
           "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. - Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2dGRkdKazRsY0N5S2pGeUJZbXd5dk9IUVczNms3Vmg2UWI5VFAxcFVla2UtWk1KbkpNdVI4N1Z3bU1yREFRTmx2MHFCdU5zUXhHOXRTYlBtZnY5RE56V1g1V3UyanoteGlBenk4Y1N6RDF1R29mSjFRaW1LRUJZeE9OV2JVLVpKQkg0MHU2c0pHdTNnTHROVVdWZHdncGFvU1V6QUNKbkp0SmtsSEJv?oc=5",
+              "sentiment": 0.778,
+              "relevance": 0.911,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Gold prices rebounded strongly, optimism returned, but investors were divided ahead of the Fed's interest rate decision. - Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObGh4Ni1kc1ZDMk9GVVBVdnFYbzBNbGZTNWRsT3haNGdLdXE0dnFjbEl4VHJ4VHVxczZJTUJZWkFCVUEwUk1tckpGSlRaS2pqc0VPcGRRSFJQR3E2SHZpTnlkWlRNY2RDNHRub3ptZXB1NURCUFNqa1RhQm9FWnVVdm1vN0lFdE1sZ0JTMVNXalZVNUNHaFNidVBRY2FseVRnN1NTTDNFS3RIZHJIQ01IV25NQlhzenExOXVzVkhCN1ZRZndG?oc=5",
+              "sentiment": 0.778,
+              "relevance": 0.911,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_eth",
               "title": "USDT Is Now Worth More Than Ether, With $5 Billion Less Supply Than in November - Cryptonews.net",
@@ -264,27 +280,11 @@
               "sentiment": 0.226,
               "relevance": 0.691,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjZFUTRkbUxvNTRpNV9OMGNMS3E4QUdBc3lsbEV3dWJLNUYyRXJrSXpmT1BQWkRmcVQ4ako4Sko0RnI5eXJKY3lpNmFSclVlWVpxOUYwSEVTNDRScUsyZFJEYndmbDJCZGk2Nl9FdXB4bXFxNWNVMHZ1enFORDNObHNyYkhDTS1pSGhzeHhtVG1FdGxwSERHQTlxbw?oc=5",
-              "sentiment": 0.202,
-              "relevance": 0.681,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "ETH price range on Dec 5, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0JHZEl6MVpWTFduRkhvSzVMNWF3aFhrZ2V3VEsydkVHY1VZTEFpWVo0VTVJX3lNS19XbXNISFhnM095U2tnSGVyOUphbGN2OWxWaVAxZ3gyMWtaTGVHVkVad1ZNS3RWZEtEV05BY1VFYmVlSkM4SEhqMEZGTHJld3ZtN3FaUS1MMVE1YjMyYWQ1eE42dVN3a1NOSHVaOUR4TzdGQk15czRpZ2RJUWxpLXN1MmM?oc=5",
-              "sentiment": 0.0,
-              "relevance": 0.6,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 14,
-            "zscore": -2.84,
+            "count": 16,
+            "zscore": -2.74,
             "spike": false
           }
         },
@@ -361,8 +361,8 @@
             }
           ],
           "coverage": {
-            "count": 94,
-            "zscore": 0.84,
+            "count": 95,
+            "zscore": 0.89,
             "spike": false
           }
         },
@@ -492,12 +492,28 @@
       "moves": [
         {
           "date": "2026-12-06",
-          "return_pct": 4.26,
-          "zscore": 1.41,
-          "classification": "asset-specific",
+          "return_pct": 8.06,
+          "zscore": 2.35,
+          "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 2.48,
+          "market_return_pct": 7.53,
           "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. - Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2dGRkdKazRsY0N5S2pGeUJZbXd5dk9IUVczNms3Vmg2UWI5VFAxcFVla2UtWk1KbkpNdVI4N1Z3bU1yREFRTmx2MHFCdU5zUXhHOXRTYlBtZnY5RE56V1g1V3UyanoteGlBenk4Y1N6RDF1R29mSjFRaW1LRUJZeE9OV2JVLVpKQkg0MHU2c0pHdTNnTHROVVdWZHdncGFvU1V6QUNKbkp0SmtsSEJv?oc=5",
+              "sentiment": 0.778,
+              "relevance": 0.911,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Gold prices rebounded strongly, optimism returned, but investors were divided ahead of the Fed's interest rate decision. - Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObGh4Ni1kc1ZDMk9GVVBVdnFYbzBNbGZTNWRsT3haNGdLdXE0dnFjbEl4VHJ4VHVxczZJTUJZWkFCVUEwUk1tckpGSlRaS2pqc0VPcGRRSFJQR3E2SHZpTnlkWlRNY2RDNHRub3ptZXB1NURCUFNqa1RhQm9FWnVVdm1vN0lFdE1sZ0JTMVNXalZVNUNHaFNidVBRY2FseVRnN1NTTDNFS3RIZHJIQ01IV25NQlhzenExOXVzVkhCN1ZRZndG?oc=5",
+              "sentiment": 0.778,
+              "relevance": 0.911,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_sol",
               "title": "Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Traders Union",
@@ -505,27 +521,11 @@
               "sentiment": 0.459,
               "relevance": 0.784,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Can Solana sustain support with quantum security in focus and calls for cryptographic upgrades? - Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0NIU0V5UEE2cTVjMGtHQ3hFY05EX2htUWF5OTdNamJaRmljNVdVSlo3UHFLVmRfNzZEbHM4SHBaZE9FSVFsQ2tvLXVHTUNLVUtJTWJLMjh2TDB4enVhOHBvMjNmb0hkbFBYUXNRalhnNDhnbnkwbXZvZHhDSG9FMFRsR21Ma0hEZl81bzAzSUU5UjR4V2x3?oc=5",
-              "sentiment": 0.625,
-              "relevance": 0.65,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Is Solana the Crypto to Beat in 2027? - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1pGLWNGdFZleTNMUDBOeXpMQzRvd1BQVFV1RjBpeEFVWDBOaGpVWUp0SklINkJHcXV6aTZfTEVqQjRCZHB6RGNUckI0WmxKS1IxbkhXNHRXZWJGU0c5ci1mX1VqcEhDM000QUEyUzg0TEdTb2puZ0M5allfcl9kTTNnOE1LQQ?oc=5",
-              "sentiment": -0.44,
-              "relevance": 0.6,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": -2.58,
+            "count": 4,
+            "zscore": -2.53,
             "spike": false
           }
         },
@@ -973,6 +973,45 @@
       "universe": "crypto",
       "moves": [
         {
+          "date": "2026-12-06",
+          "return_pct": 4.56,
+          "zscore": 1.84,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 7.53,
+          "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. - Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2dGRkdKazRsY0N5S2pGeUJZbXd5dk9IUVczNms3Vmg2UWI5VFAxcFVla2UtWk1KbkpNdVI4N1Z3bU1yREFRTmx2MHFCdU5zUXhHOXRTYlBtZnY5RE56V1g1V3UyanoteGlBenk4Y1N6RDF1R29mSjFRaW1LRUJZeE9OV2JVLVpKQkg0MHU2c0pHdTNnTHROVVdWZHdncGFvU1V6QUNKbkp0SmtsSEJv?oc=5",
+              "sentiment": 0.778,
+              "relevance": 0.911,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Gold prices rebounded strongly, optimism returned, but investors were divided ahead of the Fed's interest rate decision. - Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObGh4Ni1kc1ZDMk9GVVBVdnFYbzBNbGZTNWRsT3haNGdLdXE0dnFjbEl4VHJ4VHVxczZJTUJZWkFCVUEwUk1tckpGSlRaS2pqc0VPcGRRSFJQR3E2SHZpTnlkWlRNY2RDNHRub3ptZXB1NURCUFNqa1RhQm9FWnVVdm1vN0lFdE1sZ0JTMVNXalZVNUNHaFNidVBRY2FseVRnN1NTTDNFS3RIZHJIQ01IV25NQlhzenExOXVzVkhCN1ZRZndG?oc=5",
+              "sentiment": 0.778,
+              "relevance": 0.911,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "US Federal Reserve Expected To Raise Rates As Inflation Bites - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ0pGS1N0VWY5VnQ3Q0tCQXk0LTBGWEtHMnZtcmF5V2EtMG5WTEg5UmljRXZwck0tYTJ2cm5CTmFWTl9TTmsxMlVXSVVQYUNycDBidDJsUDFmUmJ5NkxyOFVjOThZMVFpNUdjcC12OC14UDE4b0JwWVdRdVJ6V3Jpb0FlejJqU3NDazc5M0FoQmd1dWxzRU9JRjYtUmpRSkNo?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
+              "event_type": "inflation"
+            }
+          ],
+          "coverage": {
+            "count": 0,
+            "zscore": null,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-04",
           "return_pct": -10.81,
           "zscore": -3.37,
@@ -1166,45 +1205,6 @@
             "zscore": -0.66,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-13",
-          "return_pct": -4.55,
-          "zscore": -1.32,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -4.34,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "Peter Schiff Warns US Economy is in ‘Final Stages’ of Collapse, Says AI Boom is Masking Broader Recession - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOOFBobFdwYVN1eHNoS01yTkE4SWcwaVBlbUNGU2dlWW5FZHJpX25ZM1EtLUw4TWJXc3VHcy0ybW9id2NIblI5RFRMVEZWQXlZUkVBOUt1X3c0bHlzZmM2WkxZaHB4TENkNkRLNHpZZ0RMMVJUN1oza3diWlF1U1I3QlB3bUZpbEo0VkY2M3U3RlNFZ0cta01fdTdmVm5kS0tmLTFwMV9TU1FVMnZyRmc0UVVTM1AzT2piY0w0YV9KdVB2Y3hTR2ZnUExzVjFBS1FjSThyWlljYm4yMVlRWERBMDBsQTVHazAwQUdiNE1zTmZJOXJvTk1iZXBxM0VlaEVJWjNPLW9BbmpjRHlMZ2dlXzhRai1ha0VOdHZjUlNZeTdCTlpiWl91XzhtX3dXQQ?oc=5",
-              "sentiment": -0.751,
-              "relevance": 0.9,
-              "event_type": "macro"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Fed’s Collins Says Inflation Fight Outweighs Housing Woes - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLWNWM3ptZWVMSTZ2Nm1jY2JQU1pXZ3l1Q01qdzAwV1YwbGxPN2JIY19pTmNiTmV5eFA3c1lkQklsX2JKV1BuM2haS09HU21XSk5DT3FvRG5vSkEyNGlLalJMNTZfQ3hCTlM5SVBGY3NBb2xDTloyYmtidHdKNE5YZnNUREI3dk5ZQ01UdVpKaC1MQkJJbkF0V2o5QS1RQQ?oc=5",
-              "sentiment": -0.67,
-              "relevance": 0.868,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "‘Everybody needs to prepare’: Market expert warns of December shock that puts Americans at high risk. Act by Dec. 8 - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMHNuQmQ5eXJHTHlsSnJEUkFGaDFZT2tUNDRjTzI2Z3ZjdFJwUUo3eXktSEFvRWFER2hsUTZvWHc3M0RPRzdsbGJTelRYczU4RzVLNFJzTDFaenFmQ3piRDRsQnQwOG1EM21mVDBYYXZjN3d5aTFGdndUckVJUWNOclFwdExnb2JQSmpjdmUyaFY4M3JYQkFqSXZSNnp0TGFkN2Z1Yg?oc=5",
-              "sentiment": -0.625,
-              "relevance": 0.85,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 2,
-            "zscore": -0.7,
-            "spike": false
-          }
         }
       ]
     },
@@ -1247,8 +1247,8 @@
             }
           ],
           "coverage": {
-            "count": 36,
-            "zscore": 0.03,
+            "count": 37,
+            "zscore": 0.07,
             "spike": false
           }
         },
@@ -3293,7 +3293,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.36,
+            "zscore": -1.39,
             "spike": false
           }
         },
@@ -3332,7 +3332,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.01,
+            "zscore": 0.0,
             "spike": false
           }
         },
@@ -3371,7 +3371,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.98,
+            "zscore": -1.0,
             "spike": false
           }
         }
@@ -3775,7 +3775,7 @@
           ],
           "coverage": {
             "count": 8,
-            "zscore": -0.15,
+            "zscore": -0.14,
             "spike": false
           }
         },
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 90,
-            "zscore": 0.97,
+            "count": 91,
+            "zscore": 1.01,
             "spike": false
           }
         },
@@ -5104,7 +5104,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": 0.09,
+            "zscore": 0.1,
             "spike": false
           }
         },
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-06",
-      "return_pct": 2.48,
-      "zscore": 1.22,
+      "return_pct": 7.53,
+      "zscore": 2.66,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
