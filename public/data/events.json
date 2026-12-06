@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:34:00+00:00",
+  "generated_at": "2026-12-06T18:34:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,11 +10,11 @@
       "moves": [
         {
           "date": "2026-12-06",
-          "return_pct": 8.62,
-          "zscore": 2.98,
+          "return_pct": 7.27,
+          "zscore": 2.59,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 8.62,
+          "market_return_pct": 7.27,
           "events": [
             {
               "source": "googlenews_fed",
@@ -33,17 +33,17 @@
               "event_type": "fed"
             },
             {
-              "source": "googlenews_btc",
-              "title": "What Is BYC Crypto? An 11% Gain on Just $53 in Trading - Bitcoin Foundation",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3B6aUZEQWd5SV8wV2g5dDZ1bnliMDRzYWlLLWxLc3pnaXpLdHRVQ1hGVEtleS12S3lyd0lKamstZ3A2Y0t6WEU5by1uU01tX1lKRy1sSElZOTgyQ2ZoNFBmaUJtXzczOUpGNkNSeGdKcUFBYldic25WT0t1cDlUeXltbVBzNXZUOFlWbXFMZDNxM0J4TmlWRnQ0aEFua0s0MVRBcU1aT3pQVjA?oc=5",
-              "sentiment": 0.527,
-              "relevance": 0.811,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWdYTHdSenlmUVhiRmhtTFFCajR2MGN4ZmdoM09kTXBpZUtHN0wyelFNMzZCVHgyWW1rZmJpSXRSM0R1NVp0TWxWN1Zid2RRN2FWVXVsdkRjQlctRWhFdnVia3RWVXdwM3hZcDJRZVlQREdmZUFJTERaUDFkTXV3S3FEU2xMQnNOYUNiMkFyX2ItLXJzbnhQWFpmX0hUX1dHbmJXUkczemdSMTRyeEYtWWlyaDJtMVk?oc=5",
+              "sentiment": 0.66,
+              "relevance": 0.864,
+              "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 56,
-            "zscore": -1.81,
+            "count": 69,
+            "zscore": -1.46,
             "spike": false
           }
         },
@@ -82,7 +82,7 @@
           ],
           "coverage": {
             "count": 77,
-            "zscore": -1.33,
+            "zscore": -1.32,
             "spike": false
           }
         },
@@ -120,8 +120,8 @@
             }
           ],
           "coverage": {
-            "count": 179,
-            "zscore": 1.61,
+            "count": 180,
+            "zscore": 1.64,
             "spike": false
           }
         },
@@ -159,8 +159,8 @@
             }
           ],
           "coverage": {
-            "count": 218,
-            "zscore": 3.29,
+            "count": 219,
+            "zscore": 3.32,
             "spike": true
           }
         },
@@ -251,12 +251,20 @@
       "moves": [
         {
           "date": "2026-12-06",
-          "return_pct": 8.49,
-          "zscore": 2.95,
+          "return_pct": 8.6,
+          "zscore": 2.98,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 8.62,
+          "market_return_pct": 7.27,
           "events": [
+            {
+              "source": "googlenews_eth",
+              "title": "Ethereum (ETH) Price Prediction: $1,300 Cycle Support Faces Crucial Test as Weekly RSI Hits 27 and ETH/BTC Strengthens - Brave New Coin",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNalZ2ZXF1bE5qd29qMExYMnRvS2hmblBYM3ZDQXR3N3Y1ZFliV0RuX3JhNmVGeTdKdnZsSUt3anZTNE05WXVHRDdjaXN0RkpHWko3Zkd1ZUpvUHl3THBoamlRSFpuTVg5d0xqdGdlOUg0Q1A0UVM3Z0ZrbUFaVzc5WGNxZ2g2TGN2ZXBPZk56aThxN0lkdW8yd25yUng0bjlpZkp6eE9EcmNMaVpWamVBV0ZXWnE4WThINTdxLXd0cU1LRm9LZ19EWDZoWV83UXRqU2hBTGtvZ1VhaUFpZm1mdg?oc=5",
+              "sentiment": 0.844,
+              "relevance": 0.938,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_fed",
               "title": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. - Vietnam.vn",
@@ -272,19 +280,11 @@
               "sentiment": 0.778,
               "relevance": 0.911,
               "event_type": "fed"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Ether Staking Exit Queue Tops 666K ETH, Ending a Year of Net Inflows - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XSzJCWHVQaGtGV01OekNyeWpxQ0xHckU4ODNFQWtBTzRDVllQTHp3cG9aQzB2LWwzZzFQNHEyc0prTDU3dmJxMWRSdnFyM3k3ekZOUmY0dW1aVmVUZGZwTEl6UFAyWHhZNEVmVlMwb0pYMk9UQUE?oc=5",
-              "sentiment": 0.511,
-              "relevance": 0.804,
-              "event_type": "etf_flow"
             }
           ],
           "coverage": {
-            "count": 27,
-            "zscore": -2.23,
+            "count": 34,
+            "zscore": -1.93,
             "spike": false
           }
         },
@@ -322,8 +322,8 @@
             }
           ],
           "coverage": {
-            "count": 42,
-            "zscore": -1.68,
+            "count": 44,
+            "zscore": -1.58,
             "spike": false
           }
         },
@@ -362,7 +362,7 @@
           ],
           "coverage": {
             "count": 96,
-            "zscore": 0.93,
+            "zscore": 0.94,
             "spike": false
           }
         },
@@ -492,11 +492,11 @@
       "moves": [
         {
           "date": "2026-12-06",
-          "return_pct": 9.19,
-          "zscore": 2.64,
+          "return_pct": 8.89,
+          "zscore": 2.56,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 8.62,
+          "market_return_pct": 7.27,
           "events": [
             {
               "source": "googlenews_fed",
@@ -516,16 +516,16 @@
             },
             {
               "source": "googlenews_fed",
-              "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates - MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzdyVUk0TGxUQzZLUXRuSGh4MXZTY0dRWWJnZ0drVmp2RzBmaW13T214YTJaOURldEl1ci1faGRkWVFBNF82THFneG53ZF9oeV8wWHZYcVBrNmRLdTd3bzNOVDJmdWhtZEVkTno5b3o1ckdYMHd6NkFMNWQyLUJvajdPdHR6bDY3aTN1bmFQdW9ubzdiSTNFTXNOZmp0b04wR01PZXFnOFJQUGVwbjd3bkUzdlVPd2J1WDJxeFVGTk9xM0V2SzFNcFd3amZFUQ?oc=5",
-              "sentiment": 0.477,
-              "relevance": 0.791,
+              "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWdYTHdSenlmUVhiRmhtTFFCajR2MGN4ZmdoM09kTXBpZUtHN0wyelFNMzZCVHgyWW1rZmJpSXRSM0R1NVp0TWxWN1Zid2RRN2FWVXVsdkRjQlctRWhFdnVia3RWVXdwM3hZcDJRZVlQREdmZUFJTERaUDFkTXV3S3FEU2xMQnNOYUNiMkFyX2ItLXJzbnhQWFpmX0hUX1dHbmJXUkczemdSMTRyeEYtWWlyaDJtMVk?oc=5",
+              "sentiment": 0.66,
+              "relevance": 0.864,
               "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 8,
-            "zscore": -2.31,
+            "count": 12,
+            "zscore": -2.07,
             "spike": false
           }
         },
@@ -563,8 +563,8 @@
             }
           ],
           "coverage": {
-            "count": 32,
-            "zscore": -1.08,
+            "count": 31,
+            "zscore": -1.14,
             "spike": false
           }
         },
@@ -731,45 +731,6 @@
       "name": "Chainlink",
       "universe": "crypto",
       "moves": [
-        {
-          "date": "2026-12-06",
-          "return_pct": 5.04,
-          "zscore": 1.74,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": 8.62,
-          "events": [
-            {
-              "source": "googlenews_fed",
-              "title": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. - Vietnam.vn",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2dGRkdKazRsY0N5S2pGeUJZbXd5dk9IUVczNms3Vmg2UWI5VFAxcFVla2UtWk1KbkpNdVI4N1Z3bU1yREFRTmx2MHFCdU5zUXhHOXRTYlBtZnY5RE56V1g1V3UyanoteGlBenk4Y1N6RDF1R29mSjFRaW1LRUJZeE9OV2JVLVpKQkg0MHU2c0pHdTNnTHROVVdWZHdncGFvU1V6QUNKbkp0SmtsSEJv?oc=5",
-              "sentiment": 0.778,
-              "relevance": 0.911,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Gold prices rebounded strongly, optimism returned, but investors were divided ahead of the Fed's interest rate decision. - Vietnam.vn",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObGh4Ni1kc1ZDMk9GVVBVdnFYbzBNbGZTNWRsT3haNGdLdXE0dnFjbEl4VHJ4VHVxczZJTUJZWkFCVUEwUk1tckpGSlRaS2pqc0VPcGRRSFJQR3E2SHZpTnlkWlRNY2RDNHRub3ptZXB1NURCUFNqa1RhQm9FWnVVdm1vN0lFdE1sZ0JTMVNXalZVNUNHaFNidVBRY2FseVRnN1NTTDNFS3RIZHJIQ01IV25NQlhzenExOXVzVkhCN1ZRZndG?oc=5",
-              "sentiment": 0.778,
-              "relevance": 0.911,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_link",
-              "title": "AI cryptography breakthroughs could make blockchain more valuable, former Chainlink CPO says - Crypto News",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54amwtUDNHT0x2SDNSRk5uSTZrbGRuUWVNZ0VZdlJQUkdMdXZjOWZKemJvam9pSnJRZy1jS2VfXy1rbnlDOGl0RTNjS1Y3OHJSU0tkUTh3ZnpfaHZsUVdHRXNSSXAyQVJseDZTNGNTeXdldw?oc=5",
-              "sentiment": 0.526,
-              "relevance": 0.81,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 5,
-            "zscore": -1.43,
-            "spike": false
-          }
-        },
         {
           "date": "2026-12-04",
           "return_pct": -12.44,
@@ -964,6 +925,45 @@
             "zscore": -1.59,
             "spike": false
           }
+        },
+        {
+          "date": "2026-11-05",
+          "return_pct": -6.92,
+          "zscore": -1.9,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -5.55,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "The Federal Reserve's Initial November Inflation Forecast Has Arrived, and Things Are Getting Downright Ugly for Wall Street - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNERhRGl3WEg0VVdfNTJiRG5fS0RJRmVWOS1zVm4yYWJFb3RlaFlqSW5LN2xfV0cwdVZkbGI2d2gxcWJGV1JKdTZkY2hxTTJDOFhpZVZvRGM2Q3hFSEpCR2hvRFZudG1vMlNrMDVpUDF0Y0FqMms0R0hCeFFpNjltQ1ctRXBDTnJ6NFVjXzU0dEhyZ203bjA4ZUlvWDNTODRRVWRFT0NWdzhwRGR1NlljNnhRQUkwNDVsQXMtcUM5dHgwMFVMLXlLNlZ2b2dmVm05elJIeA?oc=5",
+              "sentiment": -0.735,
+              "relevance": 0.894,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "JPMorgan warns Fed Chair Kevin Warsh his job could be in jeopardy - Rolling Out",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2V2o0NUxFaGZjYjNIUG5WVlB2R1d5TEVtNXAwdjVUZG1PYWU2V0ZodFJrZjFudjV0MEhKMjBaZ0NvelAyNmFidDRDUzNzUnJKbjJ3YWNrZ2psMFIzaWJ2N1hMNmhGNEl0X2t3eHViTU9jeFk?oc=5",
+              "sentiment": -0.542,
+              "relevance": 0.817,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "The Federal Reserve's Initial November Inflation Forecast Has Arrived, and Things Are Getting Downright Ugly for Wall Street - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFVfQVktUmNubUdnTm5YYWNwa2s4ZzRLSWxpYnZDRDJIaklIQmdFUnNnX2tOQ2plOXlXeG9BcTVpQkw5dXJrdEQ5VEJWMy0wT0h1dF9HTkdmcUdOY1RsbEd5b19waDdacG13RnRWTmtNYk9pdWFOOGZTWGhmUzJ0Y1RVWUlucE5od2xRcDB0dWFBeVN0dV9ucHlrMmh4Y1ZwV3RwUy04RHBpdmda?oc=5",
+              "sentiment": -0.511,
+              "relevance": 0.804,
+              "event_type": "inflation"
+            }
+          ],
+          "coverage": {
+            "count": 33,
+            "zscore": 1.7,
+            "spike": false
+          }
         }
       ]
     },
@@ -974,11 +974,11 @@
       "moves": [
         {
           "date": "2026-12-06",
-          "return_pct": 6.54,
-          "zscore": 2.45,
+          "return_pct": 5.5,
+          "zscore": 2.13,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 8.62,
+          "market_return_pct": 7.27,
           "events": [
             {
               "source": "googlenews_fed",
@@ -998,10 +998,10 @@
             },
             {
               "source": "googlenews_fed",
-              "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates - MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzdyVUk0TGxUQzZLUXRuSGh4MXZTY0dRWWJnZ0drVmp2RzBmaW13T214YTJaOURldEl1ci1faGRkWVFBNF82THFneG53ZF9oeV8wWHZYcVBrNmRLdTd3bzNOVDJmdWhtZEVkTno5b3o1ckdYMHd6NkFMNWQyLUJvajdPdHR6bDY3aTN1bmFQdW9ubzdiSTNFTXNOZmp0b04wR01PZXFnOFJQUGVwbjd3bkUzdlVPd2J1WDJxeFVGTk9xM0V2SzFNcFd3amZFUQ?oc=5",
-              "sentiment": 0.477,
-              "relevance": 0.791,
+              "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWdYTHdSenlmUVhiRmhtTFFCajR2MGN4ZmdoM09kTXBpZUtHN0wyelFNMzZCVHgyWW1rZmJpSXRSM0R1NVp0TWxWN1Zid2RRN2FWVXVsdkRjQlctRWhFdnVia3RWVXdwM3hZcDJRZVlQREdmZUFJTERaUDFkTXV3S3FEU2xMQnNOYUNiMkFyX2ItLXJzbnhQWFpmX0hUX1dHbmJXUkczemdSMTRyeEYtWWlyaDJtMVk?oc=5",
+              "sentiment": 0.66,
+              "relevance": 0.864,
               "event_type": "fed"
             }
           ],
@@ -1472,24 +1472,24 @@
             },
             {
               "source": "googlenews_energy",
+              "title": "5 Oil and Gas Stocks That Crushed Third-Quarter Earnings Estimates - Crude Oil Prices Today | OilPrice.com",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSS12RDZhOWx3clExalhEQVFOZ2hvTW1WdHhObGV2WW8wTU9YWlVXZDUtVEVnVkVTeUFVb0dCOGdKMFNvOUw3SHcyNzBZQ2U3MzIydERIcTFLaDVqejR6OV80dlJvRHRwZmxuRzZLTjRxc0RiTGZpTkc0SS1IaVkzT1dzbmNROWotbmk2UVlySVM4WWdkT05pS2tGUDZ3eDNSUG93RnUtdERVSnk2TnfSAbMBQVVfeXFMTjNlQi02Q3c1dWlVLUFFcU1qRXoza1JDRDBPZ09hZjZlTUx2cU5nX3R6RWNmTTdYYkhaNHZoXzExS1RVT2hJLVhyNjNBZ1FkWWVjTFdlMjF3eGs4UXpPUXRtUHA4M2V2N0RfVGNxRTNOWEtXekxnNzV6dE90eVdXa3kzYlZBTDlBSlJMSnpzQXZzQkEzOXJyNDZrd0RpeGUzVEtjbUpaT24wMmVWT0hWMFQwMkE?oc=5",
+              "sentiment": -0.758,
+              "relevance": 0.703,
+              "event_type": "earnings"
+            },
+            {
+              "source": "googlenews_energy",
               "title": "Energy Stocks Slipped As Oil Prices Edged Lower - Finimize",
               "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVoxVkZDQml1UVFzYjk3T1J3eXRxTEFqVVMwYWFLWW5DdGpIcGJzNW01elNIM0p3WUJGMVNiMXprTC1uWG1pbDdlNk56TDl1b1g1dXppdzlXNlFXM1g4a2ZUQUVoZkFtZHc5UktROXpNRzdBV2ZCbkR2b3ZIekR3R19Hd1k?oc=5",
               "sentiment": -0.026,
               "relevance": 0.61,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_energy",
-              "title": "It’s not too late to add U.S. energy companies to your 401(k). They’ve been making out like bandits. - MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQkhhWnJ4MlA0NW1zc0JNd1ZOVW9JTFhQamVJWHpNSnBNcVBVdWEyZjhvdmFPcVZtdmt2VXhzOU1BRV9MVE1qRFFpUjg2R2dXY0V1MF9QempzOGs3MEhxUFFnNWJnTGNkcXFkXy01VEJYMXhfaG1KejR0WE84bUw1akp3Q1g1WXBkZmVaSWQwUUtlZGVhUlNua0xiY2Y2ZGJkMG1VR2NZbUdlNEFkWFItRUFGZWVOaWhnWkhyX04xelFKQ0ljQVJDQWN6SFd1cEFuQ2h3?oc=5",
-              "sentiment": 0.557,
-              "relevance": 0.6,
-              "event_type": "other"
             }
           ],
           "coverage": {
             "count": 7,
-            "zscore": -0.58,
+            "zscore": -0.59,
             "spike": false
           }
         },
@@ -5087,24 +5087,24 @@
             },
             {
               "source": "googlenews_robotics",
-              "title": "What Is Lifting Xtend AI Robotics (NYSE:XTND) Penny Stock 7% as a USD 40.5 Million STRIKER Order Anchors Its Backlog? - kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRlR1dTgwcWdSMWdRSEwxNFpHZnk1WXdENWpvcUlaaFJDdzI0Z3JCeVNidlRNbjVwaUs2dm5mdnRxVld0dnpaVFg3MUdOMzRMdS1wZklLZGUyMkkxcms2TnllUEhfbWRySjhEdE12NWhlLTEydzRwNTRRUWxjLXdqZC1zTDJPNWVBY19ERzlEeDdGcDVJVE0tckYyUUZWcUVaaUdld01tSTJROHQ3eW85Qi1TcVQ3MmR3OFJfaGRSQlJfR3lFMVpmWnhBM1hVRENVVFUxLVM2NFhDQ0xFUFVXdElsbzV5aDRSY3VOOGJ0Y1M?oc=5",
+              "title": "XTEND AI Robotics (XTND) Stock Price, News & Analysis - MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NTElYdC05bElKc0Y2M2stNXJxV04zczEyNzFmMzVyZDFWa2M2MnhOSzQzVHh4SHkwdFB3bnhWRk1GRTY4MzNWckplaUZNT1dZdGh2Mzhhaw?oc=5",
               "sentiment": 0.0,
               "relevance": 0.6,
               "event_type": "other"
             },
             {
               "source": "googlenews_robotics",
-              "title": "Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’ - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ193WjRvVDhvVzZSS0F2NHdaa0U0SFdJck5fZzA3WTRBWlZQa1RuT2Z5UF8zcVBQT0RJTWNfSy1KUWRQWVY5U21hbzg4eFNvLW4wTkd6YkhQLUFHSE1lVy1QUlhHM0RUTGwyaWtueWdKR0xESnhFSmt5LXkyWGhJUElvOGdHNFBtcldsZ2RId3A?oc=5",
-              "sentiment": 0.477,
+              "title": "What Is Lifting Xtend AI Robotics (NYSE:XTND) Penny Stock 7% as a USD 40.5 Million STRIKER Order Anchors Its Backlog? - kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRlR1dTgwcWdSMWdRSEwxNFpHZnk1WXdENWpvcUlaaFJDdzI0Z3JCeVNidlRNbjVwaUs2dm5mdnRxVld0dnpaVFg3MUdOMzRMdS1wZklLZGUyMkkxcms2TnllUEhfbWRySjhEdE12NWhlLTEydzRwNTRRUWxjLXdqZC1zTDJPNWVBY19ERzlEeDdGcDVJVE0tckYyUUZWcUVaaUdld01tSTJROHQ3eW85Qi1TcVQ3MmR3OFJfaGRSQlJfR3lFMVpmWnhBM1hVRENVVFUxLVM2NFhDQ0xFUFVXdElsbzV5aDRSY3VOOGJ0Y1M?oc=5",
+              "sentiment": 0.0,
               "relevance": 0.6,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": 0.1,
+            "count": 4,
+            "zscore": 0.5,
             "spike": false
           }
         },
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-06",
-      "return_pct": 8.62,
-      "zscore": 2.98,
+      "return_pct": 7.27,
+      "zscore": 2.59,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
