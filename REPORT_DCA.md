@@ -6,9 +6,9 @@ Motivo: è il più sotto peso rispetto al target.
 
 | # | Asset | Peso ora | Target | Scarto | Posizione nel range | Punteggio |
 |---|-------|----------|--------|--------|---------------------|-----------|
-| 1 | POL | 13.0% | 33.3% | +20.3 pp | 0% | 1.000 |
-| 2 | LINK | 41.2% | 33.3% | -7.8 pp | 4% | 0.500 |
-| 3 | SOL | 45.8% | 33.3% | -12.5 pp | 0% | 0.000 |
+| 1 | POL | 12.5% | 33.3% | +20.8 pp | 0% | 1.000 |
+| 2 | LINK | 40.6% | 33.3% | -7.2 pp | 2% | 0.500 |
+| 3 | SOL | 46.9% | 33.3% | -13.6 pp | 1% | 0.000 |
 
 ### Cosa dice la verifica storica
 
@@ -123,9 +123,9 @@ Nessun prodotto oltre i pagamenti base; nato come parodia.
 
 ### Escluse dal filtro
 
-- capitalizzazione sotto la soglia: 35
+- capitalizzazione sotto la soglia: 32
 - stablecoin o token ancorato: 22
-- volume troppo basso rispetto alla capitalizzazione: 7
+- volume troppo basso rispetto alla capitalizzazione: 9
 - già in portafoglio: 6
 
 ## Limiti
