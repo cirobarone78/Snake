@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:37:00+00:00",
+  "generated_at": "2026-12-07T12:39:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -8,45 +8,6 @@
       "name": "Bitcoin",
       "universe": "crypto",
       "moves": [
-        {
-          "date": "2026-12-07",
-          "return_pct": 4.04,
-          "zscore": 1.43,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": 4.04,
-          "events": [
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin relief rally to $48,143: True bottom or dead-cat bounce before $32K–$38K? - FXStreet",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSFpZMW9aY0J2cjhrVWZzakJlLVM1QUxMSlE5MjdrczRIeWl4SmlhZllBaWp3cEtpbjNPN0hHcWcyYzRRNXJDX1p4UGxVdF80QzhVTC1rRmRDcE1CS0hkY0FqRlhwaGZtRkJhWUpDaGU1NlBDUjB5UzUtQWdsb1N6WXhXeDhmbTN2aUk1LTBGLS1fVk91V29wc1VieFFGeGp6TExOSVMtTG9rTlN4Ti1rTzl6eERJUnl0R2FYT3VXWjdNMmx0SU1HS3gwYTBrYTM0cEE?oc=5",
-              "sentiment": 0.71,
-              "relevance": 0.884,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWdYTHdSenlmUVhiRmhtTFFCajR2MGN4ZmdoM09kTXBpZUtHN0wyelFNMzZCVHgyWW1rZmJpSXRSM0R1NVp0TWxWN1Zid2RRN2FWVXVsdkRjQlctRWhFdnVia3RWVXdwM3hZcDJRZVlQREdmZUFJTERaUDFkTXV3S3FEU2xMQnNOYUNiMkFyX2ItLXJzbnhQWFpmX0hUX1dHbmJXUkczemdSMTRyeEYtWWlyaDJtMVk?oc=5",
-              "sentiment": 0.66,
-              "relevance": 0.864,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Binance Moves 340,525 BTC to Fresh Addresses as Security Measures Ramp Up Fast - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUlNBOFZYaUFGaXBRTzI3MkExTHJsdS14THpIZjhuOHZMV1Z5cUJVbC1iNTh1TU83TF9XUUZmMDBjSjE4TWdGY2ZmUzJMRkVjanJibERid1RReDF0Wnk2TkhjdGN0YXItWFlfT2F6ZzhLZElvWG5wV1lDYUVGOHdPTWFkQmotZTNDM3E4U0FnX0w3VzlI?oc=5",
-              "sentiment": 0.572,
-              "relevance": 0.829,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 40,
-            "zscore": -2.2,
-            "spike": false
-          }
-        },
         {
           "date": "2026-12-06",
           "return_pct": 7.88,
@@ -241,6 +202,45 @@
             "zscore": 1.88,
             "spike": false
           }
+        },
+        {
+          "date": "2026-11-14",
+          "return_pct": -6.04,
+          "zscore": -2.75,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -6.04,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "The Fed’s battle against inflation risks turning into a forever war as Iran 'status quo' drags on - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFhBZVFvQ2d4VVoyVWdpN1dwaTlCVDljbERKamxwb0N1SWQ5SkVfa3BzZkh5N01wUTY0YTZ1aFZidFVwTnJqNXF2TTJDc25EbWREWHBXZWl6NFVVRnVlZjAxbi1oYkxpWXU2QTNUUWpZcGNzc0RidU9lNnFuM2hhSlpmT0VpWnJtNjl4WGtLamdrRi1VdW9CT1Y2cmV3SS1UVlhFdUw1VmFyRm8?oc=5",
+              "sentiment": -0.852,
+              "relevance": 0.941,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Crypto Fear and Greed Index Drops to a 5-Month Low as Weekend Slump Heightens - CoinGape",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQi1GbUFDZk5iV2RYM01EQzhfSll1TE51WlV5dkhvMUJES2tULWFoNlNmMVp3clpzV0ZYUW1XRENHcVppWFo5bHBIUEZUcG9fV2JZcExTbFI0SFhZSTQtQmJqanQyRzZOeXdyVGdOZVJJSkhGai1WZUJ0RHplSkIxYWJQa0llN25iVlYwNW4tVEliTUNoRkV2U04xWWVBWGQ4?oc=5",
+              "sentiment": -0.791,
+              "relevance": 0.916,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Most Investors Are Wrong About Who Owns the Most Bitcoin. That Misunderstanding Is a Buying Opportunity. - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTRuTEl5Ylg1WFUwb29lQTdhSmpJNzJ0WEh4aWtZMjk2bml2WHlQSkQ3ZjA0UFVBSTlNUXhtMEZDY1pVVlpOSXM1QUlUeXdTQTlDcDNWOTVaWmszeXpqU0ZWTGxobHg1cG9IMlBCOGExLWJYdjNMQjNKdjV2ek8wZUJtR05TY0xhbHl5YWg1c3NXR0FHR0F4YQ?oc=5",
+              "sentiment": -0.76,
+              "relevance": 0.904,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 77,
+            "zscore": -1.38,
+            "spike": false
+          }
         }
       ]
     },
@@ -249,45 +249,6 @@
       "name": "Ethereum",
       "universe": "crypto",
       "moves": [
-        {
-          "date": "2026-12-07",
-          "return_pct": 5.46,
-          "zscore": 1.79,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": 4.04,
-          "events": [
-            {
-              "source": "googlenews_fed",
-              "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWdYTHdSenlmUVhiRmhtTFFCajR2MGN4ZmdoM09kTXBpZUtHN0wyelFNMzZCVHgyWW1rZmJpSXRSM0R1NVp0TWxWN1Zid2RRN2FWVXVsdkRjQlctRWhFdnVia3RWVXdwM3hZcDJRZVlQREdmZUFJTERaUDFkTXV3S3FEU2xMQnNOYUNiMkFyX2ItLXJzbnhQWFpmX0hUX1dHbmJXUkczemdSMTRyeEYtWWlyaDJtMVk?oc=5",
-              "sentiment": 0.66,
-              "relevance": 0.864,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Ethereum (ETH) Staking Exit Queue Tops 666,000 ETH and Passes Entry Queue - Cryptonews.net",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaWjNpVWcxZXk3ci1uY2V3aVBLaGVEeGg4QzVyc2NRLWtQMW9nZVJuenNTOTR2Wm5wckdRUUkxWUFialk3dVM4ZC1GSm5kWGd5Q1YyVWhhUWlzdw?oc=5",
-              "sentiment": 0.511,
-              "relevance": 0.804,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Gold slips on strong dollar ahead of Fed rate decision - سانا",
-              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0NUt1bEY0dEZ5eENmRTFjQy1HLWpzeFA5aVlWcTVLNnUtNTRTNGl4NVg5WnJtaUdvY2ZIcmt6NjFfSzB2LU1mUm1nbGU?oc=5",
-              "sentiment": 0.511,
-              "relevance": 0.804,
-              "event_type": "fed"
-            }
-          ],
-          "coverage": {
-            "count": 31,
-            "zscore": -2.02,
-            "spike": false
-          }
-        },
         {
           "date": "2026-12-06",
           "return_pct": 7.79,
@@ -322,8 +283,8 @@
             }
           ],
           "coverage": {
-            "count": 46,
-            "zscore": -1.38,
+            "count": 47,
+            "zscore": -1.34,
             "spike": false
           }
         },
@@ -361,8 +322,8 @@
             }
           ],
           "coverage": {
-            "count": 44,
-            "zscore": -1.58,
+            "count": 45,
+            "zscore": -1.53,
             "spike": false
           }
         },
@@ -401,7 +362,7 @@
           ],
           "coverage": {
             "count": 97,
-            "zscore": 0.98,
+            "zscore": 0.99,
             "spike": false
           }
         },
@@ -480,6 +441,45 @@
           "coverage": {
             "count": 89,
             "zscore": 0.9,
+            "spike": false
+          }
+        },
+        {
+          "date": "2026-11-15",
+          "return_pct": 3.75,
+          "zscore": 1.65,
+          "classification": "asset-specific",
+          "severity": "notable",
+          "market_return_pct": 1.84,
+          "events": [
+            {
+              "source": "googlenews_eth",
+              "title": "Best Crypto ETFs to Ride the Next Crypto Boom by 2027 - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRk90TnRWOEhjZG1PT3F6aWRscldBc2ZGdGpyODFzSG5YSWc1Y3J1VGFkQlJwUkt0Q1BPaC1EYXY2VmpqNFJkTXE1MjNPdWZ1RDJMSl9qTS10QUFGXzhwVUxFbHJWZ0hIX1FjNnR6eXZfMmJZemN0Y3JUVUppVmdydXVYVmNXZHoyOC04eFhGdkJUV2hxS3EtVVk5WWh6UFMxM3BhOVZBWXhPbW8yNUF3VEZB?oc=5",
+              "sentiment": 0.637,
+              "relevance": 0.855,
+              "event_type": "etf_flow"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "Charles Hoskinson optimism on Cardano adoption contrasts deep Ethereum selloff - Traders Union",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdHN3R3FRVmhfWUQ4cGZjS1pEMXF5QjdTSWRVNGNSYldFaXdHUXA2eElUaDdZYkNJUHJCdFU4VW15dW1ZUEpnOEhib2FtbTM1SGxDemtfQi1UeXlmcktzZWJZOThNWEx2bENHNVBMUFNUdHdKaS15SGdLaWM0Y2VPZWhhb2pHeEY2aXU4TUZQT18yVHIxR1VHSWlodDBmM0EyRzUzcA?oc=5",
+              "sentiment": 0.542,
+              "relevance": 0.817,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "TRON vs Ethereum: Which Blockchain Is Better? - Phemex",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDdFRvWGdEQmhJMFpGS0dZOG11SW5TbkdTd0x6bElfNFhsbDFzNG94Y1NESC1LQjRDSkIwS1UxRVpHdnZSc0JVWmpFdmpUS2d4OGJ3Q3ZmUDljNmF6VjRNLTJtNzRhMlk5dDdfRHAwbDFYU1J4SEFB?oc=5",
+              "sentiment": 0.44,
+              "relevance": 0.776,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 67,
+            "zscore": -0.33,
             "spike": false
           }
         }
@@ -563,8 +563,8 @@
             }
           ],
           "coverage": {
-            "count": 32,
-            "zscore": -1.08,
+            "count": 33,
+            "zscore": -1.01,
             "spike": false
           }
         },
@@ -4381,7 +4381,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.15,
+            "zscore": 0.14,
             "spike": false
           }
         },
@@ -4459,7 +4459,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.04,
+            "zscore": -0.05,
             "spike": false
           }
         },
@@ -4537,7 +4537,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.43,
+            "zscore": 0.42,
             "spike": false
           }
         },
@@ -4576,7 +4576,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.47,
+            "zscore": -0.48,
             "spike": false
           }
         }
@@ -6032,12 +6032,12 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-07",
-      "return_pct": 4.04,
-      "zscore": 1.43,
+      "return_pct": 1.5,
+      "zscore": 0.78,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
-      "days_since_last_major": 0
+      "days_since_last_major": 1
     },
     "equity": {
       "date": "2026-12-04",
