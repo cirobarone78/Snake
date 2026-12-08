@@ -1,15 +1,15 @@
 # 🌡️ Clima macro (USA)
 
-_Foto del momento (snapshot: **2026-12-07 08:11 UTC**) — contesto, **non una previsione.**_
+_Foto del momento (snapshot: **2026-12-08 08:09 UTC**) — contesto, **non una previsione.**_
 
 **Lettura di fondo: 🔴 risk-off (cauto)**
 
 | Indicatore | Valore | Δ ~30g |
 |---|--:|--:|
 | Fed funds rate | 3.89 | +0.01 |
-| 2Y Treasury | 4.86 | +0.25 |
-| 10Y Treasury | 5.08 | +0.13 |
-| Broad dollar index | 123.99 | +2.14 |
+| 2Y Treasury | 4.79 | +0.21 |
+| 10Y Treasury | 5.01 | +0.11 |
+| Broad dollar index | 124.59 | +3.19 |
 | CPI (inflation level) | 337.48 | +1.18 |
 | M2 money supply | 23532.80 | +118.50 |
 | Unemployment rate | 4.00 | -0.10 |
