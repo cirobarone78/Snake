@@ -6,9 +6,9 @@ Motivo: è il più sotto peso rispetto al target.
 
 | # | Asset | Peso ora | Target | Scarto | Posizione nel range | Punteggio |
 |---|-------|----------|--------|--------|---------------------|-----------|
-| 1 | POL | 12.8% | 33.3% | +20.5 pp | 6% | 1.000 |
-| 2 | LINK | 40.2% | 33.3% | -6.9 pp | 6% | 0.500 |
-| 3 | SOL | 47.0% | 33.3% | -13.7 pp | 8% | 0.000 |
+| 1 | POL | 12.8% | 33.3% | +20.6 pp | 3% | 1.000 |
+| 2 | LINK | 40.3% | 33.3% | -7.0 pp | 3% | 0.500 |
+| 3 | SOL | 46.9% | 33.3% | -13.6 pp | 5% | 0.000 |
 
 ### Cosa dice la verifica storica
 
@@ -91,7 +91,7 @@ Rete di pagamento e regolamento transfrontaliero.
 - **Cattura del valore**: serve per transare, ma non cattura ricavi. Le commissioni sono bruciate ma sono minuscole. Il punto critico è l'offerta: una quota rilevante è ancora in escrow presso l'emittente e viene rilasciata nel tempo.
 - **Offerta**: sblocchi importanti ancora davanti — valutazione diluita 1.57 volte la capitalizzazione attuale.
 - **Sviluppo**: repository non mappato: dato assente.
-- **Età**: almeno 12.5 anni.
+- **Età**: almeno 12.6 anni.
 - ⚠️ Scheda incompleta: nota solo per l'80% dei criteri.
 
 
@@ -123,9 +123,9 @@ Nessun prodotto oltre i pagamenti base; nato come parodia.
 
 ### Escluse dal filtro
 
-- capitalizzazione sotto la soglia: 31
-- stablecoin o token ancorato: 22
-- volume troppo basso rispetto alla capitalizzazione: 11
+- capitalizzazione sotto la soglia: 30
+- stablecoin o token ancorato: 23
+- volume troppo basso rispetto alla capitalizzazione: 9
 - già in portafoglio: 6
 
 ## Limiti
