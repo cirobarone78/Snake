@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:50:16.206500+00:00",
+  "generated_at": "2026-12-09T00:52:01.563388+00:00",
   "title": "Replay storico",
   "disclaimer": "Esecuzione STORICA (replay) della stessa strategia difensiva di momentum attraverso lo stesso broker del paper trading (stessi costi, fill a t+1). È backward-looking e IN-SAMPLE: illustra il comportamento passato e verifica la coerenza del motore, NON è il track record forward (quello è il live-shadow). Non è consulenza finanziaria.",
   "lookback": 30,
@@ -13,51 +13,47 @@
   "scenario": {
     "scenario_id": "replay",
     "initial_cash": 10000.0,
-    "equity": 4889.46,
+    "equity": 4814.24,
     "cash": 5.57,
-    "return_pct": -51.11,
+    "return_pct": -51.86,
     "realized_pnl": -2326.53,
     "fees_paid": 459.55,
     "fully_marked": true,
-    "last_processed": "2026-12-06",
+    "last_processed": "2026-12-07",
     "positions": [
       {
         "symbol": "ETH",
         "qty": 0.78876405,
         "avg_cost": 2389.0531,
-        "price": 1431.2723,
-        "value": 1128.94,
-        "pnl_pct": -40.09
+        "price": 1442.1001,
+        "value": 1137.48,
+        "pnl_pct": -39.64
       },
       {
         "symbol": "POL",
         "qty": 54738.89297254,
         "avg_cost": 0.0949,
-        "price": 0.0621,
-        "value": 3397.59,
-        "pnl_pct": -34.56
+        "price": 0.0608,
+        "value": 3325.5,
+        "pnl_pct": -35.95
       },
       {
         "symbol": "SOL",
         "qty": 5.83474041,
         "avg_cost": 101.3447,
-        "price": 61.2493,
-        "value": 357.37,
-        "pnl_pct": -39.56
+        "price": 59.2481,
+        "value": 345.7,
+        "pnl_pct": -41.54
       }
     ],
     "targets": {},
     "metrics": {
-      "sharpe": -1.08,
+      "sharpe": -1.11,
       "max_drawdown_pct": -59.7,
-      "time_underwater_pct": 94.3,
+      "time_underwater_pct": 94.6,
       "n_days": 367
     },
     "curve": [
-      {
-        "t": "2025-12-04",
-        "v": 10000.0
-      },
       {
         "t": "2025-12-05",
         "v": 10000.0
@@ -1525,6 +1521,10 @@
       {
         "t": "2026-12-06",
         "v": 4889.46
+      },
+      {
+        "t": "2026-12-07",
+        "v": 4814.24
       }
     ],
     "recent_orders": [
