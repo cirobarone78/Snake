@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:39:00+00:00",
+  "generated_at": "2026-12-09T12:43:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -8,6 +8,45 @@
       "name": "Bitcoin",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-09",
+          "return_pct": 4.55,
+          "zscore": 1.51,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 4.55,
+          "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Indian shares steady ahead of Fed policy; IT gains lend support amid Asia selloff - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
+              "sentiment": 0.743,
+              "relevance": 0.897,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "European shares open higher on strength in defence, banks; Fed in focus - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2lDSWhWT1pOYkRDdzF6VG1VR0NSRER1cVJ3ZXBpRVNTUU9Nc0s0aVItUjNJRWsxX25MWmxyZXJZbUw3anFQbGVtdzZGSkdfWlFRMlBHOE1HMk1vc1BpRVBzVGRyM2JPSkkwVVM5UUd4RE5zeF9BZ29tZDdnaHdMUmFBVDgzQjFzanhRWDIzeDVtYldoekhtUUpBWWtWVW43UkJQS0JqX1NrX3RM?oc=5",
+              "sentiment": 0.7,
+              "relevance": 0.88,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Buoyant bitcoin tops $48,000 as analysts call Fed rate increase a big mistake - CoinDesk",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmxOelBnTVlrV1o4eXFZY0szWDNXNWpITlR6dUFFVkZnVmsya3paNDlqbDJFWU9McUVWM3N4b1A1dDRZclVqZlRTVHBsSTI1OVQ3cGl5dnRfMXl0cTdFNDYtbnlLQ19CYmZ2Q3FGa1pGclFPYzJoYzNPZTI3elZQdmRKVnh1Ym1vanQtbzRlUWVpbTdzNlRTMkhGZUM1WnpnRmdsQTg1V1FXN1JjRkJiSFBmTQ?oc=5",
+              "sentiment": 0.625,
+              "relevance": 0.85,
+              "event_type": "fed"
+            }
+          ],
+          "coverage": {
+            "count": 62,
+            "zscore": -1.87,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-06",
           "return_pct": 7.88,
@@ -202,45 +241,6 @@
             "zscore": 1.88,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-14",
-          "return_pct": -6.04,
-          "zscore": -2.75,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -6.04,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "The Fed’s battle against inflation risks turning into a forever war as Iran 'status quo' drags on - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFhBZVFvQ2d4VVoyVWdpN1dwaTlCVDljbERKamxwb0N1SWQ5SkVfa3BzZkh5N01wUTY0YTZ1aFZidFVwTnJqNXF2TTJDc25EbWREWHBXZWl6NFVVRnVlZjAxbi1oYkxpWXU2QTNUUWpZcGNzc0RidU9lNnFuM2hhSlpmT0VpWnJtNjl4WGtLamdrRi1VdW9CT1Y2cmV3SS1UVlhFdUw1VmFyRm8?oc=5",
-              "sentiment": -0.852,
-              "relevance": 0.941,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Crypto Fear and Greed Index Drops to a 5-Month Low as Weekend Slump Heightens - CoinGape",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQi1GbUFDZk5iV2RYM01EQzhfSll1TE51WlV5dkhvMUJES2tULWFoNlNmMVp3clpzV0ZYUW1XRENHcVppWFo5bHBIUEZUcG9fV2JZcExTbFI0SFhZSTQtQmJqanQyRzZOeXdyVGdOZVJJSkhGai1WZUJ0RHplSkIxYWJQa0llN25iVlYwNW4tVEliTUNoRkV2U04xWWVBWGQ4?oc=5",
-              "sentiment": -0.791,
-              "relevance": 0.916,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Most Investors Are Wrong About Who Owns the Most Bitcoin. That Misunderstanding Is a Buying Opportunity. - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTRuTEl5Ylg1WFUwb29lQTdhSmpJNzJ0WEh4aWtZMjk2bml2WHlQSkQ3ZjA0UFVBSTlNUXhtMEZDY1pVVlpOSXM1QUlUeXdTQTlDcDNWOTVaWmszeXpqU0ZWTGxobHg1cG9IMlBCOGExLWJYdjNMQjNKdjV2ek8wZUJtR05TY0xhbHl5YWg1c3NXR0FHR0F4YQ?oc=5",
-              "sentiment": -0.76,
-              "relevance": 0.904,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 77,
-            "zscore": -1.38,
-            "spike": false
-          }
         }
       ]
     },
@@ -283,8 +283,8 @@
             }
           ],
           "coverage": {
-            "count": 53,
-            "zscore": -1.05,
+            "count": 52,
+            "zscore": -1.1,
             "spike": false
           }
         },
@@ -2934,8 +2934,8 @@
             }
           ],
           "coverage": {
-            "count": 9,
-            "zscore": -0.02,
+            "count": 10,
+            "zscore": 0.21,
             "spike": false
           }
         },
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 70,
-            "zscore": 0.4,
+            "count": 68,
+            "zscore": 0.33,
             "spike": false
           }
         },
@@ -4459,7 +4459,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.05,
+            "zscore": -0.06,
             "spike": false
           }
         },
@@ -4498,7 +4498,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.55,
+            "zscore": -0.56,
             "spike": false
           }
         },
@@ -4537,7 +4537,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.4,
+            "zscore": 0.39,
             "spike": false
           }
         },
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 75,
-            "zscore": 1.27,
+            "count": 77,
+            "zscore": 1.33,
             "spike": false
           }
         },
@@ -5383,8 +5383,8 @@
             }
           ],
           "coverage": {
-            "count": 47,
-            "zscore": 0.52,
+            "count": 48,
+            "zscore": 0.55,
             "spike": false
           }
         },
@@ -6032,12 +6032,12 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-09",
-      "return_pct": 1.95,
-      "zscore": 0.85,
+      "return_pct": 4.55,
+      "zscore": 1.51,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
-      "days_since_last_major": 3
+      "days_since_last_major": 0
     },
     "equity": {
       "date": "2026-12-08",
