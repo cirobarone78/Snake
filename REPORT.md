@@ -1,29 +1,29 @@
 # 🧭 Screener narrative crypto
 
-_Foto del momento (snapshot: **2026-12-09 07:09 UTC**) — **non è una previsione.**_
+_Foto del momento (snapshot: **2026-12-10 07:10 UTC**) — **non è una previsione.**_
 
 ## 🔥 Narrative in forza ora
 
 | # | Narrativa | Segnale | Forza | 24h | Mcap | Coin guida |
 |--:|---|:-:|--:|--:|--:|---|
-| 1 | Robinhood Chain Meme | hot | 0.97 | +5.2% | $143M | cash-cat, little-john, artificial-inu-3 |
-| 2 | Gaming Platform | hot | 0.96 | +13.5% | $195M | gala, deapcoin, unipoly |
-| 3 | Fan Token | hot | 0.94 | +3.5% | $139M | fight-2, croatian-ff-fan-token, galatasaray-fan-token |
-| 4 | Buidlpad Launchpad | hot | 0.93 | +14.2% | $278M | falcon-finance-ff, lombard-protocol, sahara-ai |
-| 5 | Bridged-Tokens | hot | 0.90 | +0.4% | $296M | binance-bridged-usdt-bnb-smart-chain, usdt0, binance-bridged-usdc-bnb-smart-chain |
-| 6 | Binance Launchpool | hot | 0.89 | +3.1% | $4.9B | sui, ethena, ether-fi |
-| 7 | Stablecoin Issuer | hot | 0.89 | +3.9% | $4.5B | ethena, aave, sky |
-| 8 | Sports | hot | 0.86 | +1.0% | $250M | chiliz, fight-2, flow |
+| 1 | Account Abstraction | hot | 0.97 | +17.1% | $207M | trust-wallet-token, iotex, home |
+| 2 | Pons Launchpad | hot | 0.97 | +19.5% | $105M | pons, thinking-cat, zzz-2 |
+| 3 | Remora Markets Tokenized rStocks | hot | 0.95 | +9.4% | $166M | nvidia-rstock-2, alphabet-rstock, invesco-qqq-rstock |
+| 4 | bStocks Ecosystem | hot | 0.94 | +7.1% | $1.1B | nvidia-bstocks, spacex-bstocks-tokenized-stock, circle-internet-group-bstock |
+| 5 | Reality Ecosystem | hot | 0.93 | +8.6% | $192M | spacex-reality-protocol, nvidia-rstock-2, alphabet-rstock |
+| 6 | Robinhood Chain Meme | hot | 0.93 | +20.1% | $164M | cash-cat, artificial-inu-3, degen-base |
+| 7 | PolitiFi | hot | 0.91 | +6.2% | $311M | official-trump, melania-meme, constitutiondao |
+| 8 | Robotics | hot | 0.90 | +8.5% | $521M | virtual-protocol, geodnet, peaq-2 |
 
 ## 📉 In calo / rischio ora
 
 | Narrativa | 24h | Mcap | Coin guida |
 |---|--:|--:|---|
-| Bitcoin Sidechains | -14.3% | $836M | blockstack, starknet, merlin-chain |
-| Wojak-Themed | -13.7% | $113M | non-playable-coin, wojak-8, wojak-5 |
-| SideChain | -12.6% | $1.1B | blockstack, starknet, gnosis |
-| Crypto-Backed Tokens | -11.4% | $286M | wrapped-steth, wrapped-bitcoin, wrapped-beacon-eth |
-| Rollup | -10.3% | $1.5B | arbitrum, starknet, optimism |
+| Buidlpad Launchpad | -12.8% | $236M | falcon-finance-ff, lombard-protocol, sahara-ai |
+| VPN | -3.6% | $553M | beldex, nym, gamecow |
+| Cybersecurity | -3.1% | $148M | goplus-security, arcium, qanplatform |
+| Name Service | -2.4% | $671M | beldex, ethereum-name-service, bonfida |
+| Wojak-Themed | -2.3% | $111M | non-playable-coin, wojak-8, wojak-5 |
 
 ---
 > **Forza** = mossa 24h + turnover (volume/market-cap), robusta agli outlier; micro-cap filtrate come rumore. Questa è la **rotazione attuale**, non una previsione: il potere predittivo storico richiede l'accumulo della history (in corso).
