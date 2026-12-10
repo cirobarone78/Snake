@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:35:00+00:00",
+  "generated_at": "2026-12-10T18:42:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,12 +10,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -5.98,
+          "return_pct": -5.99,
           "zscore": -1.13,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -5.98,
+          "market_return_pct": -5.99,
           "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Strategy and Strive executives say Bitcoin's quantum threat is overblown: StoneX - The Block",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTjM1RWp1WVRLY3VfWkdjMWlLWDNlemtFQmZNYVo2bURod0MyemdVT3d4WGdVRkJGdVZTVU1PZmZWV1JLNHk4Wl9vY0M2aFRXOFphdDRxX3hyVmNROVlhd0Q2MHV5Rk5BWTFxSTR2aDZiZlVIY3hKYTB5S2hkemJ5engzalBXR0tuSEgwUHdkNGdPaGwyMGFWZFh6Q0czRzVKWmkwcnA4N1lSTFNNVjhyekZKLWEzbEJ3RWZkZFhR?oc=5",
+              "sentiment": -0.743,
+              "relevance": 0.897,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_btc",
               "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall - The Block",
@@ -31,19 +39,11 @@
               "sentiment": -0.631,
               "relevance": 0.852,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin's 477 \"Death Pronouncements\": The Real Test Posed by Quantum Computing and AI - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rTjFVYzNTUnp4TzA2bDByaHpnZGd1WmVrazdCMjNFVHJoZE13X3FpeFU5ekFabVJuYVdKLXpfQVdXUmhsaTBiSkZ3MFh1ei1YWDN0QjcyTnFJeWpnTEtZd2FBdkQtdV9nX3RDMlpaM3FsNi1hOVE?oc=5",
-              "sentiment": -0.599,
-              "relevance": 0.84,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 71,
-            "zscore": -1.62,
+            "count": 90,
+            "zscore": -1.1,
             "spike": false
           }
         },
@@ -81,8 +81,8 @@
             }
           ],
           "coverage": {
-            "count": 146,
-            "zscore": 0.46,
+            "count": 145,
+            "zscore": 0.43,
             "spike": false
           }
         },
@@ -284,7 +284,7 @@
           ],
           "coverage": {
             "count": 108,
-            "zscore": 1.41,
+            "zscore": 1.4,
             "spike": false
           }
         },
@@ -492,11 +492,11 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -5.36,
-          "zscore": -0.98,
+          "return_pct": -5.41,
+          "zscore": -0.99,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -5.98,
+          "market_return_pct": -5.99,
           "events": [
             {
               "source": "googlenews_macro",
@@ -515,17 +515,17 @@
               "event_type": "fed"
             },
             {
-              "source": "googlenews_macro",
-              "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying' - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEtqd3FSc2dIOWVLaVl6TmdldnJHNEs3andwUnVNbE5qenR6Wm1MR1BLLU0zZmF2b3pVbFB6TkVDR0tRcXlKX2xITFdNa01SVVN1eE9sc0xiNVFmVld5eno3LS1JY19oS0txa011ZVpySGJOQm0yRnEwdlB1MmUxTDZUaHAxdGp6dElYTHc4cnNmT2FuUWthVmE3Qy1lR0lTYnBkUDVLeVVNSVAxdVU3WTh0T2NNY0p5TGpSQUF3Y01STXVRN2xFZmRBdkdjdw?oc=5",
+              "source": "googlenews_fed",
+              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
               "sentiment": -0.477,
               "relevance": 0.791,
-              "event_type": "inflation"
+              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 16,
-            "zscore": -1.78,
+            "count": 25,
+            "zscore": -1.23,
             "spike": false
           }
         },
@@ -732,45 +732,6 @@
       "universe": "crypto",
       "moves": [
         {
-          "date": "2026-12-10",
-          "return_pct": -4.13,
-          "zscore": -0.83,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -5.98,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
-              "sentiment": -0.586,
-              "relevance": 0.834,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying' - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEtqd3FSc2dIOWVLaVl6TmdldnJHNEs3andwUnVNbE5qenR6Wm1MR1BLLU0zZmF2b3pVbFB6TkVDR0tRcXlKX2xITFdNa01SVVN1eE9sc0xiNVFmVld5eno3LS1JY19oS0txa011ZVpySGJOQm0yRnEwdlB1MmUxTDZUaHAxdGp6dElYTHc4cnNmT2FuUWthVmE3Qy1lR0lTYnBkUDVLeVVNSVAxdVU3WTh0T2NNY0p5TGpSQUF3Y01STXVRN2xFZmRBdkdjdw?oc=5",
-              "sentiment": -0.477,
-              "relevance": 0.791,
-              "event_type": "inflation"
-            }
-          ],
-          "coverage": {
-            "count": 6,
-            "zscore": -1.25,
-            "spike": false
-          }
-        },
-        {
           "date": "2026-12-09",
           "return_pct": 4.04,
           "zscore": 1.42,
@@ -962,6 +923,45 @@
           "coverage": {
             "count": 17,
             "zscore": -0.4,
+            "spike": false
+          }
+        },
+        {
+          "date": "2026-11-14",
+          "return_pct": -9.75,
+          "zscore": -2.75,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -6.04,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "The Fed’s battle against inflation risks turning into a forever war as Iran 'status quo' drags on - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFhBZVFvQ2d4VVoyVWdpN1dwaTlCVDljbERKamxwb0N1SWQ5SkVfa3BzZkh5N01wUTY0YTZ1aFZidFVwTnJqNXF2TTJDc25EbWREWHBXZWl6NFVVRnVlZjAxbi1oYkxpWXU2QTNUUWpZcGNzc0RidU9lNnFuM2hhSlpmT0VpWnJtNjl4WGtLamdrRi1VdW9CT1Y2cmV3SS1UVlhFdUw1VmFyRm8?oc=5",
+              "sentiment": -0.852,
+              "relevance": 0.941,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "New Inflation Data Offers Terrible News for President Donald Trump's Economy and the AI-Driven Bull Market - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTI3LUt2NGFnSVBuTkx4aFNIcHRiN09hczRaQlR0SEU0TnVKbXQyUThZRHowQzBQSy1kYURNc2IzSk5DbEdZdnRFUFlNUHk1cjB6NDYwQkw1b3FEa054dmN2U1JITHVkUC1VWWlQOWc3di0zNnRtRUVKOTVyR21fMkd0Wm9OVjRLZFJadlN4SUNpYkIxV2tMTEw2bklHQi1EZU8xME93R0xoZ2N3S01hOFBFajhYVzZDWk1nVFlZTWtlTXhaRHp4SQ?oc=5",
+              "sentiment": -0.718,
+              "relevance": 0.887,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "Money advice: We want to know if a recession is coming. It’s the wrong question - SMH.com.au",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHNBQ0xOM3QzTkVUMlZubEhpTnVrUzVWWGQzY0VZQUh1SlNvRDdqeW4xWDU0NnZ5ZFN2LVVCSTBDSjE1ejhxX2ViWWpDcjJkUHN0bWFRM1NWT0dVRlN6Y2ZRYjBuZmZhSkNteXgtbkE5N09EcWZ2RXZFODBJajF1N05zNlJYemFOUFRiWlRVVWZ4Q0FsM1lBSTdBdzNTbFk4d3JQVWNRX29zOE1uRnBUbWg5MFhVeUI4RDVPSVY3Vmw5MW5tdlo0MjRaM05zdlBrUG9B?oc=5",
+              "sentiment": -0.681,
+              "relevance": 0.872,
+              "event_type": "macro"
+            }
+          ],
+          "coverage": {
+            "count": 15,
+            "zscore": -0.63,
             "spike": false
           }
         }
@@ -1214,6 +1214,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-12-10",
+          "return_pct": -3.63,
+          "zscore": -0.95,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -2.66,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 14,
+            "zscore": -0.94,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-04",
           "return_pct": -3.76,
           "zscore": -1.04,
@@ -1405,45 +1444,6 @@
           "coverage": {
             "count": 93,
             "zscore": 2.12,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "return_pct": -3.24,
-          "zscore": -1.15,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -1.92,
-          "events": [
-            {
-              "source": "googlenews_tech",
-              "title": "Roze AI’s Wireless IoT Fire Alarm and AI Fire Forecasting Technology Certified by Korea Airports Corporation - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVMtSTQ0VGhZbHEwS09kYVdCUmFFVUQ3c2l5eXFWRFhwLW9UWkxFVHQtbjBVZmZ0c3JnNzl3NlZxX3NuZkF3MnlnU2M1SWNmV1l4UG1wdmI3bGFJc19OM0twa2JPdkJteTFfUGlpUFVYSV94WjRpY0VPb2xfZkVTNnB5N1U2Z0FrQ2xYOGhPM3B1LUk?oc=5",
-              "sentiment": -0.735,
-              "relevance": 0.894,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_tech",
-              "title": "Stock Market Today, Nov. 16: IREN Slides as Neocloud Weakness and Tech Sector Selling Put Pressure on Shares - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc2J2QzhTeTFXZG5UckVtYnY3OWE4NEp0clJOREtCMlgyTmJzTktIcklqTlRrQWFVTjV0UnpnUnZnSVdfNU14YTZFbXphYkNEUnN1anQxVk1xVTUzUE0wT3lfRVhJLThDdFI0MFpBR2Q3S092R2g2RXZRV3huU19RTlBFbGVDeFJCaTg5aVo2YVpGVFJ0LTRwY0s3eDF3M3FUaTk4V3E5ZDNRNG01RWRnVTRNOTJpRC1vQ096Q3dDOU55QmJ6Z2xQQUtremFCVFZRRTFNc3gyMzFTdllBT2lyZ2o2empGZHJpMDFXWDNob1ZXX2dyVnQ3bnFR?oc=5",
-              "sentiment": -0.691,
-              "relevance": 0.876,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_tech",
-              "title": "Stock Market Today, Nov. 16: Tech Selloff Deepens as AI Leadership Crisis Rattles Nasdaq - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVWt2VGJmald2Rkc1SmtZOE5raDBiQmdEa3kySmRrVDZkR3k1RXZXQ1lCQ1BhYks4U2pGZ1VYWkJOYklZdWxGOFNUVU4yQTRHNDlDMTNGSV9Dc0puaFQ1b1dVQl90a3p6STZ3UjBuQlBUT2NhZ2c2VW5xN2NXTjdxcHpMR0N0Q1RBQ1JFTXNuZHBkZ1U5?oc=5",
-              "sentiment": -0.625,
-              "relevance": 0.85,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 53,
-            "zscore": 0.44,
             "spike": false
           }
         }
@@ -1696,6 +1696,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-12-10",
+          "return_pct": -2.32,
+          "zscore": -1.8,
+          "classification": "market-wide",
+          "severity": "notable",
+          "market_return_pct": -2.66,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 1,
+            "zscore": -1.03,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-11-23",
           "return_pct": 1.98,
           "zscore": 1.52,
@@ -1887,45 +1926,6 @@
           "coverage": {
             "count": 8,
             "zscore": 0.82,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-02",
-          "return_pct": 1.86,
-          "zscore": 2.15,
-          "classification": "asset-specific",
-          "severity": "notable",
-          "market_return_pct": -0.51,
-          "events": [
-            {
-              "source": "googlenews_finance",
-              "title": "The Best Financial-Services Stocks to Buy - Morningstar",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tQkZxTTY2eWg4WkRQTmt0Q1pCX2J4N2ZtUFIyWEQ4aktjXzh5UnV1Z0NONzVMVGVicXZGSWkxbjRJQ3l4eWZWLUVRTkczb3hwVllnQmVFVk1WOE5pd3NaZHhmbmFZZTFLa3lPN2xSMjQwUDhNRzctdA?oc=5",
-              "sentiment": 0.637,
-              "relevance": 0.855,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_finance",
-              "title": "Banking sector stocks today, November 2: Utkarsh Small Finance Bank jumps 4.19%, Bank of Baroda gains 3.22%; Federal Bank falls 1.59% - Business Upturn",
-              "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaEdlTzhTbGY2bmI2Z3lxU19Ob1lVSzJlbm9oajgxaXlOMXRRRG1UTFpTRGNURzRLMGNINWNUS3VSRFlCUUZ5WG50WThsMjlaZkxUa2JHcXV3Z044eEpVaG9peHhoa294TjhGclMzM3dIdVFXWm5CYjI1anNFT2trcXkzbGZBVWdiUVNrSm1uT3JCWjZ2M0VGNElUaklPaXZuOTRpanpmTmZTejY5aDN6QjFpV2F5X3RJM3djU1ZEY3lFV2RqbWpGbkJCR0ZSUVc5ekp0TWN2RzVnX1g3TDlpQUY1elFJNE1qNXpSSXVwUmg4UUt0UjRvVnRwRTlQTEJuQWtpY1hR?oc=5",
-              "sentiment": 0.34,
-              "relevance": 0.736,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_finance",
-              "title": "Family Bank's inclusion expands NSE banking index as new investment product nears listing - TechTrendsKE",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NZWlQQzhZZU5XLWFFdTFYdjQ0YUZfX29hbGszNUFtLVhQVVdMaGFUdVhxN0JhNERoZ3FJYktQWEFYMDE4WWdUMnBJRjhVZV9RX1o2ejFfMFRMdEpTN3JFNDFkdXpGYXpOX0M0Y0xFa3Y?oc=5",
-              "sentiment": 0.103,
-              "relevance": 0.641,
-              "event_type": "listing"
-            }
-          ],
-          "coverage": {
-            "count": 4,
-            "zscore": -0.2,
             "spike": false
           }
         }
@@ -2178,6 +2178,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-12-10",
+          "return_pct": -3.2,
+          "zscore": -1.87,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -2.66,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 18,
+            "zscore": 0.41,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-11-23",
           "return_pct": 3.9,
           "zscore": 2.83,
@@ -2371,45 +2410,6 @@
             "zscore": 2.44,
             "spike": false
           }
-        },
-        {
-          "date": "2026-10-30",
-          "return_pct": -1.6,
-          "zscore": -1.99,
-          "classification": "market-wide",
-          "severity": "notable",
-          "market_return_pct": -1.82,
-          "events": [
-            {
-              "source": "googlenews_fed",
-              "title": "Gold price crash accelerates as crude oil rises and odds of Fed rate hike jumps - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS1B3azI3dnVrUFY3RFlnQmRnSHpBVWUzc2RnaWZobzJoazBPb2JIcTlaclNrTEVmUkRiNHBZVV9ELWt1NnplQnNYbVZJVlpHVjhzXzZ3aXM1YmhaTUN6VFNIWTVHdWdLRXlmVUkyYmZDb2VIQ3lEYUVRbUJ6TnJ5TzV4aGloSzU2NEZIS0RNMzRsdVBIamlEV1ZjVkl3VWt0TjRJdnVjdHZJYlkwa21Bc0MyZU5TSDhkTktyR1Q4SDlRQ1VBS1loUDdhY1k1ZVZ1VVE?oc=5",
-              "sentiment": -0.751,
-              "relevance": 0.9,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Half of Canadians expect a recession within 12 months, Bank of Canada survey finds — but businesses disagree - Money.ca",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN3pVWW5WV0l4ZHdXM28yZlFoMW1QLUhJNmNmWHFEZ2hvSWlKTmhpVGdvWEIyUHM1a3g2Vnl4OXRwTnBFWW1GWUdOM25JOEc4NDNpTWQ2SDctbmJncXhtUDFKUEtRTGluQ01GZjZFeldVYnBhdDVYMzAxNC1MUFlJUHJQbG1iWGNUXy1QdWNmWDdQQQ?oc=5",
-              "sentiment": -0.649,
-              "relevance": 0.859,
-              "event_type": "macro"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "The Labor Market Is Weaker Than It Looks - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpLTVkS0dlSWRHV2JaMDU4ZVZpRVFOMzQtUF9zeFE0dnByTjdjSU1hT0w2UVlKbUdMUHJDSWlLLWtfbUMwQlBaQ21lOFdzRWNnU3JCelkwd3JpbGNlWnJDd01zLUNxaEJDWUVNcHN2aFJXRzlTT0JR?oc=5",
-              "sentiment": -0.44,
-              "relevance": 0.776,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 14,
-            "zscore": 1.7,
-            "spike": false
-          }
         }
       ]
     },
@@ -2418,6 +2418,45 @@
       "name": "Utilities (XLU)",
       "universe": "equity",
       "moves": [
+        {
+          "date": "2026-12-10",
+          "return_pct": -1.52,
+          "zscore": -1.99,
+          "classification": "market-wide",
+          "severity": "notable",
+          "market_return_pct": -2.66,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 4,
+            "zscore": 0.21,
+            "spike": false
+          }
+        },
         {
           "date": "2026-11-19",
           "return_pct": -1.24,
@@ -2612,45 +2651,6 @@
             "zscore": 0.82,
             "spike": false
           }
-        },
-        {
-          "date": "2026-09-29",
-          "return_pct": 1.17,
-          "zscore": 1.81,
-          "classification": "asset-specific",
-          "severity": "notable",
-          "market_return_pct": -0.17,
-          "events": [
-            {
-              "source": "googlenews_utilities",
-              "title": "Is CLP (CLPHY) Outperforming Other Utilities Stocks This Year? - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTk9pNVBVZzVfcG1YbVdHWEtHNXZqSzJNSUJHbmJTa2YxeVFUb1JqdjZJcTh4UGNRZGFIYU5vb003Sl9wYzBXdk14VHQwYnIzYnpRa05JUUlsNkUzSlhRV1lTQjN3UTZaUXc1eG5sXzE3VUhvZ0ZxenpIcHdXTks2MnFhejhtWC1xZlI4d2RlVXN6WVpWa3JJbGwybkNxWlpvNmRseWxYaw?oc=5",
-              "sentiment": 0.0,
-              "relevance": 0.6,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_utilities",
-              "title": "Scotiabank launches coverage of 14 U.S. power stocks amid data center demand (XLU:NYSEARCA) - Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaWt1WHRWQ3ZyTVVwUktHV05YdjV6LTJybkRpY3Z2eEpTRklQaFVtNEpLeC1wUEVtaHFYZloxbmJ4YW44eWhiMVVabUtGSWlNT2xSNDM2MVRBMU44eWpucjZBRU5NN041VlRudFcyNTFBQVRmSDFkcGxyaDBENE1xSHRlaHJjVHRaRXFkcjNkSmE5aks1d0lZNTFnOExMTkt5YUs5ajdqbnhLanNwTE5oOVFlTQ?oc=5",
-              "sentiment": -0.128,
-              "relevance": 0.6,
-              "event_type": "upgrade"
-            },
-            {
-              "source": "googlenews_utilities",
-              "title": "Top 3 Utilities Stocks That Could Blast Off In Q3 - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmJ4LWJaYUdTYXE2ZXY4WDJWLUstVXJvTDJWcnNYOGxXQl90cDU0T3Q0VnNlaVFSWXdxZ21rYXJhSlVTZUEzUjRtdTRTRHFQT1B6Q1lhQlJfdFZHaFVlNHFreTZud3B2NWxxZ2ZESmdPaTNWZXRpUGNZVVZXcHBsa0VoeFVvRUNZZE1zSGlZdlpHS0FvMXVrLU8zbDZUZnJET3VpV241dHBfTDlfbXQwc3d2NTU?oc=5",
-              "sentiment": 0.202,
-              "relevance": 0.481,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 2,
-            "zscore": -0.79,
-            "spike": false
-          }
         }
       ]
     },
@@ -2659,6 +2659,45 @@
       "name": "Consumer Staples (XLP)",
       "universe": "equity",
       "moves": [
+        {
+          "date": "2026-12-10",
+          "return_pct": -1.82,
+          "zscore": -1.7,
+          "classification": "market-wide",
+          "severity": "notable",
+          "market_return_pct": -2.66,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 11,
+            "zscore": 0.37,
+            "spike": false
+          }
+        },
         {
           "date": "2026-11-04",
           "return_pct": 3.36,
@@ -2851,45 +2890,6 @@
           "coverage": {
             "count": 18,
             "zscore": 2.22,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-10-12",
-          "return_pct": 1.17,
-          "zscore": 1.6,
-          "classification": "asset-specific",
-          "severity": "notable",
-          "market_return_pct": -0.06,
-          "events": [
-            {
-              "source": "googlenews_staples",
-              "title": "Colgate-Palmolive (CL) Shines in Consumer Staples with Strong Di - GuruFocus",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS1R6MVJtYlNnUTV1TTVicTVEVGgyMEtFQlFnYkhFai1YcDJMS0E0bjA1RzdHLVFPTVhKUS1JVkJjWXZiTW9XVVo4T1JYcUpvRzgzaE94SGFsRzlEX0Q4WVBmbzFlZ1ZYdG4yX3pOblJYQ0lwWWJQMDJ4RnRlM1lraDJfZGtIZDhIV2pLNFRaZUZkd0h1MVlQQlFSeE9MMjZUVkVvdl85SHJzb2lpNlB4ZXB5VzdScFFMdDgzczY5SkY?oc=5",
-              "sentiment": 0.511,
-              "relevance": 0.804,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_staples",
-              "title": "Coca-Cola, PepsiCo and Walmart among 8 stocks with A+ profitability grades - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMkFwSUZTQ1V4bzdOeXRfVFhfaVhGVWEtektGWXo5dG5BMmFfV2xJbEx4ZGZJdmg3d09Na0F6RHZaR2VUMUxXZVp3Yk5ObEFEWGxOMTJNbHdLWEpoN1I5SDVTakdONjNjTlV3b1ZYaTROeHdWbUNoQld2N1lZWmJXaVl0VnhDX0tvM2lmWlNRekJjMmdjSnBvdi1qaDFYck5YQ0gwNEVucHRNUWpnRVVtRkdQV0U4akRhSUtBSWVJMl9ZMFRKSjMwOXZYaV9ZaEtH?oc=5",
-              "sentiment": 0.273,
-              "relevance": 0.709,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_staples",
-              "title": "Coca-Cola, PepsiCo and Walmart among 8 stocks with A+ profitability grades (XLP:NYSEARCA) - Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlNrdUlybHRJdTlPREpLRkcxOHZyT2lDRnp6dHZUM3I3OC15bHVRYUZGLXN4bjlLSHF0TGZ5Yms5SnNWZ3JkUmNmd3VFcmt2VVVUcEVGazVhMHZ5VkREdU5SSzRmUTlZNW9vYllUbExNSFloZUJwMU5LdkFYYnBTWkpabzRkaDRRRjhZOXpwMW4wQjF1WWxNbENETng0T01Qd3ZQc0F4c1RndU9HZDFr?oc=5",
-              "sentiment": 0.273,
-              "relevance": 0.709,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 12,
-            "zscore": 1.04,
             "spike": false
           }
         }
@@ -3143,11 +3143,11 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -2.78,
-          "zscore": -1.83,
+          "return_pct": -3.39,
+          "zscore": -2.23,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -1.61,
+          "market_return_pct": -2.66,
           "events": [
             {
               "source": "googlenews_macro",
@@ -3166,17 +3166,17 @@
               "event_type": "fed"
             },
             {
-              "source": "googlenews_macro",
-              "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying' - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEtqd3FSc2dIOWVLaVl6TmdldnJHNEs3andwUnVNbE5qenR6Wm1MR1BLLU0zZmF2b3pVbFB6TkVDR0tRcXlKX2xITFdNa01SVVN1eE9sc0xiNVFmVld5eno3LS1JY19oS0txa011ZVpySGJOQm0yRnEwdlB1MmUxTDZUaHAxdGp6dElYTHc4cnNmT2FuUWthVmE3Qy1lR0lTYnBkUDVLeVVNSVAxdVU3WTh0T2NNY0p5TGpSQUF3Y01STXVRN2xFZmRBdkdjdw?oc=5",
+              "source": "googlenews_fed",
+              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
               "sentiment": -0.477,
               "relevance": 0.791,
-              "event_type": "inflation"
+              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 0,
-            "zscore": null,
+            "count": 1,
+            "zscore": -0.84,
             "spike": false
           }
         },
@@ -3215,7 +3215,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.32,
+            "zscore": 0.3,
             "spike": false
           }
         },
@@ -3254,7 +3254,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -1.02,
+            "zscore": -1.01,
             "spike": false
           }
         },
@@ -3293,7 +3293,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.65,
+            "zscore": 0.63,
             "spike": false
           }
         },
@@ -3866,11 +3866,11 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -3.07,
-          "zscore": -0.46,
+          "return_pct": -4.41,
+          "zscore": -0.72,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -1.61,
+          "market_return_pct": -2.66,
           "events": [
             {
               "source": "googlenews_semis",
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 40,
-            "zscore": -0.7,
+            "count": 48,
+            "zscore": -0.42,
             "spike": false
           }
         },
@@ -4107,26 +4107,18 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -3.89,
-          "zscore": -1.01,
-          "classification": "asset-specific",
+          "return_pct": -4.66,
+          "zscore": -1.24,
+          "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -1.61,
+          "market_return_pct": -2.66,
           "events": [
-            {
-              "source": "googlenews_uranium",
-              "title": "Uranium Energy Just Tumbled 16% Despite CEO Amir Adnani Calling Uranium Demand 'the Strongest We Have Seen in Decades.' Oklo and NuScale Power Are Sliding Too - 24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPRHdTUjk0YzZRSDBRbzJKeDJSbVZfN1JFd0p6VHpMV3RWZG0xXzFoYkpGWFo2aXBkMmlIR3BhYzU2a0xOem5UaWNmZ2pRM3BVc09QMzBEZGNJV0tmRUVsOFQ3aU9kNThSQWR6MmRnbUg1by1GN2ZqZmlQMXUtWXFMVTdOV1d4N0l4YmtqOVluVW95dzlFbG1FUkZUU1dBdmNjZFpvUlBxcUMyd2NFSktxMzZfdDF5eDl3MDR6N0tlbjZEZGJBa0ZaNEZlTFRORmhJLXRVVXpPbU91Z0JrU3cwVG5mTHZwLUNuSzJxRHJ5YkFzV2MtZUkxVGhLYTRKaWR6OENLWjEtcFZ1VmZmbEhIYUxNTWJENTQ5cGNLeU5FWGhSZTZQ?oc=5",
-              "sentiment": 0.542,
-              "relevance": 0.6,
-              "event_type": "other"
-            },
             {
               "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
               "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
               "sentiment": -0.586,
-              "relevance": 0.501,
+              "relevance": 0.834,
               "event_type": "inflation"
             },
             {
@@ -4134,13 +4126,21 @@
               "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
               "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
               "sentiment": -0.522,
-              "relevance": 0.485,
+              "relevance": 0.809,
               "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "other"
             }
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.4,
+            "zscore": -0.42,
             "spike": false
           }
         },
@@ -4347,6 +4347,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-12-10",
+          "return_pct": -2.85,
+          "zscore": -1.2,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -2.66,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 0,
+            "zscore": null,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-01",
           "return_pct": 3.36,
           "zscore": 1.68,
@@ -4381,7 +4420,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.13,
+            "zscore": 0.14,
             "spike": false
           }
         },
@@ -4411,16 +4450,16 @@
             },
             {
               "source": "googlenews_cleanenergy",
-              "title": "2027 Tests Loom for Clean Energy Stocks - ETF Database",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTlczclVjTWFsWlpqNEZtb3JwYXRBdG56MjlvUUt3cjM0cWNOeXVTelFRZGlzNGZ1VV9tYUpDeWVIVWZVcDZDaXNQVVRianNQV0kyc0pfRVhtUENXSGFucDQxMnhkY0xYWEppSl9qb0lUWDVHS0pzVUt1a2R4ZHludDROV3JzOFNGMUl1WEFncw?oc=5",
-              "sentiment": 0.44,
-              "relevance": 0.776,
-              "event_type": "etf_flow"
+              "title": "NEE or CEG: Which Clean Energy Stock Is Better Positioned for Growth? - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdnVOWmdXcGh2bHJqME9sRlo2QVJkYVhlWmlyQjRsdzlyZ3M1OVR0SVRDT3ZpcVNyejZqUmdNc0E4YllvMnJxU3M3ZmphNlpmZzhIT2U1U3ROTDdfd3A1TkVRMFhPUG81R29ZVTNMSTRfaW5OeXdHYjVibVJjMFZhb3lXTElqVGdFbDVBY0dyRzAxTjBsbEgxNkZSUkVmbTFBVktwSjVGeDRGTEs0aGl5YUJWRTREYkhEZ2UzN29zV2g?oc=5",
+              "sentiment": 0.852,
+              "relevance": 0.741,
+              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": -0.12,
+            "count": 2,
+            "zscore": -0.34,
             "spike": false
           }
         },
@@ -4538,45 +4577,6 @@
           "coverage": {
             "count": 5,
             "zscore": 0.39,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "return_pct": -3.29,
-          "zscore": -1.73,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -1.92,
-          "events": [
-            {
-              "source": "googlenews_fed",
-              "title": "Is a December rate shock coming for Americans? Market expert warns of fresh pain - Firstpost",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVU9PcFZ0XzNmQXhPM3VhSFhjbDhQZzVwcncycjJ2YWVIdnBMbGxKVDlQODgyZmd3UG42cHdwSTgzczBrSTF4UWJxTlBWNlJWYkdmZ2RyRTBUamdfME5CVGZ6eXRySjZXTXZJX2I3Rk96c2ozQnZZMEE3bXFvNk8xNlJQSXVFZ2JRZTc4ZGVCVTJJVTBnZEZLWndLRkZ1OXN4LTlPSk13SWZNNTFCeXlNN2hrdzNJcW51WEpGeTdnUEo4STRYRzVv0gHMAUFVX3lxTFBZX1ZURUZ1WGs4Yl9zMGRVT2dPckZteVc4Q0s0b0pkcUs4c3E5Yi1uZC04T3dtT295aXg5UzNXYWdZNFdVYVRfNzJKRFQtV3dOUTJpWVl2UTdWb0xfb01ScHdnWEw4V2JtVEp3bWEwckplYS1RbGFUQ0djTWxRdEpsc0NudXc4NnFoMnZEcVdCUXZYcm5EeVFSenhlallmODlkSm1vTjhEXzVHV1c5NlN3S3pZUDRpQklJak5WNHVKd1NJX2Z0ZlJQakoydQ?oc=5",
-              "sentiment": -0.612,
-              "relevance": 0.845,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Fed rate hikes could stretch into 2027 as darker threats loom - TheStreet",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fYThYM3dQc2hETEFwUHRIdFlpZXJ4QVdydUk0NV8zUnNJVFlWa0pRNEVsSFFRaFluNkxBRVhwT2hsN0ZGNDcwSDFFMDdDYXhreE1iVU14RHd1NG1vSjR6bmwyd0ktLVNRT0ZfcGZXUjRTcVpQYVZHb0syZnpaQQ?oc=5",
-              "sentiment": -0.572,
-              "relevance": 0.829,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Wall Street Has Bad News for Your Wallet - U.S. News & World Report",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3AyenpEMTYxZ1V2UDhSdW9QTDdNQktMQk1OeWRsYWRoLW1nTjRPd194cDdZYVYwdlhtaElweUpwb3pUbk04YkdTcTJ1WHRtVWM0U3ZRVFoyc1ZjMG5qMWk1eldmSjRDb3ZoZTZwRXN4c0pKRTFOSF9sZVBzWnpnSl9KZFEyd1lEZGJvZ2hnTVZJRHIyaUx2RGJWWDhubUh0VVFaT2pmaEE4OWI5dGJhMzFldkdyWkg3QTlfZGRVVQ?oc=5",
-              "sentiment": -0.542,
-              "relevance": 0.817,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 1,
-            "zscore": -0.47,
             "spike": false
           }
         }
@@ -5070,6 +5070,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-12-10",
+          "return_pct": -3.49,
+          "zscore": -1.15,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -2.66,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 0,
+            "zscore": null,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-04",
           "return_pct": -3.34,
           "zscore": -1.14,
@@ -5103,8 +5142,8 @@
             }
           ],
           "coverage": {
-            "count": 5,
-            "zscore": 0.84,
+            "count": 6,
+            "zscore": 1.21,
             "spike": false
           }
         },
@@ -5263,45 +5302,6 @@
             "zscore": 0.62,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-16",
-          "return_pct": -3.55,
-          "zscore": -1.57,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -1.92,
-          "events": [
-            {
-              "source": "googlenews_fed",
-              "title": "Is a December rate shock coming for Americans? Market expert warns of fresh pain - Firstpost",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVU9PcFZ0XzNmQXhPM3VhSFhjbDhQZzVwcncycjJ2YWVIdnBMbGxKVDlQODgyZmd3UG42cHdwSTgzczBrSTF4UWJxTlBWNlJWYkdmZ2RyRTBUamdfME5CVGZ6eXRySjZXTXZJX2I3Rk96c2ozQnZZMEE3bXFvNk8xNlJQSXVFZ2JRZTc4ZGVCVTJJVTBnZEZLWndLRkZ1OXN4LTlPSk13SWZNNTFCeXlNN2hrdzNJcW51WEpGeTdnUEo4STRYRzVv0gHMAUFVX3lxTFBZX1ZURUZ1WGs4Yl9zMGRVT2dPckZteVc4Q0s0b0pkcUs4c3E5Yi1uZC04T3dtT295aXg5UzNXYWdZNFdVYVRfNzJKRFQtV3dOUTJpWVl2UTdWb0xfb01ScHdnWEw4V2JtVEp3bWEwckplYS1RbGFUQ0djTWxRdEpsc0NudXc4NnFoMnZEcVdCUXZYcm5EeVFSenhlallmODlkSm1vTjhEXzVHV1c5NlN3S3pZUDRpQklJak5WNHVKd1NJX2Z0ZlJQakoydQ?oc=5",
-              "sentiment": -0.612,
-              "relevance": 0.845,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Fed rate hikes could stretch into 2027 as darker threats loom - TheStreet",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fYThYM3dQc2hETEFwUHRIdFlpZXJ4QVdydUk0NV8zUnNJVFlWa0pRNEVsSFFRaFluNkxBRVhwT2hsN0ZGNDcwSDFFMDdDYXhreE1iVU14RHd1NG1vSjR6bmwyd0ktLVNRT0ZfcGZXUjRTcVpQYVZHb0syZnpaQQ?oc=5",
-              "sentiment": -0.572,
-              "relevance": 0.829,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Wall Street Has Bad News for Your Wallet - U.S. News & World Report",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3AyenpEMTYxZ1V2UDhSdW9QTDdNQktMQk1OeWRsYWRoLW1nTjRPd194cDdZYVYwdlhtaElweUpwb3pUbk04YkdTcTJ1WHRtVWM0U3ZRVFoyc1ZjMG5qMWk1eldmSjRDb3ZoZTZwRXN4c0pKRTFOSF9sZVBzWnpnSl9KZFEyd1lEZGJvZ2hnTVZJRHIyaUx2RGJWWDhubUh0VVFaT2pmaEE4OWI5dGJhMzFldkdyWkg3QTlfZGRVVQ?oc=5",
-              "sentiment": -0.542,
-              "relevance": 0.817,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 3,
-            "zscore": -0.05,
-            "spike": false
-          }
         }
       ]
     },
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 42,
-            "zscore": 0.26,
+            "count": 41,
+            "zscore": 0.23,
             "spike": false
           }
         },
@@ -5794,12 +5794,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -6.05,
-          "zscore": -1.64,
+          "return_pct": -6.02,
+          "zscore": -1.63,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": -1.61,
+          "market_return_pct": -2.66,
           "events": [
+            {
+              "source": "googlenews_gold_miners",
+              "title": "Harmony Gold Mining retreats nearly 7% amid weakness in precious-metal miners (HMY:NYSE) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQemI2UFI2ZE0tVEVLTy14RUhqd051OXFneGNseWdrMjVhcEpRY3hqODJzcWZwcmJBc0EzbjhSZXd2NnVrdVVKYzZNanRCWFRRcmRuaVB2dlQwM25NTHp6V3llQjJjc2oyUFk0MWNFZ3RPNDdkYWdtMG9Sd1lRc3NvTDJyelJ1eEE2QkZHN1VsRmx0bk1FbEp0anJZcHNvQy1WbmZNN20tRXZPQTMxb29CdHh2Y1RGQQ?oc=5",
+              "sentiment": -0.026,
+              "relevance": 0.61,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_gold_miners",
               "title": "Visionary Copper and Gold Mines Inc. Closes Acquisition of Mineral Licenses - Yahoo! Finance Canada",
@@ -5815,19 +5823,11 @@
               "sentiment": 0.0,
               "relevance": 0.6,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_gold_miners",
-              "title": "The Landlords of the Gold Rush: How Royalty Companies Collect on Gold Without Running a Single Mine - 24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWFFPNWdHODRNYlRuaks2aWhEMkVCaFQ1bDFhX1lJRms5ZmN3MUVPcDlsTEtlQ2FLQ3RlQ0FKTWlfLXlWNTU4NnROR05uS0ZGRWtJamVRUkU4YUt3bkpqbXRvRy1OWTNNdVhvNGVWM0ZBTmtWeWk2MFdlVk1YMkowTW5GV2RZelpFdU9VZkNoLWZaVmk1VDQtYmpWaWVmOVhOVkNway14MUlmWnhVMGF4UVFmR2tnNzlLWmNadjRBLXhqZTc5RkRXQnpBR1IwV1VBMV93dlAwTDVZQ0pvMVpWMWU5QQ?oc=5",
-              "sentiment": 0.0,
-              "relevance": 0.6,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": -1.64,
+            "count": 7,
+            "zscore": -1.43,
             "spike": false
           }
         },
@@ -6032,7 +6032,7 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-10",
-      "return_pct": -5.98,
+      "return_pct": -5.99,
       "zscore": -1.13,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
@@ -6041,9 +6041,9 @@
     },
     "equity": {
       "date": "2026-12-10",
-      "return_pct": -1.61,
-      "zscore": -0.85,
-      "max_abs_z_recent": 1.11,
+      "return_pct": -2.66,
+      "zscore": -1.47,
+      "max_abs_z_recent": 1.47,
       "recent_days": 10,
       "benchmark": "SPX",
       "days_since_last_major": 0
