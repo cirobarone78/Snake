@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:42:00+00:00",
+  "generated_at": "2026-12-10T06:49:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -250,6 +250,45 @@
       "universe": "crypto",
       "moves": [
         {
+          "date": "2026-12-10",
+          "return_pct": 4.07,
+          "zscore": 1.41,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 3.15,
+          "events": [
+            {
+              "source": "googlenews_eth",
+              "title": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdk4zWjFBdHRFVW44OHF3ZjNUOG5BVEN3V2FIWUN0SDlMTTlfUmVnMmp2eU15VEc0YXh5VFFiWnA1Xzd4di0wc1YtY0FxS2RoWWZCdHl0WGFfX3VUXzNFWXJkWWlHREtxd0Jlck5zTm5nNkNzdW1hQm5ESml5VmxJOHBtWjB3OHpsSk9pM1NwUDhvTlVYaEZfaUFLbw?oc=5",
+              "sentiment": 0.796,
+              "relevance": 0.919,
+              "event_type": "etf_flow"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1RMdExXaWNtdWRtNmRtVUpoZEoydWllU292QnEweDdWTXZqM2ZoOWR0Zk11R2tSd1VLZDRFSGFrVndhV1NlWng3aWNZazFTeE9mV0I1cklfMTd3dkkzR1hnc1VGdEt4WktzdkF4SDBoNERKQ0JZM0ZNcXFMZ0VETlcwbG85bDByM3RCM2JBeUNyNV9YYlFEdHM4dllweUN2?oc=5",
+              "sentiment": 0.637,
+              "relevance": 0.855,
+              "event_type": "etf_flow"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Fed raises interest rates despite White House pressure - WEAU",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjlMVlFSY3VHT2UxcUtFb0JzSHAwR09Bd2R2cWNjM0VfaW1LQl9KM3AwRG1WSWJrZEprU3Q5OV84Nng4N3hrR2FGMnRfd3dGOE1wSXRjVUxBWDRZcnR0bkJEVTFrRk9SRThtWWJzY2pueE5MUENGWHlVeTJYd2Raei0yVzNLLUJnVWZ1Sm56NnnSAaQBQVVfeXFMT1gzZFRmQ045NkZfeVJMMFJDQkhHem1LYWtmN3FvR3h6eFlhVTdqR1plbzQ1MXMyMk9DSFdhcVU0TGZ4SzNWcS1GQ182LVI2YkM3RG1JYktYN2Ftd054UkFULWFFNTdROTZjNUxxdjlvNWNJV09jUmQ2U0ZLZ2NvXzNNR1B0bDN2TjB1VjZrVWFjWVB0N013MFkxU1FnYUhUV2hYM00?oc=5",
+              "sentiment": 0.598,
+              "relevance": 0.839,
+              "event_type": "fed"
+            }
+          ],
+          "coverage": {
+            "count": 11,
+            "zscore": -3.42,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-06",
           "return_pct": 7.79,
           "zscore": 2.75,
@@ -283,8 +322,8 @@
             }
           ],
           "coverage": {
-            "count": 51,
-            "zscore": -1.14,
+            "count": 52,
+            "zscore": -1.1,
             "spike": false
           }
         },
@@ -441,45 +480,6 @@
           "coverage": {
             "count": 89,
             "zscore": 0.91,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-15",
-          "return_pct": 3.75,
-          "zscore": 1.65,
-          "classification": "asset-specific",
-          "severity": "notable",
-          "market_return_pct": 1.84,
-          "events": [
-            {
-              "source": "googlenews_eth",
-              "title": "Best Crypto ETFs to Ride the Next Crypto Boom by 2027 - 24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRk90TnRWOEhjZG1PT3F6aWRscldBc2ZGdGpyODFzSG5YSWc1Y3J1VGFkQlJwUkt0Q1BPaC1EYXY2VmpqNFJkTXE1MjNPdWZ1RDJMSl9qTS10QUFGXzhwVUxFbHJWZ0hIX1FjNnR6eXZfMmJZemN0Y3JUVUppVmdydXVYVmNXZHoyOC04eFhGdkJUV2hxS3EtVVk5WWh6UFMxM3BhOVZBWXhPbW8yNUF3VEZB?oc=5",
-              "sentiment": 0.637,
-              "relevance": 0.855,
-              "event_type": "etf_flow"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Charles Hoskinson optimism on Cardano adoption contrasts deep Ethereum selloff - Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdHN3R3FRVmhfWUQ4cGZjS1pEMXF5QjdTSWRVNGNSYldFaXdHUXA2eElUaDdZYkNJUHJCdFU4VW15dW1ZUEpnOEhib2FtbTM1SGxDemtfQi1UeXlmcktzZWJZOThNWEx2bENHNVBMUFNUdHdKaS15SGdLaWM0Y2VPZWhhb2pHeEY2aXU4TUZQT18yVHIxR1VHSWlodDBmM0EyRzUzcA?oc=5",
-              "sentiment": 0.542,
-              "relevance": 0.817,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "TRON vs Ethereum: Which Blockchain Is Better? - Phemex",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDdFRvWGdEQmhJMFpGS0dZOG11SW5TbkdTd0x6bElfNFhsbDFzNG94Y1NESC1LQjRDSkIwS1UxRVpHdnZSc0JVWmpFdmpUS2d4OGJ3Q3ZmUDljNmF6VjRNLTJtNzRhMlk5dDdfRHAwbDFYU1J4SEFB?oc=5",
-              "sentiment": 0.44,
-              "relevance": 0.776,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 67,
-            "zscore": -0.33,
             "spike": false
           }
         }
@@ -766,7 +766,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": -1.24,
+            "zscore": -1.23,
             "spike": false
           }
         },
@@ -805,7 +805,7 @@
           ],
           "coverage": {
             "count": 17,
-            "zscore": -0.41,
+            "zscore": -0.4,
             "spike": false
           }
         },
@@ -972,6 +972,45 @@
       "name": "Polygon",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-10",
+          "return_pct": 4.62,
+          "zscore": 1.66,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 3.15,
+          "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Fed raises interest rates despite White House pressure - WEAU",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjlMVlFSY3VHT2UxcUtFb0JzSHAwR09Bd2R2cWNjM0VfaW1LQl9KM3AwRG1WSWJrZEprU3Q5OV84Nng4N3hrR2FGMnRfd3dGOE1wSXRjVUxBWDRZcnR0bkJEVTFrRk9SRThtWWJzY2pueE5MUENGWHlVeTJYd2Raei0yVzNLLUJnVWZ1Sm56NnnSAaQBQVVfeXFMT1gzZFRmQ045NkZfeVJMMFJDQkhHem1LYWtmN3FvR3h6eFlhVTdqR1plbzQ1MXMyMk9DSFdhcVU0TGZ4SzNWcS1GQ182LVI2YkM3RG1JYktYN2Ftd054UkFULWFFNTdROTZjNUxxdjlvNWNJV09jUmQ2U0ZLZ2NvXzNNR1B0bDN2TjB1VjZrVWFjWVB0N013MFkxU1FnYUhUV2hYM00?oc=5",
+              "sentiment": 0.598,
+              "relevance": 0.839,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Fed raises interest rates despite White House pressure - Gray TV",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWY4U1ZuRVNwYlpEek9wbENWa0dCZndQbjJJVFZINVVOdHhEcDVCVWZ2R3h1NHFPN0ZIUE9XVWRoajZEbWxxN2FhMVdXajlQQllDeXhvTjlZOHEyUkhIZ2RneThJcjNDYWRXVTBJazdXdE9pMDRQd1Fzelh4eHZXMmVRN2ZndjFWTmJLQlpHVWpHVC1FcDI0NjhEM24?oc=5",
+              "sentiment": 0.598,
+              "relevance": 0.839,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Warsh Shrugs Off Trump and Delivers Strong Message on Inflation - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1NZc3BGaExHdl9uUGI1LTdUdjE1OXU3a083U2RFLU9pTzN0alpkOU5ZSXZkd3ZEZWJsbGg5MnI2S2J3R3NQZWV0SnlDanRSQ2E1eWtmbUllNG5zQjRMTDcwNXFPOUVMMWNWakV4azlmeUpxUzZ4aTZfSk50UlI4SzRhU05lOF85R0VMXzExZ0RtVTk1LWkyTVU1UXdIaXhiYjBERnBxVmdQVS1Ld1VZSWtma0c?oc=5",
+              "sentiment": 0.511,
+              "relevance": 0.804,
+              "event_type": "inflation"
+            }
+          ],
+          "coverage": {
+            "count": 0,
+            "zscore": null,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-06",
           "return_pct": 5.58,
@@ -1164,45 +1203,6 @@
           "coverage": {
             "count": 2,
             "zscore": -0.57,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-14",
-          "return_pct": -7.22,
-          "zscore": -2.25,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -6.04,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "The Fed’s battle against inflation risks turning into a forever war as Iran 'status quo' drags on - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFhBZVFvQ2d4VVoyVWdpN1dwaTlCVDljbERKamxwb0N1SWQ5SkVfa3BzZkh5N01wUTY0YTZ1aFZidFVwTnJqNXF2TTJDc25EbWREWHBXZWl6NFVVRnVlZjAxbi1oYkxpWXU2QTNUUWpZcGNzc0RidU9lNnFuM2hhSlpmT0VpWnJtNjl4WGtLamdrRi1VdW9CT1Y2cmV3SS1UVlhFdUw1VmFyRm8?oc=5",
-              "sentiment": -0.852,
-              "relevance": 0.941,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "New Inflation Data Offers Terrible News for President Donald Trump's Economy and the AI-Driven Bull Market - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTI3LUt2NGFnSVBuTkx4aFNIcHRiN09hczRaQlR0SEU0TnVKbXQyUThZRHowQzBQSy1kYURNc2IzSk5DbEdZdnRFUFlNUHk1cjB6NDYwQkw1b3FEa054dmN2U1JITHVkUC1VWWlQOWc3di0zNnRtRUVKOTVyR21fMkd0Wm9OVjRLZFJadlN4SUNpYkIxV2tMTEw2bklHQi1EZU8xME93R0xoZ2N3S01hOFBFajhYVzZDWk1nVFlZTWtlTXhaRHp4SQ?oc=5",
-              "sentiment": -0.718,
-              "relevance": 0.887,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Money advice: We want to know if a recession is coming. It’s the wrong question - SMH.com.au",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHNBQ0xOM3QzTkVUMlZubEhpTnVrUzVWWGQzY0VZQUh1SlNvRDdqeW4xWDU0NnZ5ZFN2LVVCSTBDSjE1ejhxX2ViWWpDcjJkUHN0bWFRM1NWT0dVRlN6Y2ZRYjBuZmZhSkNteXgtbkE5N09EcWZ2RXZFODBJajF1N05zNlJYemFOUFRiWlRVVWZ4Q0FsM1lBSTdBdzNTbFk4d3JQVWNRX29zOE1uRnBUbWg5MFhVeUI4RDVPSVY3Vmw5MW5tdlo0MjRaM05zdlBrUG9B?oc=5",
-              "sentiment": -0.681,
-              "relevance": 0.872,
-              "event_type": "macro"
-            }
-          ],
-          "coverage": {
-            "count": 2,
-            "zscore": -0.66,
             "spike": false
           }
         }
@@ -3874,18 +3874,18 @@
           "events": [
             {
               "source": "googlenews_semis",
-              "title": "Samsung Electronics Up 4%, SK Hynix Up 5% in Premarket Surge; South Korean Stocks Poised for Strong 'Super Thursday' on US Chip Rally - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZVptaE1ldE5qSXV0eVktSl96OHlWRXNwRFlrWkpBWmFGNS11VE5XdXRhd0tsUURSa05jSVluZHJ3TW00dkE5ODFQR0daenhJUVFLUHJWejFzZ19VODBGXzAydm5FVjZ6NXNSRmd3SGhmby1ZYWc?oc=5",
-              "sentiment": 0.848,
-              "relevance": 0.939,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_semis",
               "title": "AI, chip stocks gain, Micron jumps on buyback freedom - TradingView",
               "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWUJMSHFGNldDMGlDZTlZS2xOY01DRDlRNHJvN2RnS20yZjRGQmFrVU40a2NBanJGQ21BeGc3Z0s4a0o5Wl9CNnE0Y0UwVWJjQS1reF9WWmlFZkVtZ19SemVKaVhTRHJSdllJZXh0QTNHR0kzbHRMRE9DVGkxUjZCOHZTelRwMGV4cnVJQTJTNHR4d0dVMWJ1SXVBd3dzRTJNUmk4ck9KZk80aHZvLWRNSnhCNEQ?oc=5",
               "sentiment": 0.823,
               "relevance": 0.929,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_semis",
+              "title": "Samsung Electronics Jumps 4%, SK Hynix 5% in Premarket as US Chip Rally Fuels 'Super Thursday' Strong Start - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZVptaE1ldE5qSXV0eVktSl96OHlWRXNwRFlrWkpBWmFGNS11VE5XdXRhd0tsUURSa05jSVluZHJ3TW00dkE5ODFQR0daenhJUVFLUHJWejFzZ19VODBGXzAydm5FVjZ6NXNSRmd3SGhmby1ZYWc?oc=5",
+              "sentiment": 0.802,
+              "relevance": 0.921,
               "event_type": "other"
             },
             {
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 64,
-            "zscore": 0.12,
+            "count": 66,
+            "zscore": 0.19,
             "spike": false
           }
         },
@@ -3937,8 +3937,8 @@
             }
           ],
           "coverage": {
-            "count": 73,
-            "zscore": 0.5,
+            "count": 72,
+            "zscore": 0.46,
             "spike": false
           }
         },
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 38,
-            "zscore": 0.15,
+            "count": 40,
+            "zscore": 0.2,
             "spike": false
           }
         },
@@ -6032,12 +6032,12 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-10",
-      "return_pct": 3.56,
-      "zscore": 1.26,
+      "return_pct": 3.15,
+      "zscore": 1.16,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
-      "days_since_last_major": 4
+      "days_since_last_major": 0
     },
     "equity": {
       "date": "2026-12-09",
