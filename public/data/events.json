@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:42:00+00:00",
+  "generated_at": "2026-12-10T21:35:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,11 +10,11 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -5.99,
-          "zscore": -1.13,
+          "return_pct": -5.85,
+          "zscore": -1.1,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -5.99,
+          "market_return_pct": -5.85,
           "events": [
             {
               "source": "googlenews_btc",
@@ -33,17 +33,17 @@
               "event_type": "other"
             },
             {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Price Prediction: BTC Could Push Toward $58K, But Downside Risks Remain High - FXEmpire",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdW96cDZYc1pnekphQzN3Y1NwN3lfUDQxdTJBU0NYMGZlU1ZmM3BBTUpWYTBHQkpIOGJSWExONTRKSmhXYnU0ODdmd3JXTDRhMTJXVFdSbDl0M2FPd1VzR3EyQ2E5RXdzMUdCRnFVOERtM1ltM21MVVZBZm5VeVV4eUZfTzRid2pxWTNFWlNtLTRZbWVya2lXN28yN1lxanBQYkl6Z2NrOUZaeXpVX1ZiWkxmNEhJbFI3T1pDZ0xHd08xVWRhYk5JTS1LSTU?oc=5",
-              "sentiment": -0.631,
-              "relevance": 0.852,
-              "event_type": "other"
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 90,
-            "zscore": -1.1,
+            "count": 102,
+            "zscore": -0.77,
             "spike": false
           }
         },
@@ -283,8 +283,8 @@
             }
           ],
           "coverage": {
-            "count": 108,
-            "zscore": 1.4,
+            "count": 109,
+            "zscore": 1.45,
             "spike": false
           }
         },
@@ -400,8 +400,8 @@
             }
           ],
           "coverage": {
-            "count": 97,
-            "zscore": 0.98,
+            "count": 98,
+            "zscore": 1.03,
             "spike": false
           }
         },
@@ -492,12 +492,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -5.41,
-          "zscore": -0.99,
+          "return_pct": -5.57,
+          "zscore": -1.02,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -5.99,
+          "market_return_pct": -5.85,
           "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
@@ -507,25 +515,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-              "sentiment": -0.477,
-              "relevance": 0.791,
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 25,
-            "zscore": -1.23,
+            "count": 31,
+            "zscore": -0.86,
             "spike": false
           }
         },
@@ -732,6 +732,45 @@
       "universe": "crypto",
       "moves": [
         {
+          "date": "2026-12-10",
+          "return_pct": -4.19,
+          "zscore": -0.85,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -5.85,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 15,
+            "zscore": -0.35,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-09",
           "return_pct": 4.04,
           "zscore": 1.42,
@@ -765,8 +804,8 @@
             }
           ],
           "coverage": {
-            "count": 6,
-            "zscore": -1.29,
+            "count": 7,
+            "zscore": -1.2,
             "spike": false
           }
         },
@@ -805,7 +844,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": -1.23,
+            "zscore": -1.24,
             "spike": false
           }
         },
@@ -844,7 +883,7 @@
           ],
           "coverage": {
             "count": 17,
-            "zscore": -0.4,
+            "zscore": -0.41,
             "spike": false
           }
         },
@@ -923,45 +962,6 @@
           "coverage": {
             "count": 17,
             "zscore": -0.4,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-14",
-          "return_pct": -9.75,
-          "zscore": -2.75,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -6.04,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "The Fed’s battle against inflation risks turning into a forever war as Iran 'status quo' drags on - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFhBZVFvQ2d4VVoyVWdpN1dwaTlCVDljbERKamxwb0N1SWQ5SkVfa3BzZkh5N01wUTY0YTZ1aFZidFVwTnJqNXF2TTJDc25EbWREWHBXZWl6NFVVRnVlZjAxbi1oYkxpWXU2QTNUUWpZcGNzc0RidU9lNnFuM2hhSlpmT0VpWnJtNjl4WGtLamdrRi1VdW9CT1Y2cmV3SS1UVlhFdUw1VmFyRm8?oc=5",
-              "sentiment": -0.852,
-              "relevance": 0.941,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "New Inflation Data Offers Terrible News for President Donald Trump's Economy and the AI-Driven Bull Market - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTI3LUt2NGFnSVBuTkx4aFNIcHRiN09hczRaQlR0SEU0TnVKbXQyUThZRHowQzBQSy1kYURNc2IzSk5DbEdZdnRFUFlNUHk1cjB6NDYwQkw1b3FEa054dmN2U1JITHVkUC1VWWlQOWc3di0zNnRtRUVKOTVyR21fMkd0Wm9OVjRLZFJadlN4SUNpYkIxV2tMTEw2bklHQi1EZU8xME93R0xoZ2N3S01hOFBFajhYVzZDWk1nVFlZTWtlTXhaRHp4SQ?oc=5",
-              "sentiment": -0.718,
-              "relevance": 0.887,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Money advice: We want to know if a recession is coming. It’s the wrong question - SMH.com.au",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHNBQ0xOM3QzTkVUMlZubEhpTnVrUzVWWGQzY0VZQUh1SlNvRDdqeW4xWDU0NnZ5ZFN2LVVCSTBDSjE1ejhxX2ViWWpDcjJkUHN0bWFRM1NWT0dVRlN6Y2ZRYjBuZmZhSkNteXgtbkE5N09EcWZ2RXZFODBJajF1N05zNlJYemFOUFRiWlRVVWZ4Q0FsM1lBSTdBdzNTbFk4d3JQVWNRX29zOE1uRnBUbWg5MFhVeUI4RDVPSVY3Vmw5MW5tdlo0MjRaM05zdlBrUG9B?oc=5",
-              "sentiment": -0.681,
-              "relevance": 0.872,
-              "event_type": "macro"
-            }
-          ],
-          "coverage": {
-            "count": 15,
-            "zscore": -0.63,
             "spike": false
           }
         }
@@ -1085,7 +1085,7 @@
           ],
           "coverage": {
             "count": 13,
-            "zscore": 1.15,
+            "zscore": 1.17,
             "spike": false
           }
         },
@@ -1163,7 +1163,7 @@
           ],
           "coverage": {
             "count": 2,
-            "zscore": -0.57,
+            "zscore": -0.58,
             "spike": false
           }
         },
@@ -1202,7 +1202,7 @@
           ],
           "coverage": {
             "count": 2,
-            "zscore": -0.66,
+            "zscore": -0.68,
             "spike": false
           }
         }
@@ -1215,12 +1215,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -3.63,
-          "zscore": -0.95,
+          "return_pct": -4.15,
+          "zscore": -1.11,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -2.66,
+          "market_return_pct": -2.91,
           "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
@@ -1230,25 +1238,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-              "sentiment": -0.477,
-              "relevance": 0.791,
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 14,
-            "zscore": -0.94,
+            "count": 19,
+            "zscore": -0.7,
             "spike": false
           }
         },
@@ -1697,12 +1697,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -2.32,
-          "zscore": -1.8,
+          "return_pct": -2.72,
+          "zscore": -2.1,
           "classification": "market-wide",
-          "severity": "notable",
-          "market_return_pct": -2.66,
+          "severity": "major",
+          "market_return_pct": -2.91,
           "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
@@ -1712,25 +1720,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-              "sentiment": -0.477,
-              "relevance": 0.791,
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -1.03,
+            "count": 2,
+            "zscore": -0.72,
             "spike": false
           }
         },
@@ -1808,7 +1808,7 @@
           ],
           "coverage": {
             "count": 10,
-            "zscore": 1.76,
+            "zscore": 1.77,
             "spike": false
           }
         },
@@ -1936,6 +1936,45 @@
       "name": "Health Care (XLV)",
       "universe": "equity",
       "moves": [
+        {
+          "date": "2026-12-10",
+          "return_pct": -2.27,
+          "zscore": -1.72,
+          "classification": "market-wide",
+          "severity": "notable",
+          "market_return_pct": -2.91,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 6,
+            "zscore": 0.18,
+            "spike": false
+          }
+        },
         {
           "date": "2026-11-24",
           "return_pct": 2.95,
@@ -2130,45 +2169,6 @@
             "zscore": 0.61,
             "spike": false
           }
-        },
-        {
-          "date": "2026-10-29",
-          "return_pct": 2.4,
-          "zscore": 2.15,
-          "classification": "asset-specific",
-          "severity": "notable",
-          "market_return_pct": -0.3,
-          "events": [
-            {
-              "source": "googlenews_health",
-              "title": "These 2 sectors will benefit most from a clean Democratic victory - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2xGYXNMUmZGNjBYek5mRHlkejdINTFyYlpmVWc5emFSTU1VSEkzTXpoWEdrVXlZMUdTbE5NMGR6aDNCWFdUclRtU2FDdkgwZEthdmlMV1VmSEp0b1hXZFYwNnFJVkhveHI5RXFtRU0yOGNOeTdPb2JnbUc1Q3RJdlFSMHowa2NvdUxkODA5UHE2N1Rjd0JZV0tUbnNSYnVvVnJDLTJmR1gzNnJ1dTdNNm9BYWg1NHI1c0k4anlkRQ?oc=5",
-              "sentiment": 0.715,
-              "relevance": 0.886,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_health",
-              "title": "ASX healthcare stocks show progress in latest quarterlies - Herald Sun",
-              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZThYYXJIU3BSemppTzM4ZWFQWHc5N1BmNTFlRE1DcGJES09jMnBmSkxVY3RSV1FLU0RDRTlheXBYazRjVkFPdHlwc3pLbWJUdTR1LXlzdV9kNFA1SFpPVHczM1c4Z3B6ZTRBOGlrRC1wUXpwOE10R3JELUtnSk9kdy1IcmVNQnA5emNQcHo3U0RiVHJlTzgxUG83Qjl3czB4TzN1dnBCcEM1b2FCLUlQZ0UtMEo3dUgzWTlxT3RNZUg0R2pKai1xQ0lDQkROODUwdEFpY2pDb2w4UDlQTXRLYW9LZ1hpaVk0aUluQ1Z0RE9CQzJxMUhSUQ?oc=5",
-              "sentiment": 0.421,
-              "relevance": 0.769,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_health",
-              "title": "Analysts Are Bullish on Top Healthcare Stocks: Icon (ICLR), Beam Therapeutics (BEAM) - The Globe and Mail",
-              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM2ZibFhZdTRqUHU1Y2VYaklUMjZPcjBaeHFCbUVUOGhxUDFMUWFUNFN1YzMwa2M0SklheDEzNVVib1VwczVEMFV5OUdSN09jZmtSSjRrelNyeGNfd2RjcHFINUZ6M1hIRWgxRFdwam1ZdXNhT1h6RXM5cUZzMHAybDJ0QWIzZzlFZjdOai12QWFQNjJZSDlXZWgtQ2tYZElheGE2X0hGQ2J3WmxCV3NJU2JLdlRIaHhXMFFOVmtYbW43LUpDY0pvQ0l5RjVRelJncFlVbGhGaW4wZkZGRFptQjZ1RzVsOE8wWEpER2J6VGE?oc=5",
-              "sentiment": 0.202,
-              "relevance": 0.681,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 7,
-            "zscore": -0.26,
-            "spike": false
-          }
         }
       ]
     },
@@ -2179,12 +2179,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -3.2,
-          "zscore": -1.87,
+          "return_pct": -3.63,
+          "zscore": -2.11,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -2.66,
+          "market_return_pct": -2.91,
           "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
@@ -2194,25 +2202,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-              "sentiment": -0.477,
-              "relevance": 0.791,
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 18,
-            "zscore": 0.41,
+            "count": 24,
+            "zscore": 1.08,
             "spike": false
           }
         },
@@ -2420,12 +2420,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -1.52,
-          "zscore": -1.99,
+          "return_pct": -1.92,
+          "zscore": -2.49,
           "classification": "market-wide",
           "severity": "notable",
-          "market_return_pct": -2.66,
+          "market_return_pct": -2.91,
           "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
@@ -2435,19 +2443,11 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-              "sentiment": -0.477,
-              "relevance": 0.791,
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
               "event_type": "other"
             }
           ],
@@ -2661,12 +2661,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -1.82,
-          "zscore": -1.7,
+          "return_pct": -1.62,
+          "zscore": -1.53,
           "classification": "market-wide",
           "severity": "notable",
-          "market_return_pct": -2.66,
+          "market_return_pct": -2.91,
           "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
@@ -2676,25 +2684,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-              "sentiment": -0.477,
-              "relevance": 0.791,
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 11,
-            "zscore": 0.37,
+            "count": 18,
+            "zscore": 1.78,
             "spike": false
           }
         },
@@ -3143,12 +3143,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -3.39,
-          "zscore": -2.23,
+          "return_pct": -3.92,
+          "zscore": -2.58,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -2.66,
+          "market_return_pct": -2.91,
           "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
@@ -3158,25 +3166,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-              "sentiment": -0.477,
-              "relevance": 0.791,
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -0.84,
+            "count": 2,
+            "zscore": -0.48,
             "spike": false
           }
         },
@@ -3332,7 +3332,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.4,
+            "zscore": -1.37,
             "spike": false
           }
         },
@@ -3371,7 +3371,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.31,
+            "zscore": 0.32,
             "spike": false
           }
         }
@@ -3382,6 +3382,45 @@
       "name": "Real Estate (XLRE)",
       "universe": "equity",
       "moves": [
+        {
+          "date": "2026-12-10",
+          "return_pct": -1.88,
+          "zscore": -1.83,
+          "classification": "market-wide",
+          "severity": "notable",
+          "market_return_pct": -2.91,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 4,
+            "zscore": -0.54,
+            "spike": false
+          }
+        },
         {
           "date": "2026-11-19",
           "return_pct": -1.7,
@@ -3574,45 +3613,6 @@
           "coverage": {
             "count": 1,
             "zscore": -1.34,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-10-20",
-          "return_pct": 1.7,
-          "zscore": 2.24,
-          "classification": "asset-specific",
-          "severity": "notable",
-          "market_return_pct": 0.28,
-          "events": [
-            {
-              "source": "googlenews_realestate",
-              "title": "Champion Real Estate Investment Trust (SEHK:2778) Stock Looks Fully Priced As Shares Fell 25% - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1BBUDVCb2Q5bmJnMEJKWm9Bb00ydkwzYkJKUVhabnR1c1pka2Q5WVVuMnFVQUo3VVdkU21WSmFhcG1vcS1YX3JScW1UTV9mT0lnMjdsQ25HUjR5dWNYZXpKYzBlUlI4WGxsRFd2OF91U28taVVUMUg4aG9nbFlkVEdqQzRNR3hqVVd2YUhUTl9CZUJzV08tMVNLbGRwdjJL?oc=5",
-              "sentiment": 0.865,
-              "relevance": 0.946,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_realestate",
-              "title": "Champion Real Estate Investment Trust (SEHK:2778) Stock Looks Fully Priced As Shares Fell 25% - Yahoo Finance Singapore",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOFA5bGpoSG52MEdBWUlESkxqdkdVcnFLNGlIeURKS1B5QV9EVTEzd3Jvano1MVZPODV3aHc3aEMzMXJvV2E0LTRFeHBrLTEzeEk3RDRYOWN4Q2N3cTFSXzgwQnZyY01OYlROaHdzVFdLNnNXUTh3aDdud0tadkZVU0lZaktCUEpIV0FxU0VXcw?oc=5",
-              "sentiment": 0.865,
-              "relevance": 0.946,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_realestate",
-              "title": "Suntec REIT (SGX:T82U) Stock Looks Fairly Valued Following Its 40% Run - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVlp5SVZ1Zml5X2dRV3hhTUx0WFU0TmwyaFBYd2RWR0wzbVFLZTg0U2pYRTlndjJOWXBzNFJqbmloSmNNcE11d3dCYk01OTZUanFQdjFROVRRcVlwWnFxT3NVb0diV2Q3NDVOdkduenJJOEZOSW12U0JqS3BlVFBGOHB5V0FJd09sMDROa01UUFNHd0l4dVE?oc=5",
-              "sentiment": 0.44,
-              "relevance": 0.776,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 14,
-            "zscore": 1.36,
             "spike": false
           }
         }
@@ -3866,11 +3866,11 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -4.41,
-          "zscore": -0.72,
+          "return_pct": -5.11,
+          "zscore": -0.86,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -2.66,
+          "market_return_pct": -2.91,
           "events": [
             {
               "source": "googlenews_semis",
@@ -3882,24 +3882,24 @@
             },
             {
               "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
               "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
               "sentiment": -0.586,
               "relevance": 0.834,
               "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 48,
-            "zscore": -0.42,
+            "count": 54,
+            "zscore": -0.22,
             "spike": false
           }
         },
@@ -4107,12 +4107,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -4.66,
-          "zscore": -1.24,
+          "return_pct": -5.32,
+          "zscore": -1.44,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -2.66,
+          "market_return_pct": -2.91,
           "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
@@ -4122,25 +4130,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-              "sentiment": -0.477,
-              "relevance": 0.791,
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -0.42,
+            "count": 2,
+            "zscore": -0.01,
             "spike": false
           }
         },
@@ -4179,7 +4179,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.56,
+            "zscore": -0.58,
             "spike": false
           }
         },
@@ -4202,23 +4202,23 @@
             {
               "source": "googlenews_uranium",
               "title": "Energy Fuels vs. Centrus Energy: Which Uranium Stock Has The Edge Now? - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVVhoNlhmaW9PT0g3dlIxdWdfWkFWNEhqR183R3hJbmIzRlpGMFgtZmFPYUlGVlVON2wxTmU1cGpSOUMxazNJWE1iUnRuZ0k5OGNJT1BKQV92QldfeXgwVkxBZnBTYXBZUkhyMGNQbk9rTGJiTVJfWERjUG1Mc3BFcUpuVGFrSklqX0xWNDRVdXBfWmcxalU2SHpfaWwyaWtwOXMyQ2l6WFpkT2I1blhPOGlmbkhydnFDU1I1TjhpaEQ?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQzUzTEk0bjNxLUFlNHJBczktb012Y19xczJyNVAyOS1fLWhoelNxaklCWHpveVlkcFVqUVZaME9GbU9yTzJodGpnb2w3QXBiT0NWMi1NaTA4ZGF2cVpEa1psamE4cTNzemVJc3BfbWxzWlN3SFRYUlJOQnhFanFRdnFXUzlEenpkMGZ6OHBITkNHSTBQWkVzVkFRVGxBWDFCc0NzMjV4MjhlOWFJQVR0NjhFb2ZIZ2xFTm44Y3k5dw?oc=5",
               "sentiment": 0.494,
               "relevance": 0.598,
               "event_type": "other"
             },
             {
-              "source": "googlenews_macro",
-              "title": "US touts strong GDP growth as officials highlight cooling inflation - Fox Business",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BakNTUG1fWjVHa1kzUWV6UWVHdmlqOWZqX2NCVm1hbGdmaFhFT0NhUmpVNXllejdXaFk3V3k4c180a2tnZ2NDR2RNd05iTlRveVM4V0xidWdwNjg?oc=5",
-              "sentiment": 0.802,
-              "relevance": 0.552,
-              "event_type": "inflation"
+              "source": "googlenews_uranium",
+              "title": "Energy Fuels vs. Centrus Energy: Which Uranium Stock Has The Edge Now? - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVVhoNlhmaW9PT0g3dlIxdWdfWkFWNEhqR183R3hJbmIzRlpGMFgtZmFPYUlGVlVON2wxTmU1cGpSOUMxazNJWE1iUnRuZ0k5OGNJT1BKQV92QldfeXgwVkxBZnBTYXBZUkhyMGNQbk9rTGJiTVJfWERjUG1Mc3BFcUpuVGFrSklqX0xWNDRVdXBfWmcxalU2SHpfaWwyaWtwOXMyQ2l6WFpkT2I1blhPOGlmbkhydnFDU1I1TjhpaEQ?oc=5",
+              "sentiment": 0.494,
+              "relevance": 0.598,
+              "event_type": "other"
             }
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.0,
+            "zscore": -1.02,
             "spike": false
           }
         },
@@ -4257,7 +4257,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": 0.25,
+            "zscore": 0.23,
             "spike": false
           }
         },
@@ -4296,7 +4296,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 1.67,
+            "zscore": 1.63,
             "spike": false
           }
         },
@@ -4335,7 +4335,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.67,
+            "zscore": -0.68,
             "spike": false
           }
         }
@@ -4348,12 +4348,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -2.85,
-          "zscore": -1.2,
+          "return_pct": -2.98,
+          "zscore": -1.27,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -2.66,
+          "market_return_pct": -2.91,
           "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
@@ -4363,19 +4371,11 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-              "sentiment": -0.477,
-              "relevance": 0.791,
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
               "event_type": "other"
             }
           ],
@@ -4420,7 +4420,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.14,
+            "zscore": 0.13,
             "spike": false
           }
         },
@@ -4450,16 +4450,16 @@
             },
             {
               "source": "googlenews_cleanenergy",
-              "title": "NEE or CEG: Which Clean Energy Stock Is Better Positioned for Growth? - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdnVOWmdXcGh2bHJqME9sRlo2QVJkYVhlWmlyQjRsdzlyZ3M1OVR0SVRDT3ZpcVNyejZqUmdNc0E4YllvMnJxU3M3ZmphNlpmZzhIT2U1U3ROTDdfd3A1TkVRMFhPUG81R29ZVTNMSTRfaW5OeXdHYjVibVJjMFZhb3lXTElqVGdFbDVBY0dyRzAxTjBsbEgxNkZSUkVmbTFBVktwSjVGeDRGTEs0aGl5YUJWRTREYkhEZ2UzN29zV2g?oc=5",
-              "sentiment": 0.852,
-              "relevance": 0.741,
-              "event_type": "other"
+              "title": "2027 Tests Loom for Clean Energy Stocks - ETF Database",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTlczclVjTWFsWlpqNEZtb3JwYXRBdG56MjlvUUt3cjM0cWNOeXVTelFRZGlzNGZ1VV9tYUpDeWVIVWZVcDZDaXNQVVRianNQV0kyc0pfRVhtUENXSGFucDQxMnhkY0xYWEppSl9qb0lUWDVHS0pzVUt1a2R4ZHludDROV3JzOFNGMUl1WEFncw?oc=5",
+              "sentiment": 0.44,
+              "relevance": 0.776,
+              "event_type": "etf_flow"
             }
           ],
           "coverage": {
-            "count": 2,
-            "zscore": -0.34,
+            "count": 3,
+            "zscore": -0.12,
             "spike": false
           }
         },
@@ -5071,12 +5071,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -3.49,
-          "zscore": -1.15,
+          "return_pct": -3.82,
+          "zscore": -1.26,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -2.66,
+          "market_return_pct": -2.91,
           "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_macro",
               "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
@@ -5086,25 +5094,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_fed",
-              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-              "sentiment": -0.522,
-              "relevance": 0.809,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’ - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-              "sentiment": -0.477,
-              "relevance": 0.791,
+              "source": "googlenews_macro",
+              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+              "sentiment": -0.557,
+              "relevance": 0.823,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 0,
-            "zscore": null,
+            "count": 2,
+            "zscore": -0.32,
             "spike": false
           }
         },
@@ -5143,7 +5143,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 1.21,
+            "zscore": 1.23,
             "spike": false
           }
         },
@@ -5182,7 +5182,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.68,
+            "zscore": -0.69,
             "spike": false
           }
         },
@@ -5259,8 +5259,8 @@
             }
           ],
           "coverage": {
-            "count": 6,
-            "zscore": 1.12,
+            "count": 7,
+            "zscore": 1.48,
             "spike": false
           }
         },
@@ -5310,6 +5310,45 @@
       "name": "Cybersecurity (CIBR)",
       "universe": "equity",
       "moves": [
+        {
+          "date": "2026-12-10",
+          "return_pct": -3.08,
+          "zscore": -0.98,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -2.91,
+          "events": [
+            {
+              "source": "googlenews_cyber",
+              "title": "Don't Let the Rally Fool You: SentinelOne Stock Is Still Undervalued - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1BXQ2lFN3NCM25haTF2ZlM2VzBDdFViTTVqVG15TXNIQVotVklRSlpQYkRFR2pRTUZGX3paTk5mcmg4M2dEa2c3dXFGVVhyQm1kcjcycmEzdUVIeU9mNjRKdHpVUkJOTXJCUTl0V3VSY2dHMGdrZHZfNGFKRk5IT0NneDUxaWtENzAxdGdaQVVsQ2xBRmZQS2dPS3paeWpGcy1pdWlwU1YxTnBlTjJj?oc=5",
+              "sentiment": -0.7,
+              "relevance": 0.88,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            }
+          ],
+          "coverage": {
+            "count": 14,
+            "zscore": -0.56,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-09",
           "return_pct": -2.62,
@@ -5504,45 +5543,6 @@
             "zscore": 1.42,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-27",
-          "return_pct": 3.02,
-          "zscore": 1.21,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": 1.6,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "US touts strong GDP growth as officials highlight cooling inflation - Fox Business",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BakNTUG1fWjVHa1kzUWV6UWVHdmlqOWZqX2NCVm1hbGdmaFhFT0NhUmpVNXllejdXaFk3V3k4c180a2tnZ2NDR2RNd05iTlRveVM4V0xidWdwNjg?oc=5",
-              "sentiment": 0.802,
-              "relevance": 0.921,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_cyber",
-              "title": "Following Strong Q3 Results Is Fortinet (FTNT) Priced For Perfection? - Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkdjekdJTGxLSjZPREd1Tm1KYWhrZktMMU9ZdDRySXE5RV92Wkl6OUpMREJEMmpNRS1aSDFxdUUzQUxLZVdhNDV2RkdZQTBZWTQ0Q3dqNlZURm9yU2V5RXpMRWtfVnExMXY3UVZtaXdRMUF4bXNuTVNFQXlsWUF4YnprbzRaR0lJXzdsbjZ4ZmdIenhQeUVGc0dvalZBakhvLWdpNzc5bDBSUTBicXg4M05hSXNRZGhpVmF5cjhiX0ZrSnNHY0HSAcsBQVVfeXFMTjFzNG41WTRmV0pTWmV4eHFucmFZUW5yT1RyZzg0T2lveEtodlhTa3NBelFpczBFYTctOUplVFU1N2ZKTFJfd2ZzUWRtdGJIRUhZTzZlX1doYXpwbklJQnNsdUFKTUhHYW5Xazh6TG1ScktUbDVfbnc5NmFJOHhveFpWMl9ndUY4bndWc0NBVkRySXNLaUw3dndCcDFHdi1XX1JVMXhGQ2hjYUZwV0tPbVNBVGNyV1dTYUpOSFNuekdoUmFSSEZsVnBUc0U?oc=5",
-              "sentiment": 0.791,
-              "relevance": 0.916,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_cyber",
-              "title": "Betashares Global Cybersecurity ETF (ASX:HACK): Does the Fund Benefit as Security Spending Builds? - Kalkine Media",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX0h5NjZoV1R6dFlxWmltR21lTm5sb1dVekhiNk5PbnZtMExpSVZTd2ZWaGRMWEM0UlQwbkpyeGRBTlBvdGktR1BMWjlLdjBJVzVNS05iUk5CaTlmbGxEN2M1M2hycDJid0JvcU5qR2xBOE13UEhiWlBjb1FCa0JZOXc0U3hMaktGM3QzMWQxbzVMZThoY3RRcUZUQS1qazhUUXBYYUZBVUVlNnh2Y082dktqRnUtVmVrS2hxdjVySENKQ0FEZnpCbzZGTEs?oc=5",
-              "sentiment": 0.66,
-              "relevance": 0.864,
-              "event_type": "hack"
-            }
-          ],
-          "coverage": {
-            "count": 17,
-            "zscore": -0.16,
-            "spike": false
-          }
         }
       ]
     },
@@ -5551,6 +5551,45 @@
       "name": "Biotech (XBI)",
       "universe": "equity",
       "moves": [
+        {
+          "date": "2026-12-10",
+          "return_pct": -2.52,
+          "zscore": -1.03,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -2.91,
+          "events": [
+            {
+              "source": "googlenews_biotech",
+              "title": "Sichuan Kelun Biotech Biopharmaceutical (SEHK:6990) On Phase III Breast Cancer Data And Its Undervalued Narrative - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmxiOEJ2MXRMOHlSaDJnblhaVF9KWHZVa1hSdWoxRWYtSG0zTVpuVkowbnM5RkItU0JfVlV2VjV6TkVVRnFia1dwMU9NVGR5NFUtclozWUR5MkQxUVlxNXhOd3FRUkU5bjk0TjlBYURDN3RpMDhmOGpfem5tUWlBd3BzUzBOOFhXZElIVERJbnlycFNMcTd1SWRIUHJxZ0lSQ0k1YU9rNm8?oc=5",
+              "sentiment": -0.66,
+              "relevance": 0.864,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "Behind Trump’s Fed attacks — the ghost of Herbert Hoover - Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.855,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            }
+          ],
+          "coverage": {
+            "count": 12,
+            "zscore": -0.67,
+            "spike": false
+          }
+        },
         {
           "date": "2026-11-24",
           "return_pct": 6.56,
@@ -5745,45 +5784,6 @@
             "zscore": 1.57,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-09",
-          "return_pct": 3.08,
-          "zscore": 1.35,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": 2.35,
-          "events": [
-            {
-              "source": "googlenews_fed",
-              "title": "Best high-yield savings interest rates today, Monday, November 9, 2026: Earn up to 4.4% APY - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeTZtaGNmd0lpZFFrVWY1dEM0aEdDNDJ1bEREOWRfdHZIOEM3dkpVaHU4T2dpdHpGRG8wejNnbGdadDVQbGVHRmNLVC1Vb3FfVU5jVzFscG56Q1VxcERNcWJvdWNNQlVtY0R2U2hfSkM2RTF6M080TVZhM2hpUzZ2a0JqZ2taVTR3OHlhQ19QYTRLcVNkalN3cEhtbHNjakpOZFlGb2RXTTBvUnlTcllwU1lMcHd1cUZiNzRxX0xPWkdMZTJfMk15M1RsSEZJUFpzM240SmtlYmdlUUNxbm11U1ZCZHBBdEpRMVRCN1hvcW8?oc=5",
-              "sentiment": 0.802,
-              "relevance": 0.921,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_biotech",
-              "title": "Edesa Biotech Signs Japan Licensing Agreement With Kyorin for Paridiprubart Worth Up to $146 Million - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmhuakJFOUJCZ215UjVUSFl6MHdiMjBYbUYyWFI4S0VvYzhZUDdJWjcxS0pDcWs2eTY3T2xyeWpGSUduRlVOeWFxOVhuVXNPNE1DSkVSYWRKNi1kOXpBTDdQaU9xdTFyZU9qNGVfem5RbU4zMzMwWWswUFB5R3NTZnpSSkpsYzh4TjBCN3pfYjZpSVBNOTRUU0hkXzA?oc=5",
-              "sentiment": 0.625,
-              "relevance": 0.85,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_biotech",
-              "title": "Vir Stock Soars After Late-Stage Trial Win. Why Biotech Could Be Headed for the FDA - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMHpybGdTdXluT3RRLWxwSEkyNFQtVWMxMTc1b2RweWdZZWh5eTJHaDBDVHlSWDRmekhtdXBDV1d3UFpOWHhKRm43YTE3Y0R0cGhhSi02TG9ydmJTay1Hbk91czJVdVdWTlJFMU1SNlZHTFlWdGxvdnp0RjZmTnpsczJFR2M1Z1lYczEwRTRwSGhpdw?oc=5",
-              "sentiment": 0.586,
-              "relevance": 0.834,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 43,
-            "zscore": 3.58,
-            "spike": true
-          }
         }
       ]
     },
@@ -5794,11 +5794,11 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -6.02,
-          "zscore": -1.63,
+          "return_pct": -6.86,
+          "zscore": -1.85,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": -2.66,
+          "market_return_pct": -2.91,
           "events": [
             {
               "source": "googlenews_gold_miners",
@@ -5826,8 +5826,8 @@
             }
           ],
           "coverage": {
-            "count": 7,
-            "zscore": -1.43,
+            "count": 10,
+            "zscore": -1.27,
             "spike": false
           }
         },
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-10",
-      "return_pct": -5.99,
-      "zscore": -1.13,
+      "return_pct": -5.85,
+      "zscore": -1.1,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
@@ -6041,9 +6041,9 @@
     },
     "equity": {
       "date": "2026-12-10",
-      "return_pct": -2.66,
-      "zscore": -1.47,
-      "max_abs_z_recent": 1.47,
+      "return_pct": -2.91,
+      "zscore": -1.62,
+      "max_abs_z_recent": 1.62,
       "recent_days": 10,
       "benchmark": "SPX",
       "days_since_last_major": 0
