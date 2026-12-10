@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:49:00+00:00",
+  "generated_at": "2026-12-10T12:44:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -8,6 +8,84 @@
       "name": "Bitcoin",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-10",
+          "return_pct": -4.15,
+          "zscore": -0.69,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -4.15,
+          "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin Price Prediction: BTC Could Push Toward $58K, But Downside Risks Remain High - FXEmpire",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdW96cDZYc1pnekphQzN3Y1NwN3lfUDQxdTJBU0NYMGZlU1ZmM3BBTUpWYTBHQkpIOGJSWExONTRKSmhXYnU0ODdmd3JXTDRhMTJXVFdSbDl0M2FPd1VzR3EyQ2E5RXdzMUdCRnFVOERtM1ltM21MVVZBZm5VeVV4eUZfTzRid2pxWTNFWlNtLTRZbWVya2lXN28yN1lxanBQYkl6Z2NrOUZaeXpVX1ZiWkxmNEhJbFI3T1pDZ0xHd08xVWRhYk5JTS1LSTU?oc=5",
+              "sentiment": -0.631,
+              "relevance": 0.852,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin's 477 \"Death Pronouncements\": The Real Test Posed by Quantum Computing and AI - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rTjFVYzNTUnp4TzA2bDByaHpnZGd1WmVrazdCMjNFVHJoZE13X3FpeFU5ekFabVJuYVdKLXpfQVdXUmhsaTBiSkZ3MFh1ei1YWDN0QjcyTnFJeWpnTEtZd2FBdkQtdV9nX3RDMlpaM3FsNi1hOVE?oc=5",
+              "sentiment": -0.599,
+              "relevance": 0.84,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQWZ2WjNvYUJsR2s3a2NidFZudmVQZWVlendjZnN1SGxZVzhhbVM3b1d2OVdxMGFsR0UwbV9OaWFXVFdyMVFtMFFQWmdmWEdKUXhUanlFWG9TdnlhV2RvZFRsYVN6c2dtNXN0dXNuTlYtcXBsQWpNWVc2b241VjE2NXFOQzRLT21zcmFYMmdtaVpFYVhCb2ZHc3BHMDNzSTJEYTV4eTdBX213Um1HaF92LUhfalBpOHh1V1dqQ21SeEc2Y0U0aEhCaVFrYlllXzh5cTI3YlpoY0E5YlNlMzR4MG9KVzZfa0VLZTgyRTgtQUtPWXdLR3BWUXYzR3ZkUnRGSGhYSw?oc=5",
+              "sentiment": -0.527,
+              "relevance": 0.811,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 53,
+            "zscore": -2.12,
+            "spike": false
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "return_pct": 6.6,
+          "zscore": 2.03,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 6.6,
+          "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Indian shares steady ahead of Fed policy; IT gains lend support amid Asia selloff - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
+              "sentiment": 0.743,
+              "relevance": 0.897,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "US Federal Reserve makes interest rate decision - Wealth Professional",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMFlndFlNNWR5eU55bGlQRnFXMlpCMFJfTWtraU41dXMyQW1BNUNnUXR5X3I4ZTR5emtvWnhJOFM2a0VLS1h4YmV4WFBILUExdWRXN3hVWWczamNNYTlQVXhxSXQyNlhfeS1EcTZYa2ppWmNTWFJYUHNnT19HNk9weEtXaGRyWXlRQTRYRTZiNHE1WnpWc1VCUkIyQ0M3WjgzcEIzc0lSaE16b18xZW5IMzBWWQ?oc=5",
+              "sentiment": 0.735,
+              "relevance": 0.894,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes - Forbes",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5",
+              "sentiment": 0.726,
+              "relevance": 0.891,
+              "event_type": "fed"
+            }
+          ],
+          "coverage": {
+            "count": 146,
+            "zscore": 0.46,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-06",
           "return_pct": 7.88,
@@ -163,84 +241,6 @@
             "zscore": 3.32,
             "spike": true
           }
-        },
-        {
-          "date": "2026-11-20",
-          "return_pct": -5.01,
-          "zscore": -1.82,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -5.01,
-          "events": [
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Breaks Below $60K as Crypto Fear Index Hits Worst Level Since February - Decrypt",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbmFiekVkaDRiM0lHVW1tTFhWdTVPM3R2S1VJZmhUNDlHM3pNYkRZZHNzTnh3ZFRBQnlZSXFVblJ6SkYtNUQ4YW1WZ2RoWUxwUTh1bUhQd3hzTWJvYTBSY05fQ1pkeGVQVExwUTFmV1RfTmxfRVhVWGEydnJ3S0lrQXdwTnhGS182?oc=5",
-              "sentiment": -0.807,
-              "relevance": 0.923,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Breaks Below $60K as Crypto Fear Index Hits Worst Level Since February - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0NwWlpFcF9rdzkwWWRVd0xhbk00Tm5Kck1KbHllT1NZXzk4VDNTTFNFU2EwUnNMQkg3S1FGM3lGeWxaVG5vMFBWYXNiWm0tM2owRVViMzNUY2RXc1U5QkhnS0E4X19VTVlOMGdoZXN4MEZOdzVRa0ZaaHF5ckVtSUlCWUlvbHp1TDBCWlZYVlVSel9oVGpIb3BSUzY?oc=5",
-              "sentiment": -0.807,
-              "relevance": 0.923,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Peter Schiff Warns Fed’s Inflation Fight Means ‘Greater Financial Crisis' Than 2008 - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLS10UHVHZTJZekExR0JhekVHQlYyN2w5RkFnZzNjNVVRVVBYV0gwY0NvSXpCTnpFa1dFVU1vSzRhNUF6UEdhaHpWMjRSa2YxQXJRcGFaNGdqbk9BUW5CSVBEa3NfeHJjcjdGNUpZY0JEYy1aTVVLNGloTGdiSF9xTTJSYnJhQWR3d0tNWFRmRE1PRlpSR2xXTW1ab2hBZw?oc=5",
-              "sentiment": -0.796,
-              "relevance": 0.919,
-              "event_type": "fed"
-            }
-          ],
-          "coverage": {
-            "count": 152,
-            "zscore": 1.88,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-14",
-          "return_pct": -6.04,
-          "zscore": -2.75,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -6.04,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "The Fed’s battle against inflation risks turning into a forever war as Iran 'status quo' drags on - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFhBZVFvQ2d4VVoyVWdpN1dwaTlCVDljbERKamxwb0N1SWQ5SkVfa3BzZkh5N01wUTY0YTZ1aFZidFVwTnJqNXF2TTJDc25EbWREWHBXZWl6NFVVRnVlZjAxbi1oYkxpWXU2QTNUUWpZcGNzc0RidU9lNnFuM2hhSlpmT0VpWnJtNjl4WGtLamdrRi1VdW9CT1Y2cmV3SS1UVlhFdUw1VmFyRm8?oc=5",
-              "sentiment": -0.852,
-              "relevance": 0.941,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Crypto Fear and Greed Index Drops to a 5-Month Low as Weekend Slump Heightens - CoinGape",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQi1GbUFDZk5iV2RYM01EQzhfSll1TE51WlV5dkhvMUJES2tULWFoNlNmMVp3clpzV0ZYUW1XRENHcVppWFo5bHBIUEZUcG9fV2JZcExTbFI0SFhZSTQtQmJqanQyRzZOeXdyVGdOZVJJSkhGai1WZUJ0RHplSkIxYWJQa0llN25iVlYwNW4tVEliTUNoRkV2U04xWWVBWGQ4?oc=5",
-              "sentiment": -0.791,
-              "relevance": 0.916,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Most Investors Are Wrong About Who Owns the Most Bitcoin. That Misunderstanding Is a Buying Opportunity. - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTRuTEl5Ylg1WFUwb29lQTdhSmpJNzJ0WEh4aWtZMjk2bml2WHlQSkQ3ZjA0UFVBSTlNUXhtMEZDY1pVVlpOSXM1QUlUeXdTQTlDcDNWOTVaWmszeXpqU0ZWTGxobHg1cG9IMlBCOGExLWJYdjNMQjNKdjV2ek8wZUJtR05TY0xhbHl5YWg1c3NXR0FHR0F4YQ?oc=5",
-              "sentiment": -0.76,
-              "relevance": 0.904,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 77,
-            "zscore": -1.38,
-            "spike": false
-          }
         }
       ]
     },
@@ -250,41 +250,41 @@
       "universe": "crypto",
       "moves": [
         {
-          "date": "2026-12-10",
-          "return_pct": 4.07,
-          "zscore": 1.41,
+          "date": "2026-12-09",
+          "return_pct": 5.65,
+          "zscore": 1.83,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 3.15,
+          "market_return_pct": 6.6,
           "events": [
             {
               "source": "googlenews_eth",
-              "title": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdk4zWjFBdHRFVW44OHF3ZjNUOG5BVEN3V2FIWUN0SDlMTTlfUmVnMmp2eU15VEc0YXh5VFFiWnA1Xzd4di0wc1YtY0FxS2RoWWZCdHl0WGFfX3VUXzNFWXJkWWlHREtxd0Jlck5zTm5nNkNzdW1hQm5ESml5VmxJOHBtWjB3OHpsSk9pM1NwUDhvTlVYaEZfaUFLbw?oc=5",
-              "sentiment": 0.796,
-              "relevance": 0.919,
-              "event_type": "etf_flow"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1RMdExXaWNtdWRtNmRtVUpoZEoydWllU292QnEweDdWTXZqM2ZoOWR0Zk11R2tSd1VLZDRFSGFrVndhV1NlWng3aWNZazFTeE9mV0I1cklfMTd3dkkzR1hnc1VGdEt4WktzdkF4SDBoNERKQ0JZM0ZNcXFMZ0VETlcwbG85bDByM3RCM2JBeUNyNV9YYlFEdHM4dllweUN2?oc=5",
-              "sentiment": 0.637,
-              "relevance": 0.855,
-              "event_type": "etf_flow"
+              "title": "1 HUG to ETH - hug to Ethereum Live Exchange Rate - Bleap",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GeEZXd3U0X2g5NnhuYzBpSXZ5LTJhc2ZOTk42bU0zNVlPRjN6aThwNkdBV2pDOXA1XzgzVGpIamNzTHF0SkZ0aENFVUk4YzVpcW1rQmZsZnBad21pYTRZ?oc=5",
+              "sentiment": 0.786,
+              "relevance": 0.915,
+              "event_type": "other"
             },
             {
               "source": "googlenews_fed",
-              "title": "Fed raises interest rates despite White House pressure - WEAU",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjlMVlFSY3VHT2UxcUtFb0JzSHAwR09Bd2R2cWNjM0VfaW1LQl9KM3AwRG1WSWJrZEprU3Q5OV84Nng4N3hrR2FGMnRfd3dGOE1wSXRjVUxBWDRZcnR0bkJEVTFrRk9SRThtWWJzY2pueE5MUENGWHlVeTJYd2Raei0yVzNLLUJnVWZ1Sm56NnnSAaQBQVVfeXFMT1gzZFRmQ045NkZfeVJMMFJDQkhHem1LYWtmN3FvR3h6eFlhVTdqR1plbzQ1MXMyMk9DSFdhcVU0TGZ4SzNWcS1GQ182LVI2YkM3RG1JYktYN2Ftd054UkFULWFFNTdROTZjNUxxdjlvNWNJV09jUmQ2U0ZLZ2NvXzNNR1B0bDN2TjB1VjZrVWFjWVB0N013MFkxU1FnYUhUV2hYM00?oc=5",
-              "sentiment": 0.598,
-              "relevance": 0.839,
+              "title": "Indian shares steady ahead of Fed policy; IT gains lend support amid Asia selloff - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
+              "sentiment": 0.743,
+              "relevance": 0.897,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "US Federal Reserve makes interest rate decision - Wealth Professional",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMFlndFlNNWR5eU55bGlQRnFXMlpCMFJfTWtraU41dXMyQW1BNUNnUXR5X3I4ZTR5emtvWnhJOFM2a0VLS1h4YmV4WFBILUExdWRXN3hVWWczamNNYTlQVXhxSXQyNlhfeS1EcTZYa2ppWmNTWFJYUHNnT19HNk9weEtXaGRyWXlRQTRYRTZiNHE1WnpWc1VCUkIyQ0M3WjgzcEIzc0lSaE16b18xZW5IMzBWWQ?oc=5",
+              "sentiment": 0.735,
+              "relevance": 0.894,
               "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 11,
-            "zscore": -3.42,
+            "count": 109,
+            "zscore": 1.46,
             "spike": false
           }
         },
@@ -361,8 +361,8 @@
             }
           ],
           "coverage": {
-            "count": 45,
-            "zscore": -1.51,
+            "count": 46,
+            "zscore": -1.46,
             "spike": false
           }
         },
@@ -490,6 +490,45 @@
       "name": "Solana",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-09",
+          "return_pct": 4.58,
+          "zscore": 1.3,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 6.6,
+          "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Indian shares steady ahead of Fed policy; IT gains lend support amid Asia selloff - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
+              "sentiment": 0.743,
+              "relevance": 0.897,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "US Federal Reserve makes interest rate decision - Wealth Professional",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMFlndFlNNWR5eU55bGlQRnFXMlpCMFJfTWtraU41dXMyQW1BNUNnUXR5X3I4ZTR5emtvWnhJOFM2a0VLS1h4YmV4WFBILUExdWRXN3hVWWczamNNYTlQVXhxSXQyNlhfeS1EcTZYa2ppWmNTWFJYUHNnT19HNk9weEtXaGRyWXlRQTRYRTZiNHE1WnpWc1VCUkIyQ0M3WjgzcEIzc0lSaE16b18xZW5IMzBWWQ?oc=5",
+              "sentiment": 0.735,
+              "relevance": 0.894,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes - Forbes",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5",
+              "sentiment": 0.726,
+              "relevance": 0.891,
+              "event_type": "fed"
+            }
+          ],
+          "coverage": {
+            "count": 41,
+            "zscore": -0.29,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-06",
           "return_pct": 8.32,
@@ -684,45 +723,6 @@
             "zscore": -0.73,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-14",
-          "return_pct": -10.14,
-          "zscore": -4.06,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -6.04,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "The Fed’s battle against inflation risks turning into a forever war as Iran 'status quo' drags on - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFhBZVFvQ2d4VVoyVWdpN1dwaTlCVDljbERKamxwb0N1SWQ5SkVfa3BzZkh5N01wUTY0YTZ1aFZidFVwTnJqNXF2TTJDc25EbWREWHBXZWl6NFVVRnVlZjAxbi1oYkxpWXU2QTNUUWpZcGNzc0RidU9lNnFuM2hhSlpmT0VpWnJtNjl4WGtLamdrRi1VdW9CT1Y2cmV3SS1UVlhFdUw1VmFyRm8?oc=5",
-              "sentiment": -0.852,
-              "relevance": 0.941,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Fake GTA VI offers expose users to crypto theft via malware and wallet scams. - Pluang",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPREtvYlNhNTlueHBMaDZuNzZIWWNjWmR1WE1lcEpMajVIZXo4dl9KODhOYkpod3B0Q3RmU2dBSlhDTHdxQUlZcGo3Qk5tNmhRZTd5SHBFQlk2RDJRZG03LUdaQldaRFdGdHp6SVZTZFdQWkkzLTFfSUw5YW5kVjVmYUhvOTZNVndTT0t2LXJIUDRuT21GU25pYlNPYXVhaThv?oc=5",
-              "sentiment": -0.818,
-              "relevance": 0.927,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "New Inflation Data Offers Terrible News for President Donald Trump's Economy and the AI-Driven Bull Market - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTI3LUt2NGFnSVBuTkx4aFNIcHRiN09hczRaQlR0SEU0TnVKbXQyUThZRHowQzBQSy1kYURNc2IzSk5DbEdZdnRFUFlNUHk1cjB6NDYwQkw1b3FEa054dmN2U1JITHVkUC1VWWlQOWc3di0zNnRtRUVKOTVyR21fMkd0Wm9OVjRLZFJadlN4SUNpYkIxV2tMTEw2bklHQi1EZU8xME93R0xoZ2N3S01hOFBFajhYVzZDWk1nVFlZTWtlTXhaRHp4SQ?oc=5",
-              "sentiment": -0.718,
-              "relevance": 0.887,
-              "event_type": "inflation"
-            }
-          ],
-          "coverage": {
-            "count": 42,
-            "zscore": -0.41,
-            "spike": false
-          }
         }
       ]
     },
@@ -731,6 +731,45 @@
       "name": "Chainlink",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-09",
+          "return_pct": 4.04,
+          "zscore": 1.42,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 6.6,
+          "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Indian shares steady ahead of Fed policy; IT gains lend support amid Asia selloff - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
+              "sentiment": 0.743,
+              "relevance": 0.897,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "US Federal Reserve makes interest rate decision - Wealth Professional",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMFlndFlNNWR5eU55bGlQRnFXMlpCMFJfTWtraU41dXMyQW1BNUNnUXR5X3I4ZTR5emtvWnhJOFM2a0VLS1h4YmV4WFBILUExdWRXN3hVWWczamNNYTlQVXhxSXQyNlhfeS1EcTZYa2ppWmNTWFJYUHNnT19HNk9weEtXaGRyWXlRQTRYRTZiNHE1WnpWc1VCUkIyQ0M3WjgzcEIzc0lSaE16b18xZW5IMzBWWQ?oc=5",
+              "sentiment": 0.735,
+              "relevance": 0.894,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes - Forbes",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5",
+              "sentiment": 0.726,
+              "relevance": 0.891,
+              "event_type": "fed"
+            }
+          ],
+          "coverage": {
+            "count": 6,
+            "zscore": -1.29,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-06",
           "return_pct": 4.0,
@@ -925,45 +964,6 @@
             "zscore": -0.63,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-08",
-          "return_pct": -4.01,
-          "zscore": -1.04,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": -1.54,
-          "events": [
-            {
-              "source": "googlenews_link",
-              "title": "LINK Lags Bitcoin as Aave's 24/7 Data Deal Fails to Lift the Token - CryptoDaily",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVd1dHlfbm80dmw1cFp2cHlfbVRONnNmMXMyZWIzNl9yTnlmYWF1eGZkeUQyTUNvRC1WUzlvckFVcFZkRE9SalRveUxmYU5WUzdDUlhrbW1JQS1vbGZLRHhvZmZrUmQ0LWhUdzZ4eVJFZXRXWUVIT3A3c0p1MktVUnBOYkVqZFlWSmNNMHFoWVdYekxVUTlqYmJpaXh4WWNJ?oc=5",
-              "sentiment": -0.649,
-              "relevance": 0.859,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_link",
-              "title": "Chainlink (LINK) Declines 5.7% Amid Broad Market Risk Off - CoinMarketCap",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBudEd6VjU2Q1ZHNVNwSXJFcWtZRnQ3eEU0UGM5aHg4MEtZREhhZGM0dVFOZXc4Xy1ZWmFUbDZVR2VhNVBBdThORW90Zko5NHluUWlUb0JKMTRWek1hX2J2TFE3eTFUOW1veHRQTXlUamQ?oc=5",
-              "sentiment": -0.273,
-              "relevance": 0.709,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_link",
-              "title": "Chainlink Reserve buys 94,500 LINK as US ETFs see outflows - CryptoTicker.io",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52UXBZWWxTWEhDRTI0M1lRazZCcThzSnZmUTEyTDdiaE9QY0NtNkV3VHFCWS1ORm5wQ1dnYlBVdjBGMHhDS1dRekFGLWQ0T2FkN0s4eDA0amZ6bUlHc0V2Tmt1SV8yN3lkdTBYUUUzbzU4XzVjbnBmQ2dOeUFUWDg?oc=5",
-              "sentiment": 0.0,
-              "relevance": 0.6,
-              "event_type": "etf_flow"
-            }
-          ],
-          "coverage": {
-            "count": 6,
-            "zscore": -1.59,
-            "spike": false
-          }
         }
       ]
     },
@@ -972,45 +972,6 @@
       "name": "Polygon",
       "universe": "crypto",
       "moves": [
-        {
-          "date": "2026-12-10",
-          "return_pct": 4.62,
-          "zscore": 1.66,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": 3.15,
-          "events": [
-            {
-              "source": "googlenews_fed",
-              "title": "Fed raises interest rates despite White House pressure - WEAU",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjlMVlFSY3VHT2UxcUtFb0JzSHAwR09Bd2R2cWNjM0VfaW1LQl9KM3AwRG1WSWJrZEprU3Q5OV84Nng4N3hrR2FGMnRfd3dGOE1wSXRjVUxBWDRZcnR0bkJEVTFrRk9SRThtWWJzY2pueE5MUENGWHlVeTJYd2Raei0yVzNLLUJnVWZ1Sm56NnnSAaQBQVVfeXFMT1gzZFRmQ045NkZfeVJMMFJDQkhHem1LYWtmN3FvR3h6eFlhVTdqR1plbzQ1MXMyMk9DSFdhcVU0TGZ4SzNWcS1GQ182LVI2YkM3RG1JYktYN2Ftd054UkFULWFFNTdROTZjNUxxdjlvNWNJV09jUmQ2U0ZLZ2NvXzNNR1B0bDN2TjB1VjZrVWFjWVB0N013MFkxU1FnYUhUV2hYM00?oc=5",
-              "sentiment": 0.598,
-              "relevance": 0.839,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Fed raises interest rates despite White House pressure - Gray TV",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWY4U1ZuRVNwYlpEek9wbENWa0dCZndQbjJJVFZINVVOdHhEcDVCVWZ2R3h1NHFPN0ZIUE9XVWRoajZEbWxxN2FhMVdXajlQQllDeXhvTjlZOHEyUkhIZ2RneThJcjNDYWRXVTBJazdXdE9pMDRQd1Fzelh4eHZXMmVRN2ZndjFWTmJLQlpHVWpHVC1FcDI0NjhEM24?oc=5",
-              "sentiment": 0.598,
-              "relevance": 0.839,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Warsh Shrugs Off Trump and Delivers Strong Message on Inflation - Bloomberg.com",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1NZc3BGaExHdl9uUGI1LTdUdjE1OXU3a083U2RFLU9pTzN0alpkOU5ZSXZkd3ZEZWJsbGg5MnI2S2J3R3NQZWV0SnlDanRSQ2E1eWtmbUllNG5zQjRMTDcwNXFPOUVMMWNWakV4azlmeUpxUzZ4aTZfSk50UlI4SzRhU05lOF85R0VMXzExZ0RtVTk1LWkyTVU1UXdIaXhiYjBERnBxVmdQVS1Ld1VZSWtma0c?oc=5",
-              "sentiment": 0.511,
-              "relevance": 0.804,
-              "event_type": "inflation"
-            }
-          ],
-          "coverage": {
-            "count": 0,
-            "zscore": null,
-            "spike": false
-          }
-        },
         {
           "date": "2026-12-06",
           "return_pct": 5.58,
@@ -1045,8 +1006,8 @@
             }
           ],
           "coverage": {
-            "count": 4,
-            "zscore": -0.04,
+            "count": 3,
+            "zscore": -0.32,
             "spike": false
           }
         },
@@ -1203,6 +1164,45 @@
           "coverage": {
             "count": 2,
             "zscore": -0.57,
+            "spike": false
+          }
+        },
+        {
+          "date": "2026-11-14",
+          "return_pct": -7.22,
+          "zscore": -2.25,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -6.04,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "The Fed’s battle against inflation risks turning into a forever war as Iran 'status quo' drags on - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFhBZVFvQ2d4VVoyVWdpN1dwaTlCVDljbERKamxwb0N1SWQ5SkVfa3BzZkh5N01wUTY0YTZ1aFZidFVwTnJqNXF2TTJDc25EbWREWHBXZWl6NFVVRnVlZjAxbi1oYkxpWXU2QTNUUWpZcGNzc0RidU9lNnFuM2hhSlpmT0VpWnJtNjl4WGtLamdrRi1VdW9CT1Y2cmV3SS1UVlhFdUw1VmFyRm8?oc=5",
+              "sentiment": -0.852,
+              "relevance": 0.941,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "New Inflation Data Offers Terrible News for President Donald Trump's Economy and the AI-Driven Bull Market - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTI3LUt2NGFnSVBuTkx4aFNIcHRiN09hczRaQlR0SEU0TnVKbXQyUThZRHowQzBQSy1kYURNc2IzSk5DbEdZdnRFUFlNUHk1cjB6NDYwQkw1b3FEa054dmN2U1JITHVkUC1VWWlQOWc3di0zNnRtRUVKOTVyR21fMkd0Wm9OVjRLZFJadlN4SUNpYkIxV2tMTEw2bklHQi1EZU8xME93R0xoZ2N3S01hOFBFajhYVzZDWk1nVFlZTWtlTXhaRHp4SQ?oc=5",
+              "sentiment": -0.718,
+              "relevance": 0.887,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "Money advice: We want to know if a recession is coming. It’s the wrong question - SMH.com.au",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHNBQ0xOM3QzTkVUMlZubEhpTnVrUzVWWGQzY0VZQUh1SlNvRDdqeW4xWDU0NnZ5ZFN2LVVCSTBDSjE1ejhxX2ViWWpDcjJkUHN0bWFRM1NWT0dVRlN6Y2ZRYjBuZmZhSkNteXgtbkE5N09EcWZ2RXZFODBJajF1N05zNlJYemFOUFRiWlRVVWZ4Q0FsM1lBSTdBdzNTbFk4d3JQVWNRX29zOE1uRnBUbWg5MFhVeUI4RDVPSVY3Vmw5MW5tdlo0MjRaM05zdlBrUG9B?oc=5",
+              "sentiment": -0.681,
+              "relevance": 0.872,
+              "event_type": "macro"
+            }
+          ],
+          "coverage": {
+            "count": 2,
+            "zscore": -0.66,
             "spike": false
           }
         }
@@ -2935,7 +2935,7 @@
           ],
           "coverage": {
             "count": 10,
-            "zscore": 0.21,
+            "zscore": 0.22,
             "spike": false
           }
         },
@@ -2973,8 +2973,8 @@
             }
           ],
           "coverage": {
-            "count": 12,
-            "zscore": 0.59,
+            "count": 11,
+            "zscore": 0.36,
             "spike": false
           }
         },
@@ -3658,7 +3658,7 @@
           ],
           "coverage": {
             "count": 2,
-            "zscore": -1.14,
+            "zscore": -1.13,
             "spike": false
           }
         },
@@ -3696,8 +3696,8 @@
             }
           ],
           "coverage": {
-            "count": 6,
-            "zscore": -0.65,
+            "count": 5,
+            "zscore": -0.81,
             "spike": false
           }
         },
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 66,
-            "zscore": 0.19,
+            "count": 68,
+            "zscore": 0.26,
             "spike": false
           }
         },
@@ -3937,8 +3937,8 @@
             }
           ],
           "coverage": {
-            "count": 72,
-            "zscore": 0.46,
+            "count": 71,
+            "zscore": 0.43,
             "spike": false
           }
         },
@@ -3976,8 +3976,8 @@
             }
           ],
           "coverage": {
-            "count": 97,
-            "zscore": 1.21,
+            "count": 98,
+            "zscore": 1.24,
             "spike": false
           }
         },
@@ -4140,7 +4140,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.54,
+            "zscore": -0.56,
             "spike": false
           }
         },
@@ -4161,25 +4161,25 @@
               "event_type": "other"
             },
             {
+              "source": "googlenews_uranium",
+              "title": "Energy Fuels vs. Centrus Energy: Which Uranium Stock Has The Edge Now? - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVVhoNlhmaW9PT0g3dlIxdWdfWkFWNEhqR183R3hJbmIzRlpGMFgtZmFPYUlGVlVON2wxTmU1cGpSOUMxazNJWE1iUnRuZ0k5OGNJT1BKQV92QldfeXgwVkxBZnBTYXBZUkhyMGNQbk9rTGJiTVJfWERjUG1Mc3BFcUpuVGFrSklqX0xWNDRVdXBfWmcxalU2SHpfaWwyaWtwOXMyQ2l6WFpkT2I1blhPOGlmbkhydnFDU1I1TjhpaEQ?oc=5",
+              "sentiment": 0.494,
+              "relevance": 0.598,
+              "event_type": "other"
+            },
+            {
               "source": "googlenews_macro",
               "title": "US touts strong GDP growth as officials highlight cooling inflation - Fox Business",
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BakNTUG1fWjVHa1kzUWV6UWVHdmlqOWZqX2NCVm1hbGdmaFhFT0NhUmpVNXllejdXaFk3V3k4c180a2tnZ2NDR2RNd05iTlRveVM4V0xidWdwNjg?oc=5",
               "sentiment": 0.802,
               "relevance": 0.552,
               "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "'The consumer just is not in recession': Why holiday spending is still on track to grow - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOEtFTjFmWThsN1I1elk0VXZCVXM2TlRvWHJwbVFuWHJfZ0pJWEZwRDBiaE5rbWxsTEpSWmM1RFdTNmUwZjFOSjhnTnh5RmJkbEpiZjljeDJ4V1lDVzBpWlVQSnhDNmxKOGhWWUNqWXFEeTdkeFpyRndKNVc1LWZvMUw3dUdHMTAzQ1ZaT2JlVnFlak9SQ3VQVEE4aFQzN3JQSHU2cXV0clFqTHR6aDZNaEpPMzQzUEhuTlpYLUN0S2h3Zi1pUG82SlpMaE12dzd2bXp5N1pUeHhxY25xdWdjeTBR?oc=5",
-              "sentiment": 0.616,
-              "relevance": 0.508,
-              "event_type": "macro"
             }
           ],
           "coverage": {
             "count": 0,
-            "zscore": -0.98,
+            "zscore": -1.0,
             "spike": false
           }
         },
@@ -4700,7 +4700,7 @@
           ],
           "coverage": {
             "count": 58,
-            "zscore": 3.54,
+            "zscore": 3.53,
             "spike": true
           }
         },
@@ -4818,7 +4818,7 @@
           "coverage": {
             "count": 46,
             "zscore": 2.5,
-            "spike": true
+            "spike": false
           }
         }
       ]
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 40,
-            "zscore": 0.2,
+            "count": 42,
+            "zscore": 0.26,
             "spike": false
           }
         },
@@ -5406,19 +5406,19 @@
             },
             {
               "source": "googlenews_cyber",
-              "title": "CrowdStrike retreats 7% amid technology-sector weakness (CRWD:NASDAQ) - Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWJQMHlKSDdhWXo4TjJPY21mTmNIUDg0b3V6SGJCTlpkdXdySDkwbndZOWhDRUV0T0VRMHIyR1BPNzVubnI4Yl9HYjJpcC1lTUV1aVhpbDF1cmg4TFUyQzlXVnZiZG5WWklaYmRjY2lPWkVTLUMwVG5WYVBxQVJIM3hqTEJrN2EtT1pUNkJ1cTdZNlNKTFRRUlpLSkJLTmNHNWc?oc=5",
-              "sentiment": -0.421,
-              "relevance": 0.769,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_cyber",
               "title": "Cybersecurity and Quantum ETFs Rally Post-NSA Warning - Yahoo Finance",
               "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3I2UFlwZWoxYWF2MXBzUGZtRkVEMVowU1dnR3VUbHFCbXljVkNIWVA3UDlhaldWRnZtLUZMQzhlR1BLLTc3YkRMMTFwY1pCcmZ6bUU2QVJibnJ4TUFrYk50MmFxd2dCdFVpdmxhS29YTmlOUF9JamRKTWlzTWZEb3RUUUJSYXNRNGl4czFFZ1FqVEI5ZHBpVFZsSG43Z3RlTnZB?oc=5",
               "sentiment": -0.34,
               "relevance": 0.736,
               "event_type": "etf_flow"
+            },
+            {
+              "source": "googlenews_cyber",
+              "title": "Cybersecurity Bucks Nasdaq Sell-Off But IT Budget Questions Loom - Investor's Business Daily",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU25GSW42aWViTHRSd1I3dVRPQWQyMTRRUks2TmJ6X19wbDk1cHJ3SEtvM2haVzhXWUJYa2x6MUpnb1pHVUJRNm5Jc0d5SGVvWVNpYTMtazFPaVBqSHRLTFgxOXFXWXFyZDZPcTR2a2hhTkVqOC1FUVJHc2doaC1PeFBWZlZmMS1lMUVFS1NwSlFXU1Rvams1QzZtdU9qczgxcUNfRlVGNA?oc=5",
+              "sentiment": -0.329,
+              "relevance": 0.732,
+              "event_type": "other"
             }
           ],
           "coverage": {
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-10",
-      "return_pct": 3.15,
-      "zscore": 1.16,
+      "return_pct": -4.15,
+      "zscore": -0.69,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
