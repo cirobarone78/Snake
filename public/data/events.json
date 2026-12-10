@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:44:00+00:00",
+  "generated_at": "2026-12-10T15:35:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,12 +10,20 @@
       "moves": [
         {
           "date": "2026-12-10",
-          "return_pct": -4.15,
-          "zscore": -0.69,
+          "return_pct": -5.98,
+          "zscore": -1.13,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -4.15,
+          "market_return_pct": -5.98,
           "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall - The Block",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWdsbWRXR25kci11QUZpMWxIdzRiYWl4c1pNalJVY1JfWUE1TGxGWXUzaExHMWxyeF9GcW5ZWm9hdlZ1d0ViS3NQWjgtZlJRcnFUVVhqVGhGdjZ4c2ZOcVBhdlRaNFJxTkJpMTUtLVpPVEc1aWdCT2xzWFNnX3NWNUt3MDFDUm9wRGhPVm0wdmVablZaZDFQYWZ5ajhSRjlFN2tlaUJkY0lmSkN4VEZYSGI2aFZra0ZUdVM4cXBPS2s?oc=5",
+              "sentiment": -0.681,
+              "relevance": 0.872,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_btc",
               "title": "Bitcoin Price Prediction: BTC Could Push Toward $58K, But Downside Risks Remain High - FXEmpire",
@@ -31,19 +39,11 @@
               "sentiment": -0.599,
               "relevance": 0.84,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQWZ2WjNvYUJsR2s3a2NidFZudmVQZWVlendjZnN1SGxZVzhhbVM3b1d2OVdxMGFsR0UwbV9OaWFXVFdyMVFtMFFQWmdmWEdKUXhUanlFWG9TdnlhV2RvZFRsYVN6c2dtNXN0dXNuTlYtcXBsQWpNWVc2b241VjE2NXFOQzRLT21zcmFYMmdtaVpFYVhCb2ZHc3BHMDNzSTJEYTV4eTdBX213Um1HaF92LUhfalBpOHh1V1dqQ21SeEc2Y0U0aEhCaVFrYlllXzh5cTI3YlpoY0E5YlNlMzR4MG9KVzZfa0VLZTgyRTgtQUtPWXdLR3BWUXYzR3ZkUnRGSGhYSw?oc=5",
-              "sentiment": -0.527,
-              "relevance": 0.811,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 53,
-            "zscore": -2.12,
+            "count": 71,
+            "zscore": -1.62,
             "spike": false
           }
         },
@@ -283,8 +283,8 @@
             }
           ],
           "coverage": {
-            "count": 109,
-            "zscore": 1.46,
+            "count": 108,
+            "zscore": 1.41,
             "spike": false
           }
         },
@@ -322,8 +322,8 @@
             }
           ],
           "coverage": {
-            "count": 52,
-            "zscore": -1.1,
+            "count": 51,
+            "zscore": -1.15,
             "spike": false
           }
         },
@@ -491,6 +491,45 @@
       "universe": "crypto",
       "moves": [
         {
+          "date": "2026-12-10",
+          "return_pct": -5.36,
+          "zscore": -0.98,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -5.98,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying' - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEtqd3FSc2dIOWVLaVl6TmdldnJHNEs3andwUnVNbE5qenR6Wm1MR1BLLU0zZmF2b3pVbFB6TkVDR0tRcXlKX2xITFdNa01SVVN1eE9sc0xiNVFmVld5eno3LS1JY19oS0txa011ZVpySGJOQm0yRnEwdlB1MmUxTDZUaHAxdGp6dElYTHc4cnNmT2FuUWthVmE3Qy1lR0lTYnBkUDVLeVVNSVAxdVU3WTh0T2NNY0p5TGpSQUF3Y01STXVRN2xFZmRBdkdjdw?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "inflation"
+            }
+          ],
+          "coverage": {
+            "count": 16,
+            "zscore": -1.78,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-09",
           "return_pct": 4.58,
           "zscore": 1.3,
@@ -524,8 +563,8 @@
             }
           ],
           "coverage": {
-            "count": 41,
-            "zscore": -0.29,
+            "count": 42,
+            "zscore": -0.22,
             "spike": false
           }
         },
@@ -684,45 +723,6 @@
             "zscore": 1.0,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-15",
-          "return_pct": 3.57,
-          "zscore": 1.76,
-          "classification": "asset-specific",
-          "severity": "notable",
-          "market_return_pct": 1.84,
-          "events": [
-            {
-              "source": "googlenews_sol",
-              "title": "Solana falls amid significant ETF outflows and strong intraday seller pressure - Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeTRWeWF5TzRRRWtwRGVSeE9scEVDMEFtT1FRV25ndTF1d3VPNkh2SUkydWJYRlZGVFBpSmxYaWFpbG55ZFdkZXhSNWhoV3FyQXhZbTJCdXJJNVpQN2tjOEJuQ18yTkZEeWl3YURkeEhyTzBXOGFWN0t6eFBpc3czaWVyZWt0MV8xcnF4TE10TDBDbkJJTUJPbVdWancyeW9GYVE?oc=5",
-              "sentiment": 0.44,
-              "relevance": 0.776,
-              "event_type": "etf_flow"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Solana’s “retired” validators still vote with 15% of active stake - CryptoSlate",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMlJGYlFQdERfeE5xTXJXRmJQVGFRWVJMbkhFLUFvMmJMR2wxaFNpM1A5NWs0N0Vudy1mRklrNlRhVDl3bjZQbnlTWmg2TklRbThndXhLbDU2VDdyaXVQalg4WUVUdDdTTlJWSFBkQU9WeTNBTlRCYUZoMkpheDRDaktzbUlCWl9NMjhHSnpMaw?oc=5",
-              "sentiment": 0.402,
-              "relevance": 0.761,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Solana price drops to $70 amid $58M ETF outflows and $69M futures liquidations, testing key support levels. - Pluang",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNUp1M1JxYXNhVjAyZ2lheVpXYm5UekRmbzVLQW1ybW10WGhlWkdyOW9CeGVHR3AweENadzJibXhHdGktMDZXUFB4ZEZyNkRZd2xfOE5kdV9NRDVrUC1YQnJUUEY3b2dWemFBOGlQSFRWWXdSX0pDZHo2VWFaUHpVSVZLR3dkYU0?oc=5",
-              "sentiment": 0.402,
-              "relevance": 0.761,
-              "event_type": "etf_flow"
-            }
-          ],
-          "coverage": {
-            "count": 37,
-            "zscore": -0.73,
-            "spike": false
-          }
         }
       ]
     },
@@ -731,6 +731,45 @@
       "name": "Chainlink",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-10",
+          "return_pct": -4.13,
+          "zscore": -0.83,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -5.98,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying' - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEtqd3FSc2dIOWVLaVl6TmdldnJHNEs3andwUnVNbE5qenR6Wm1MR1BLLU0zZmF2b3pVbFB6TkVDR0tRcXlKX2xITFdNa01SVVN1eE9sc0xiNVFmVld5eno3LS1JY19oS0txa011ZVpySGJOQm0yRnEwdlB1MmUxTDZUaHAxdGp6dElYTHc4cnNmT2FuUWthVmE3Qy1lR0lTYnBkUDVLeVVNSVAxdVU3WTh0T2NNY0p5TGpSQUF3Y01STXVRN2xFZmRBdkdjdw?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "inflation"
+            }
+          ],
+          "coverage": {
+            "count": 6,
+            "zscore": -1.25,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-09",
           "return_pct": 4.04,
@@ -925,45 +964,6 @@
             "zscore": -0.4,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-14",
-          "return_pct": -9.75,
-          "zscore": -2.75,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -6.04,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "The Fed’s battle against inflation risks turning into a forever war as Iran 'status quo' drags on - Fortune",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFhBZVFvQ2d4VVoyVWdpN1dwaTlCVDljbERKamxwb0N1SWQ5SkVfa3BzZkh5N01wUTY0YTZ1aFZidFVwTnJqNXF2TTJDc25EbWREWHBXZWl6NFVVRnVlZjAxbi1oYkxpWXU2QTNUUWpZcGNzc0RidU9lNnFuM2hhSlpmT0VpWnJtNjl4WGtLamdrRi1VdW9CT1Y2cmV3SS1UVlhFdUw1VmFyRm8?oc=5",
-              "sentiment": -0.852,
-              "relevance": 0.941,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "New Inflation Data Offers Terrible News for President Donald Trump's Economy and the AI-Driven Bull Market - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTI3LUt2NGFnSVBuTkx4aFNIcHRiN09hczRaQlR0SEU0TnVKbXQyUThZRHowQzBQSy1kYURNc2IzSk5DbEdZdnRFUFlNUHk1cjB6NDYwQkw1b3FEa054dmN2U1JITHVkUC1VWWlQOWc3di0zNnRtRUVKOTVyR21fMkd0Wm9OVjRLZFJadlN4SUNpYkIxV2tMTEw2bklHQi1EZU8xME93R0xoZ2N3S01hOFBFajhYVzZDWk1nVFlZTWtlTXhaRHp4SQ?oc=5",
-              "sentiment": -0.718,
-              "relevance": 0.887,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Money advice: We want to know if a recession is coming. It’s the wrong question - SMH.com.au",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHNBQ0xOM3QzTkVUMlZubEhpTnVrUzVWWGQzY0VZQUh1SlNvRDdqeW4xWDU0NnZ5ZFN2LVVCSTBDSjE1ejhxX2ViWWpDcjJkUHN0bWFRM1NWT0dVRlN6Y2ZRYjBuZmZhSkNteXgtbkE5N09EcWZ2RXZFODBJajF1N05zNlJYemFOUFRiWlRVVWZ4Q0FsM1lBSTdBdzNTbFk4d3JQVWNRX29zOE1uRnBUbWg5MFhVeUI4RDVPSVY3Vmw5MW5tdlo0MjRaM05zdlBrUG9B?oc=5",
-              "sentiment": -0.681,
-              "relevance": 0.872,
-              "event_type": "macro"
-            }
-          ],
-          "coverage": {
-            "count": 15,
-            "zscore": -0.63,
-            "spike": false
-          }
         }
       ]
     },
@@ -1123,8 +1123,8 @@
             }
           ],
           "coverage": {
-            "count": 4,
-            "zscore": -0.25,
+            "count": 3,
+            "zscore": -0.4,
             "spike": false
           }
         },
@@ -2935,7 +2935,7 @@
           ],
           "coverage": {
             "count": 10,
-            "zscore": 0.22,
+            "zscore": 0.21,
             "spike": false
           }
         },
@@ -2973,8 +2973,8 @@
             }
           ],
           "coverage": {
-            "count": 11,
-            "zscore": 0.36,
+            "count": 12,
+            "zscore": 0.59,
             "spike": false
           }
         },
@@ -3141,6 +3141,45 @@
       "name": "Materials (XLB)",
       "universe": "equity",
       "moves": [
+        {
+          "date": "2026-12-10",
+          "return_pct": -2.78,
+          "zscore": -1.83,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -1.61,
+          "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying' - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEtqd3FSc2dIOWVLaVl6TmdldnJHNEs3andwUnVNbE5qenR6Wm1MR1BLLU0zZmF2b3pVbFB6TkVDR0tRcXlKX2xITFdNa01SVVN1eE9sc0xiNVFmVld5eno3LS1JY19oS0txa011ZVpySGJOQm0yRnEwdlB1MmUxTDZUaHAxdGp6dElYTHc4cnNmT2FuUWthVmE3Qy1lR0lTYnBkUDVLeVVNSVAxdVU3WTh0T2NNY0p5TGpSQUF3Y01STXVRN2xFZmRBdkdjdw?oc=5",
+              "sentiment": -0.477,
+              "relevance": 0.791,
+              "event_type": "inflation"
+            }
+          ],
+          "coverage": {
+            "count": 0,
+            "zscore": null,
+            "spike": false
+          }
+        },
         {
           "date": "2026-11-23",
           "return_pct": 3.23,
@@ -3333,45 +3372,6 @@
           "coverage": {
             "count": 5,
             "zscore": 0.31,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-04",
-          "return_pct": 2.49,
-          "zscore": 2.68,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": 1.58,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "Airlangga cites manufacturing growth and trade surplus as economic outlook improves - Indonesia Business Post",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ3B3d0RHeU80aTBIa0JKNmpXcFdTVEYyLXh2aFdNZ3NRalV4eUNaSXlFM2dBVXV6LUdCbGtReFR5TFRmMzB0QmdTMnFoZVZQZ2xRangxSjVpSkJaT21JcTdxUG52WHhNRjNUTjl2dkRCckhEWWdPLTljWnRZT0NyTm1TSUpLNnFFMVVBdVpDdnBybXJnNVkwZnhZTUxLRHl2WWIzR1pQNC1lSEp0c0s5WGRwX0haMWZ2R1dWUmcxeFVESE02ZWlvZ1dwbmN6Z0lCeWU3NGxueHQ1dw?oc=5",
-              "sentiment": 0.66,
-              "relevance": 0.864,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Fed Wins Protection With Democrats Taking Control of the Senate - Bloomberg.com",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMU5OOGhHMWJ1WXZrT2xsMjd4MmNUclFzcXdEbk5GYi1hMDREMFZ5NU9zNUFrR1N0b19xNXcwZ2c1bjNhX2dIbF9JSFpOSk1BUnZFTWZIT1lFTmxkeEM5LXV3WXYwcU1walM2TlFRQUswUmZGeG1hLW9wQnRFR0pGZFJSRUhEbWFxdnB4d0N6R0pIYTVhUWVFYUJ1b2dfbThBWUpkcTBJWFlsbW5MT0FWNUFobFh5Y3BzWTloSVM1VkxpZGNMeDBCMllYYS1VMHB5bUE?oc=5",
-              "sentiment": 0.572,
-              "relevance": 0.829,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Fed Wins Protection With Democrats Taking Control of the Senate - Bloomberg.com",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDcxTEtxUkRBRDdnOHA4d09seWthb0dBYzNuYjctTmRWZ2ZhRHd6dTdrdmREbS1BV1NuWXU5LTNLcklFUEdQMTRBeHpEU3J5U29tODFPbXVsY0laT0VxUTZJS2s4bC1WcS1odDlyYXBvYTF5TGNvWExlVXJ5enFmbzF0NUlVNXdUdlRKbkVHczYxcF9ZVVpyNllRZXhGYkxEQ291dzl3ZmNzeENqdHNnSVZVblY?oc=5",
-              "sentiment": 0.572,
-              "relevance": 0.829,
-              "event_type": "fed"
-            }
-          ],
-          "coverage": {
-            "count": 1,
-            "zscore": -1.0,
             "spike": false
           }
         }
@@ -3865,6 +3865,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-12-10",
+          "return_pct": -3.07,
+          "zscore": -0.46,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -1.61,
+          "events": [
+            {
+              "source": "googlenews_semis",
+              "title": "Why Taiwan Semiconductor (TSMC) stock may drop 20% despite strong revenue growth - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZENEWm93aHJNTFF4M1lpZEc1SWFKMjNsYWdOQTg3Rnl0c25DZjNqdThNVTd0ejZGbGJrNnQwQXZLTzM1Z0xkM19hSjJ4WS1oQldIZ01nbEFITlBfMHRBVmJ0cTBhNnlBdmtmYlBrVGNzVV96bTJkY01lTFBGQXhaRU55MWYzRmdBVU5IbkdBMWkwZC12WFh4dGNHb2xsS0FQN292UzVjeEtRVEFldE1kSWRhSQ?oc=5",
+              "sentiment": -0.717,
+              "relevance": 0.887,
+              "event_type": "earnings"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.834,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
+            }
+          ],
+          "coverage": {
+            "count": 40,
+            "zscore": -0.7,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-09",
           "return_pct": 3.04,
           "zscore": 0.72,
@@ -3898,8 +3937,8 @@
             }
           ],
           "coverage": {
-            "count": 68,
-            "zscore": 0.26,
+            "count": 69,
+            "zscore": 0.29,
             "spike": false
           }
         },
@@ -4058,45 +4097,6 @@
             "zscore": 0.27,
             "spike": false
           }
-        },
-        {
-          "date": "2026-12-01",
-          "return_pct": 3.99,
-          "zscore": 0.88,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": 0.81,
-          "events": [
-            {
-              "source": "googlenews_semis",
-              "title": "Securities Stocks Surge on Securities Market Stabilization Fund Expansion Hopes - 조선일보",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUM5MEdJT3F6YWxTYkdGUFEycDBrb1pQMEFoUWpVZXhmd3h2amZ5b1RfeVZUYXVJRGs5YWQ1OXE1VmFuMmp4N2cyODJVQVZEWExZMlJFU2pFcl9KdWhFV240YlhtUlBiR3c2ejlSNVNzOU5YNWZPTS1EYk94RFlDT1pzd1p3QV9BY25wam1n?oc=5",
-              "sentiment": 0.735,
-              "relevance": 0.894,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_semis",
-              "title": "MPWR jumps as chip stocks rally and investors lean on strong MPS growth outlook - Quiver Quantitative",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlRRY3IwSDNGaFl1eXRCUER1bFdSZGdsZHJTalZKT1EtVlNfUktpTlotbEI4RmU3QXdkc0hNUDVQQW1ibVBIOHptNGlsOUxNQU93OXNsNEJyQW1DMGlrTFl0SXd1UGtQQXFvTllFbWpOc3NIaVAwRE82bHNRWGdPcTJlLS1TNGRVSUpNLWpSU0JuNkhKaGhYV0NlaGZ2WEtPUjFMeDBIeW1QdW9QR0dsd2JR?oc=5",
-              "sentiment": 0.71,
-              "relevance": 0.884,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_semis",
-              "title": "Seoul stocks extend rebound, but analysts warn against excessive optimism - 머니투데이",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wN1lIQWxIbGwtTWVTT2psZnBZLUtHM2NFdWFFbDR6SHBLWE5aNVhpS0lFSDVFaWhnX3liQ3BxX3FBZTVmNmlfeFlpT29DNjVaU1VqQ29LQUZjd1UxMG1WVlAxOVdHQTExOUhaaQ?oc=5",
-              "sentiment": 0.67,
-              "relevance": 0.868,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 64,
-            "zscore": 0.04,
-            "spike": false
-          }
         }
       ]
     },
@@ -4105,6 +4105,45 @@
       "name": "Uranium/Nuclear (URA)",
       "universe": "equity",
       "moves": [
+        {
+          "date": "2026-12-10",
+          "return_pct": -3.89,
+          "zscore": -1.01,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": -1.61,
+          "events": [
+            {
+              "source": "googlenews_uranium",
+              "title": "Uranium Energy Just Tumbled 16% Despite CEO Amir Adnani Calling Uranium Demand 'the Strongest We Have Seen in Decades.' Oklo and NuScale Power Are Sliding Too - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPRHdTUjk0YzZRSDBRbzJKeDJSbVZfN1JFd0p6VHpMV3RWZG0xXzFoYkpGWFo2aXBkMmlIR3BhYzU2a0xOem5UaWNmZ2pRM3BVc09QMzBEZGNJV0tmRUVsOFQ3aU9kNThSQWR6MmRnbUg1by1GN2ZqZmlQMXUtWXFMVTdOV1d4N0l4YmtqOVluVW95dzlFbG1FUkZUU1dBdmNjZFpvUlBxcUMyd2NFSktxMzZfdDF5eDl3MDR6N0tlbjZEZGJBa0ZaNEZlTFRORmhJLXRVVXpPbU91Z0JrU3cwVG5mTHZwLUNuSzJxRHJ5YkFzV2MtZUkxVGhLYTRKaWR6OENLWjEtcFZ1VmZmbEhIYUxNTWJENTQ5cGNLeU5FWGhSZTZQ?oc=5",
+              "sentiment": 0.542,
+              "relevance": 0.6,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_macro",
+              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
+              "sentiment": -0.586,
+              "relevance": 0.501,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.485,
+              "event_type": "fed"
+            }
+          ],
+          "coverage": {
+            "count": 1,
+            "zscore": -0.4,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-04",
           "return_pct": -3.71,
@@ -4297,45 +4336,6 @@
           "coverage": {
             "count": 1,
             "zscore": -0.67,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-19",
-          "return_pct": -2.55,
-          "zscore": -0.55,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -2.02,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "Australia loses 44,000 jobs as recession risk increases - Ticker News",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSlVvNzJzZnlkb29TQV9wWkdTLVV5eGo5a29YRFhYY2FlT3JFNkdQbU15Q0lYc2d2U194OVdyS0VCN3otWXMwQUlmdjkxY3lKaE1ocDN3VVVTWXpRNFBVZzdyWVZQQmlPTHhlUDFIWGp3LXdGZGxFOFdJd2tGdDRCTzNB?oc=5",
-              "sentiment": -0.735,
-              "relevance": 0.894,
-              "event_type": "macro"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Australia jobs slowdown raises recession risk and tempers rate hike outlook - Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTk4cmp1MW5RWTl6ZjBsT1lMQ3NnVGRuQ19uMG8zeUVnaE5BMWV1Q0JMd0Q1M3JEOVl6Wlk2bTBXR25lZDVPYnM4NVcwaGFtR2RHUnpwUkQ3MGZSZHdYSXRKcUxSLXJUcWhKWE93V1BtN01PZjFtZzViRlZNLUgzRG9YRzFIbTRmUzcyUVhXelczLUJDdFhyNkVLQ3g?oc=5",
-              "sentiment": -0.735,
-              "relevance": 0.894,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "The Inflation Fight May Be About to Turn Painful - WSJ",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM0taZlpLMjZNSHV5LVZIWktScXlHVHB3Ri1SMElOR3UycjRibjRfTUM1Y05nQW1SYkljelpjVkdkaGFXRVQyeHVpZTB1T1h1SWQwNHRPTUlTTUJFS0tFVHR1R0c5M1ZLWWlxYmN0aEVqSzZRYkROWlhqTEo2Q2daZEZ2S1lwaDAwRV9lU1lGcEgyM00yOTZBVW9MYw?oc=5",
-              "sentiment": -0.67,
-              "relevance": 0.868,
-              "event_type": "inflation"
-            }
-          ],
-          "coverage": {
-            "count": 3,
-            "zscore": 0.26,
             "spike": false
           }
         }
@@ -5383,8 +5383,8 @@
             }
           ],
           "coverage": {
-            "count": 76,
-            "zscore": 1.29,
+            "count": 79,
+            "zscore": 1.38,
             "spike": false
           }
         },
@@ -5422,8 +5422,8 @@
             }
           ],
           "coverage": {
-            "count": 49,
-            "zscore": 0.57,
+            "count": 48,
+            "zscore": 0.54,
             "spike": false
           }
         },
@@ -5793,6 +5793,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-12-10",
+          "return_pct": -6.05,
+          "zscore": -1.64,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": -1.61,
+          "events": [
+            {
+              "source": "googlenews_gold_miners",
+              "title": "Visionary Copper and Gold Mines Inc. Closes Acquisition of Mineral Licenses - Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWHFvMTFTa2dXbkZlbzlYdTdMdjNpQTd3UWk2OEo5bkJkbDRfSUVwVEZIbHJxSVl4ZVNBdlpqNjRDTGFVNVpMRi1aSXIzYlBmaS1hRkg4b2szMUxtRnNQOFVRc2VZclhONHBWcmdxd3ZvckFhYS1RdEFtUWdwSzRJYXF2UnI4Vmc?oc=5",
+              "sentiment": 0.571,
+              "relevance": 0.6,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_gold_miners",
+              "title": "Gold's Rebound Now Matches 2013's, Almost to the Percent - Investorideas.com",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSGgwNEhRZkpnUHN5SWh0MjlZQ1JIMXd0OEtuOHpITXFwVGJhRi1vWkgtajBuNUlzc0tCSmpUSG1GU1N5WW1NelBPcEdqcF9tVDZYei1CZUZLLUNDaWZnRVFOVWJHTU5DQUlkVzdqVWxNaFFOcERqeUx3d1FoTFlYWlMtUEVtTEtYSVNPNXkzZkN5ekFkenZuUHBDa1JfYkYtMkNtWDlrUjBBN0pGbllZ?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_gold_miners",
+              "title": "The Landlords of the Gold Rush: How Royalty Companies Collect on Gold Without Running a Single Mine - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWFFPNWdHODRNYlRuaks2aWhEMkVCaFQ1bDFhX1lJRms5ZmN3MUVPcDlsTEtlQ2FLQ3RlQ0FKTWlfLXlWNTU4NnROR05uS0ZGRWtJamVRUkU4YUt3bkpqbXRvRy1OWTNNdVhvNGVWM0ZBTmtWeWk2MFdlVk1YMkowTW5GV2RZelpFdU9VZkNoLWZaVmk1VDQtYmpWaWVmOVhOVkNway14MUlmWnhVMGF4UVFmR2tnNzlLWmNadjRBLXhqZTc5RkRXQnpBR1IwV1VBMV93dlAwTDVZQ0pvMVpWMWU5QQ?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 3,
+            "zscore": -1.64,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-09",
           "return_pct": 3.41,
           "zscore": 0.89,
@@ -5986,45 +6025,6 @@
             "zscore": 0.18,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-19",
-          "return_pct": -3.77,
-          "zscore": -1.0,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -2.02,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "Australia loses 44,000 jobs as recession risk increases - Ticker News",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSlVvNzJzZnlkb29TQV9wWkdTLVV5eGo5a29YRFhYY2FlT3JFNkdQbU15Q0lYc2d2U194OVdyS0VCN3otWXMwQUlmdjkxY3lKaE1ocDN3VVVTWXpRNFBVZzdyWVZQQmlPTHhlUDFIWGp3LXdGZGxFOFdJd2tGdDRCTzNB?oc=5",
-              "sentiment": -0.735,
-              "relevance": 0.894,
-              "event_type": "macro"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Australia jobs slowdown raises recession risk and tempers rate hike outlook - Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTk4cmp1MW5RWTl6ZjBsT1lMQ3NnVGRuQ19uMG8zeUVnaE5BMWV1Q0JMd0Q1M3JEOVl6Wlk2bTBXR25lZDVPYnM4NVcwaGFtR2RHUnpwUkQ3MGZSZHdYSXRKcUxSLXJUcWhKWE93V1BtN01PZjFtZzViRlZNLUgzRG9YRzFIbTRmUzcyUVhXelczLUJDdFhyNkVLQ3g?oc=5",
-              "sentiment": -0.735,
-              "relevance": 0.894,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "The Inflation Fight May Be About to Turn Painful - WSJ",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM0taZlpLMjZNSHV5LVZIWktScXlHVHB3Ri1SMElOR3UycjRibjRfTUM1Y05nQW1SYkljelpjVkdkaGFXRVQyeHVpZTB1T1h1SWQwNHRPTUlTTUJFS0tFVHR1R0c5M1ZLWWlxYmN0aEVqSzZRYkROWlhqTEo2Q2daZEZ2S1lwaDAwRV9lU1lGcEgyM00yOTZBVW9MYw?oc=5",
-              "sentiment": -0.67,
-              "relevance": 0.868,
-              "event_type": "inflation"
-            }
-          ],
-          "coverage": {
-            "count": 48,
-            "zscore": 1.31,
-            "spike": false
-          }
         }
       ]
     }
@@ -6032,21 +6032,21 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-10",
-      "return_pct": -4.15,
-      "zscore": -0.69,
+      "return_pct": -5.98,
+      "zscore": -1.13,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
       "days_since_last_major": 0
     },
     "equity": {
-      "date": "2026-12-09",
-      "return_pct": 0.01,
-      "zscore": 0.11,
+      "date": "2026-12-10",
+      "return_pct": -1.61,
+      "zscore": -0.85,
       "max_abs_z_recent": 1.11,
       "recent_days": 10,
       "benchmark": "SPX",
-      "days_since_last_major": 1
+      "days_since_last_major": 0
     }
   }
 }
