@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:43:00+00:00",
+  "generated_at": "2026-12-11T15:37:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -515,17 +515,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.823,
+              "source": "googlenews_sol",
+              "title": "Mastercard, Stripe Aid Solana’s Post-Quantum Transition as Crypto Races to Address Threat - Bitcoin News",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTzNXXzFxSzdicVZuNmlCZDdQZE1WUVpudEk1ai1EWS1EazZVTFBTWWh6VHA1M1ZBNDMyZGhYWm9SY29NR0RnSzhQNWFmaGtUUENteEY4QmM2Y2s2cjBBSEF6WlhvY1hESlduN2ZNZXYxemFuMWZxbF91QjhWdldrbGQtaDhpNXJlNTJOaFppQkdvNzVBSTJvdEo1cWpjZlNNTDhfUGNTdFpMdG1acXdpcG9R?oc=5",
+              "sentiment": -0.527,
+              "relevance": 0.811,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 51,
-            "zscore": 0.36,
+            "count": 54,
+            "zscore": 0.54,
             "spike": false
           }
         },
@@ -756,12 +756,12 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.823,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
             }
           ],
           "coverage": {
@@ -1247,8 +1247,8 @@
             }
           ],
           "coverage": {
-            "count": 26,
-            "zscore": -0.36,
+            "count": 27,
+            "zscore": -0.31,
             "spike": false
           }
         },
@@ -1455,6 +1455,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-12-11",
+          "return_pct": -4.8,
+          "zscore": -2.68,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": 0.35,
+          "events": [
+            {
+              "source": "googlenews_energy",
+              "title": "FTSE 100 Falls Over 1% as Bank, Energy Stocks Lead Losses - Global Banking & Finance Review",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnh6V0ZlM0RCdjJDaWlHTUR4WGRIR0dPeWJzXzhEcldNZmgtSWxrNlprVEY4bi1xenVXR1h1U1RldFhDUmEzbWRPNUpOZ0lTdmpUTnBLRlhmQTJkQm1QUVMta01iR1JQazhEdGpyRngwRjBJeGVBb19yYzUtVkNsbGtQRXkteEdieEk0Wjc1bmt2LUk?oc=5",
+              "sentiment": -0.153,
+              "relevance": 0.661,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_energy",
+              "title": "Forget Exxon and Chevron. This Group of Energy Stocks is Crushing Them. - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdktvbnFpbmRpWEp6Z0swbElCbVB6VWZKenJzQi1ZY2pnVTNDa3h2a0g5NXFuR0F1N29RT3AxT3paVmV5M1BTaGlaX0pkU0F6dUFTZXlRb1lWQkloOWtiWmdISXlHNDB5Zm1Gd1JhVmxwa1YzOWhtM19GLThlSVlmSWp0MkR3X3A4T1QzVHktd2JHUE1jWmxpMWNwemliOEJVVTJnazdqZ0VhMk1PcXFwSUpB?oc=5",
+              "sentiment": -0.637,
+              "relevance": 0.655,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_energy",
+              "title": "Energy stocks fall, airlines rise as oil prices drop on growth concerns - Crypto Briefing",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNREJCTmxRWXA0UE10ZWVYLThMTE1PUFR0X3ZveWlza3ZSY2dNdFoxanQ5Qmh3T2QxdnpNelhuWE5lZXdtR21PUWltb3prRHkza2ZFS2JHTmExbkhtWGx3ZTZ2Y1NoSUwxYVRQendTdWlENVcxSllBb3R6SFRUYmdobi16bVREVWxpUFdNM2E5a193aVg3TmhCV3BVSXZRMG8?oc=5",
+              "sentiment": 0.382,
+              "relevance": 0.6,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 3,
+            "zscore": -0.78,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-11-18",
           "return_pct": -3.27,
           "zscore": -1.79,
@@ -1648,45 +1687,6 @@
             "zscore": 0.42,
             "spike": false
           }
-        },
-        {
-          "date": "2026-10-23",
-          "return_pct": 2.6,
-          "zscore": 1.84,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": -0.52,
-          "events": [
-            {
-              "source": "googlenews_energy",
-              "title": "European corporate earnings outlook improves as energy profits surge - The Economic Times",
-              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSWFZS3F5bVBEems3WmppT25tVl9kdHFYaUwyZG96TmN5Tl9uZl9WaUllSndtY0piOTFkN0F5UW54WnQ1OTdZQ2hlSW5UV0d0dnA4b21KcmNhZmFxU0pFOFdRWUVORWRyRnlYMzloUWlTYzRqZHhVS3dsNUtNVTIwbXF1UnRKaDdVZzRXck9VTXI0S1Q1WDA2VERhWWFFcUc5MWEtOXN0M1lyN0hZUThFcU5BNXZuTmlKdnh5US14NUFyWEpSZHUtYmwyWUFsd2dYRjFaalNDLWF5anJ3YWhTWTVuVWZvRTJwQTZCLVRBaERYWGUz0gH0AUFVX3lxTFBJYVlLcXltUER6azdaamlPbm1WX2R0cVhpTDJkb3pOY3lOX25mX1ZpSWVKd21jSmI5MWQ3QXlRbnhadDU5N1lDaGVJblRXR3R2cDhvbUpyY2FmYXFTSkU4V1FZRU5FZHJGeVgzOWhRaVNjNGpkeFVLd2w1S01VMjBtcXVSdEpoN1VnNFdyT1VNcjRLVDVYMDZURGFZYUVxRzkxYS05c3QzWXI3SFlROEVxTkE1dm5OaUp2eHlRLXg1QXJYSlJkdS1ibDJZQWx3Z1hGMVpqU0MtYXlqcndhaFNZNW5VZm9FMnBBNkItVEFoRFhYZTM?oc=5",
-              "sentiment": 0.778,
-              "relevance": 0.911,
-              "event_type": "earnings"
-            },
-            {
-              "source": "googlenews_energy",
-              "title": "7 Best Energy Stocks to Buy in 2026 | Investing - US News Money",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdmRrck9SdGc5NE15MU1sRHJIU2MxenBYd0N4M2QzMHIzSm56MUc1S1duYzhYZWlaY2YyUk03MVpkU2pDZDJVTkQ2dGVLRHhuNDZsV2hQNHlEVlc1eGJmM2ZPMWZrMlRGbDAwZ1JNLVN2azBMZFBrTjd3a0trS21tS2VvcC1scXZfSlp3?oc=5",
-              "sentiment": 0.743,
-              "relevance": 0.897,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_energy",
-              "title": "Sector Update: Energy Stocks Gain Late Afternoon - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObDktQmx1Nl9pLWhpcVlwSGxSeU04NnNydTkwR2tjNEt5M3Fwbk5za3pVMmpJYjQxeWp1T091bDBfSVJHc2pmU2pGc2I0bFRkYk9pQlZTVUw0T0FFY0NFRjRtRWdYdm9lQ3lMZ3pMV1JZVzhpeFpKaHc5Y2NlbWJaLUNlRHBYWGhmYWV0MzI4SDNRVXVBN2ZR?oc=5",
-              "sentiment": 0.67,
-              "relevance": 0.868,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 17,
-            "zscore": 0.63,
-            "spike": false
-          }
         }
       ]
     },
@@ -1720,12 +1720,12 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.823,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
             }
           ],
           "coverage": {
@@ -1961,17 +1961,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.823,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 7,
-            "zscore": 0.43,
+            "count": 6,
+            "zscore": 0.17,
             "spike": false
           }
         },
@@ -2443,12 +2443,12 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.823,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
             }
           ],
           "coverage": {
@@ -2684,17 +2684,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.823,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
             }
           ],
           "coverage": {
             "count": 21,
-            "zscore": 2.38,
+            "zscore": 2.39,
             "spike": false
           }
         },
@@ -2935,7 +2935,7 @@
           ],
           "coverage": {
             "count": 10,
-            "zscore": 0.21,
+            "zscore": 0.2,
             "spike": false
           }
         },
@@ -2974,7 +2974,7 @@
           ],
           "coverage": {
             "count": 12,
-            "zscore": 0.59,
+            "zscore": 0.58,
             "spike": false
           }
         },
@@ -3013,7 +3013,7 @@
           ],
           "coverage": {
             "count": 13,
-            "zscore": 0.81,
+            "zscore": 0.8,
             "spike": false
           }
         },
@@ -3052,7 +3052,7 @@
           ],
           "coverage": {
             "count": 10,
-            "zscore": -0.01,
+            "zscore": -0.02,
             "spike": false
           }
         },
@@ -3166,12 +3166,12 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.823,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
             }
           ],
           "coverage": {
@@ -3407,12 +3407,12 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.823,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
             }
           ],
           "coverage": {
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 63,
-            "zscore": 0.1,
+            "count": 64,
+            "zscore": 0.13,
             "spike": false
           }
         },
@@ -3937,8 +3937,8 @@
             }
           ],
           "coverage": {
-            "count": 70,
-            "zscore": 0.32,
+            "count": 69,
+            "zscore": 0.29,
             "spike": false
           }
         },
@@ -4130,17 +4130,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.823,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 2,
-            "zscore": -0.03,
+            "count": 3,
+            "zscore": 0.4,
             "spike": false
           }
         },
@@ -4371,12 +4371,12 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.823,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
             }
           ],
           "coverage": {
@@ -4588,6 +4588,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-12-11",
+          "return_pct": -4.88,
+          "zscore": -2.13,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": 0.35,
+          "events": [
+            {
+              "source": "googlenews_oilgas",
+              "title": "Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Since 1983 - EnergyNow.com",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0ZrZmdNT0dnbGhjMG5TeG9meG0wdEU2S01tSlFud1hOcnJ3Sk1Nc1IzenF1VktUbmZvNGZCaDVkMVNWRUFJTXdkQjRjRktrajhnQU5FUDdVSXBwYnBnaGQtcFZHZThwNEtUODl3aXlqd3A2MTl4bWlnYVJ4d0FtalNzR08xQXJIZ1k4MTlaNFRHMkVtRFpPekhYUmYwQUFqWW5F?oc=5",
+              "sentiment": -0.382,
+              "relevance": 0.753,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_oilgas",
+              "title": "Occidental Petroleum Stock Falls as Oil Retreats on Iran Funding Fight, IEA Outlook - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcldYcjFaUTlrZ3NOWDAxeUZIZnRobTlscDVfMGVFTGdRNlBGbGdqLVk0VHhQX2c1S1JEN1J0NGZXRFZwTzd1YjNFY1VBdEtQQ0RsdXJPZmR3Qm8yMHdyVWRpSEtvNUk4dzJfU0pUNmtEaV8xRkRCNk9aR0JFRTVhQllmOTQ2czVyVkQwcFR2LUVHVlJwY3pHOFY1N1NuZGtkcTZoZ1hjOGRPRGhQeVJCZnFvZkV6SGlBRS1iekxZSDM1Q1ExcUE5cEdXemF4aTM1XzBqOGptcG5jQmc?oc=5",
+              "sentiment": -0.382,
+              "relevance": 0.753,
+              "event_type": "geopolitical"
+            },
+            {
+              "source": "googlenews_oilgas",
+              "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up - Crude Oil Prices Today | OilPrice.com",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQndrUnRwVVo5SzVjZGFHcmlkUkVQX1VfWXFOSFNlV3FpTDFjNGl5ZnRLN3Rfb1dJZ3BWaUJjQXE1d2hTcndyeG5saGRmd3lrZ0luaU5DVi1OTmU1clZ0RXRJR2E4REZ6Sm41eXBqRnkzalZ5eGNhdF9wVnFqQWVSTWl0SGpVYTkxcXNNb0xpS1NtZFRNcmZMZTcwSFJwd3NrNlp5SNIBqgFBVV95cUxNMUE5TEJfdUw3azhCU1VXYnVTSE9lZEpPQS1XYnZia2ZyQzdGNTQtUnNrVFAxOXJ1UlZrWjhBVGhTWnB3Tm44amFyVUVVYnlRd2s3WEhFZ3dSVFhmYkJyTFV2VjdsMmJWay04Y0VfVzNWRFVubE1GY1ZTYUtNWTF1VjViMzZjaEZvU25FZ0pnRG92bWQwMnZ5RXlTX2JhOElkRnhablZnX1Jsdw?oc=5",
+              "sentiment": -0.572,
+              "relevance": 0.629,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 6,
+            "zscore": -1.17,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-11-18",
           "return_pct": -3.4,
           "zscore": -1.47,
@@ -4661,7 +4700,7 @@
           ],
           "coverage": {
             "count": 35,
-            "zscore": 0.85,
+            "zscore": 0.84,
             "spike": false
           }
         },
@@ -4700,7 +4739,7 @@
           ],
           "coverage": {
             "count": 58,
-            "zscore": 3.53,
+            "zscore": 3.51,
             "spike": true
           }
         },
@@ -4738,8 +4777,8 @@
             }
           ],
           "coverage": {
-            "count": 36,
-            "zscore": 1.17,
+            "count": 37,
+            "zscore": 1.26,
             "spike": false
           }
         },
@@ -4779,45 +4818,6 @@
           "coverage": {
             "count": 31,
             "zscore": 0.72,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-11-02",
-          "return_pct": -5.01,
-          "zscore": -3.36,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": -0.51,
-          "events": [
-            {
-              "source": "googlenews_oilgas",
-              "title": "3 Oil And Gas Stocks For Investors Watching Lower Crude Prices - Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc2FvVS1kbWFzNG1jNlRwS1liN202ZVBpYUMyd0dXaTVsZ2RZaFlfRldtd0NMODlwYmV1aTAyTkVmanNSVExVUU9GTUV4b2dpSkpKcFpKZXZyaTN1UXRsMWV1UWtxa2l4UG82WmR2SVFCQzhhQjdWeXhVWmVJSWFBOQ?oc=5",
-              "sentiment": -0.735,
-              "relevance": 0.894,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_oilgas",
-              "title": "3 Oil And Gas Stocks For Investors Watching Lower Crude Prices - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdlJSSUV4N1VZTGpQSWhpYmEwenFYZlVsWW5BNklpWTBfT3hhU0pSN2RZajRQWDN5SERoU3pnWmJWTVhwejBRakRmZDN4WFVwenZfamJVdlNFcE9jZ0Nxbmh1Wm9DWmgtQlp6YkpkeVZqU09ZR1pGNWRJRlBoZUQ0TGhiaWkwa0tFM1k0?oc=5",
-              "sentiment": -0.71,
-              "relevance": 0.884,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_oilgas",
-              "title": "3 Oil And Gas Stocks Retail Investors Are Watching As Crude Stays Above $126 - Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVlOYmhWbldyMnQ4dFNaNEhuc1liRmoxaHJBU2JNWXo1dXQyOW5JZ3lYVHFRZ3Q2QXQzTGhMdER6b0JiamRTQnBYbDBULVFIWDNCdllHejRlQVhnam9HNWpIeTQ2dko4QVlEWFM1NWlLclhieVZBRDJJcHJVSWtFaVQ1eWdmQ2hvdEFOMi1CTjlZNTRwLTJ2Qy04NERZSktwaUItcmZ2b2d0R3EyRlFKem43b1dmVjlBUjltUERDU0VNYVVX0gHKAUFVX3lxTE1mTVZpNkNjem1Vb09kUGI3Z2h6RGNfMjc2dDJ1eEVBXzlLWWdVNmxLLTdaZFFwcjJ5V1RIRXBmUUl0NzBTd3pQRzNnMXg5dW5qZGRlWWVfRkFNZ1FVeEo4RDJuRURUTHVqdkhkTHV2ZXFfSTNhSUM4aHRjZHNJcWZHLURFc1QzRUNuQldBV0Y2Yzg2NEFQbnBoTUl6RVMyQWVMUlpuYWlvZG9sSnJyV0gtaklIaVQ0MWxSNE1pd2ttSlpvYnlsbGluZUE?oc=5",
-              "sentiment": -0.572,
-              "relevance": 0.829,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 46,
-            "zscore": 2.5,
             "spike": false
           }
         }
@@ -5094,17 +5094,17 @@
               "event_type": "inflation"
             },
             {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.823,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+              "sentiment": -0.522,
+              "relevance": 0.809,
+              "event_type": "fed"
             }
           ],
           "coverage": {
             "count": 2,
-            "zscore": -0.33,
+            "zscore": -0.34,
             "spike": false
           }
         },
@@ -5143,7 +5143,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 1.24,
+            "zscore": 1.23,
             "spike": false
           }
         },
@@ -5181,8 +5181,8 @@
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -0.69,
+            "count": 2,
+            "zscore": -0.31,
             "spike": false
           }
         },
@@ -5422,8 +5422,8 @@
             }
           ],
           "coverage": {
-            "count": 80,
-            "zscore": 1.41,
+            "count": 79,
+            "zscore": 1.38,
             "spike": false
           }
         },
@@ -5461,8 +5461,8 @@
             }
           ],
           "coverage": {
-            "count": 48,
-            "zscore": 0.54,
+            "count": 49,
+            "zscore": 0.57,
             "spike": false
           }
         },
@@ -6032,21 +6032,21 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-11",
-      "return_pct": -0.38,
-      "zscore": 0.24,
+      "return_pct": -1.07,
+      "zscore": 0.08,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
       "days_since_last_major": 1
     },
     "equity": {
-      "date": "2026-12-10",
-      "return_pct": -2.91,
-      "zscore": -1.62,
+      "date": "2026-12-11",
+      "return_pct": 0.35,
+      "zscore": 0.37,
       "max_abs_z_recent": 1.62,
       "recent_days": 10,
       "benchmark": "SPX",
-      "days_since_last_major": 1
+      "days_since_last_major": 0
     }
   }
 }
