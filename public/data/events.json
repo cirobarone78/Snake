@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:55:00+00:00",
+  "generated_at": "2026-12-11T03:42:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,12 +10,28 @@
       "moves": [
         {
           "date": "2026-12-11",
-          "return_pct": -6.17,
-          "zscore": -1.18,
+          "return_pct": -7.39,
+          "zscore": -1.47,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -6.17,
+          "market_return_pct": -7.39,
           "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5",
+              "sentiment": -0.402,
+              "relevance": 0.761,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom - Forbes",
+              "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPY0tDNmw4R0xDWHY1T0pHZVBnSzBQTVhwcl9ic2Y0cTU3RzJZVFZhVWkwc2Vjd0FPUG9kRktIX29jNXI0Q2hDdlZBNFJ2OUZwSzNqZ1I5SnpibGVnV1QxSnFjS2NvZThrOWgwZnVMSnk2aDBSd3RleEpJX0RjY3BhUGxEWnhIWmlPN3hFc19Jbm9hZTluLUhqODhuU0dCYmJxV05RazU1bFlCdFFOWmtGeVp3cFNsRHJ3QnJFd2sxX3R6dzBMdG5fLUN0cmdveUNFVDl2bDllTE10VkFDdEdpbHI1V2QxZ2t5elJvbE9ZZko0cUQxcnJ2MXRhWXdBWG1YMXc?oc=5",
+              "sentiment": -0.402,
+              "relevance": 0.761,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_macro",
               "title": "Trump brags that the economy is booming. His dire warnings signal that he’s worried. - Politico",
@@ -23,27 +39,11 @@
               "sentiment": -0.751,
               "relevance": 0.7,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Strategy and Strive executives say Bitcoin's quantum threat is overblown: StoneX - The Block",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTjM1RWp1WVRLY3VfWkdjMWlLWDNlemtFQmZNYVo2bURod0MyemdVT3d4WGdVRkJGdVZTVU1PZmZWV1JLNHk4Wl9vY0M2aFRXOFphdDRxX3hyVmNROVlhd0Q2MHV5Rk5BWTFxSTR2aDZiZlVIY3hKYTB5S2hkemJ5engzalBXR0tuSEgwUHdkNGdPaGwyMGFWZFh6Q0czRzVKWmkwcnA4N1lSTFNNVjhyekZKLWEzbEJ3RWZkZFhR?oc=5",
-              "sentiment": -0.743,
-              "relevance": 0.697,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWVltZmo0bmRtU2ozOEVobW5wMG1qS000dTNGRXRvaTJqZ3pweDM3UG05SVhGb3RobmtMYWo0UVhRZGxvS3V6LUQ3VUFBVDMwRXgzM1hGckR5ajBaZWIzOWFGUTRRZXp4WnZtRVdVejNBOTM3eE9NRWdOZVdmVjZuMmNTa0drSXZlMjM4RW5zVVBtQ0Jqd2VoekRtZlYxaC1QU3E0RmoxMjl1UG1TZFNnMTZBTFhfOVdzeVUxN3pSRmh1bFlfV2lFdUp1VkxBcFdfTGVmNkpBZnY4RVhYd1RrMlFlLW9ERG1IUHFweUFpSUlGQUNndlVoRVQ4cndmVDhDcTd0aEM2Ny1hV3NITGxSWllR?oc=5",
-              "sentiment": -0.691,
-              "relevance": 0.676,
-              "event_type": "inflation"
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -3.54,
+            "count": 5,
+            "zscore": -3.44,
             "spike": false
           }
         },
@@ -81,8 +81,8 @@
             }
           ],
           "coverage": {
-            "count": 145,
-            "zscore": 0.43,
+            "count": 146,
+            "zscore": 0.46,
             "spike": false
           }
         },
@@ -198,8 +198,8 @@
             }
           ],
           "coverage": {
-            "count": 180,
-            "zscore": 1.64,
+            "count": 179,
+            "zscore": 1.61,
             "spike": false
           }
         },
@@ -492,12 +492,28 @@
       "moves": [
         {
           "date": "2026-12-11",
-          "return_pct": -6.16,
-          "zscore": -1.16,
+          "return_pct": -7.25,
+          "zscore": -1.4,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -6.17,
+          "market_return_pct": -7.39,
           "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5",
+              "sentiment": -0.402,
+              "relevance": 0.761,
+              "event_type": "inflation"
+            },
+            {
+              "source": "googlenews_sol",
+              "title": "Solana (SOL) vs Ethereum (ETH): DEX Battles, Quantum Resistance and Infrastructural Competitiveness - U.Today",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWkFaTEtzM3FLeGQ0bEd2M1k5ak5PWWluV2NyUEQ2em1QQ3RiamJVdTMzZFRvUnJmODFmVmhrT1ZFUEM2VTE0U1FkWWYtWFVfLWZ4X3JlRmNRaFV4LVdyQkxpSnZSYUZ6WDIwcFh5dDJmTXBNMXY5VDlpMnczejFBTWVFSEpLdk5INHBqQkNWWnJvb2FoVzJVRXRtU2pxcnNlNE15Z0xjMjJZTWVySklhS1ZrRTBQQS1mdlHSAb8BQVVfeXFMUEt2Zm9hU0w5LWVYbDdGN1hlMHgxQzdhZGJUaENxd1hYVU9objNOcGphbHNHTGVhUkUxY1hXdHVHbHBSR3pMWkZwT0p4djk4dkI3eGNBVG5pS094d0UxeHlZUXBpWFBmc25pVDhkMkpNaExta01oS21zMlRWMEZpNXRXUExCd3E3TDE0dXAxdTVGZWJYVlFfcmQ5YzQ2anN4cjlnVmRCdGI5OVhKTzMwQlhnTmVfZHM0a2RkcVV5emc?oc=5",
+              "sentiment": -0.382,
+              "relevance": 0.753,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_macro",
               "title": "Trump brags that the economy is booming. His dire warnings signal that he’s worried. - Politico",
@@ -505,27 +521,11 @@
               "sentiment": -0.751,
               "relevance": 0.7,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEplaDBvSnVwYThDZEduaTlLWmpqNXBDaHl0Rjd4N0lYNHFpRnh5SDVUUk1JdUg0RjVWZ2hIQ0M4TUVISmVzMUpRLUlndGJ2UGRwLU9VSjctdHFYeXY2U0otaHQ4SXE0UmljOU5wVTRsZk1FaHA0Q2JDX19Md2taZW12akh4V1pQVWkwaXlTX1lmZ28ybGlpem5EUk03YW9VS01ndDNBdVVwQQ?oc=5",
-              "sentiment": -0.586,
-              "relevance": 0.634,
-              "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.623,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -2.67,
+            "count": 2,
+            "zscore": -2.63,
             "spike": false
           }
         },
@@ -733,12 +733,20 @@
       "moves": [
         {
           "date": "2026-12-11",
-          "return_pct": -4.16,
-          "zscore": -0.84,
+          "return_pct": -5.93,
+          "zscore": -1.32,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -6.17,
+          "market_return_pct": -7.39,
           "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5",
+              "sentiment": -0.402,
+              "relevance": 0.761,
+              "event_type": "inflation"
+            },
             {
               "source": "googlenews_macro",
               "title": "Trump brags that the economy is booming. His dire warnings signal that he’s worried. - Politico",
@@ -754,14 +762,6 @@
               "sentiment": -0.586,
               "relevance": 0.634,
               "event_type": "inflation"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Stock Market Today: Economic Fears Stoke Vicious Selloff–and No Sector is Safe - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-              "sentiment": -0.557,
-              "relevance": 0.623,
-              "event_type": "other"
             }
           ],
           "coverage": {
@@ -1007,7 +1007,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.32,
+            "zscore": -0.31,
             "spike": false
           }
         },
@@ -1046,7 +1046,7 @@
           ],
           "coverage": {
             "count": 8,
-            "zscore": 0.37,
+            "zscore": 0.38,
             "spike": false
           }
         },
@@ -1442,8 +1442,8 @@
             }
           ],
           "coverage": {
-            "count": 93,
-            "zscore": 2.12,
+            "count": 92,
+            "zscore": 2.07,
             "spike": false
           }
         }
@@ -1808,7 +1808,7 @@
           ],
           "coverage": {
             "count": 10,
-            "zscore": 1.74,
+            "zscore": 1.75,
             "spike": false
           }
         },
@@ -1971,7 +1971,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 0.18,
+            "zscore": 0.17,
             "spike": false
           }
         },
@@ -2010,7 +2010,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": -0.09,
+            "zscore": -0.1,
             "spike": false
           }
         },
@@ -2211,8 +2211,8 @@
             }
           ],
           "coverage": {
-            "count": 27,
-            "zscore": 1.41,
+            "count": 28,
+            "zscore": 1.52,
             "spike": false
           }
         },
@@ -2693,8 +2693,8 @@
             }
           ],
           "coverage": {
-            "count": 20,
-            "zscore": 2.18,
+            "count": 21,
+            "zscore": 2.39,
             "spike": false
           }
         },
@@ -3176,7 +3176,7 @@
           ],
           "coverage": {
             "count": 2,
-            "zscore": -0.49,
+            "zscore": -0.5,
             "spike": false
           }
         },
@@ -3937,8 +3937,8 @@
             }
           ],
           "coverage": {
-            "count": 69,
-            "zscore": 0.29,
+            "count": 70,
+            "zscore": 0.32,
             "spike": false
           }
         },
@@ -4139,8 +4139,8 @@
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -0.46,
+            "count": 2,
+            "zscore": -0.03,
             "spike": false
           }
         },
@@ -5104,7 +5104,7 @@
           ],
           "coverage": {
             "count": 2,
-            "zscore": -0.32,
+            "zscore": -0.33,
             "spike": false
           }
         },
@@ -5143,7 +5143,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 1.23,
+            "zscore": 1.24,
             "spike": false
           }
         },
@@ -5259,8 +5259,8 @@
             }
           ],
           "coverage": {
-            "count": 7,
-            "zscore": 1.48,
+            "count": 8,
+            "zscore": 1.84,
             "spike": false
           }
         },
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 16,
-            "zscore": -0.5,
+            "count": 17,
+            "zscore": -0.48,
             "spike": false
           }
         },
@@ -5383,8 +5383,8 @@
             }
           ],
           "coverage": {
-            "count": 41,
-            "zscore": 0.23,
+            "count": 42,
+            "zscore": 0.26,
             "spike": false
           }
         },
@@ -5826,8 +5826,8 @@
             }
           ],
           "coverage": {
-            "count": 10,
-            "zscore": -1.27,
+            "count": 11,
+            "zscore": -1.21,
             "spike": false
           }
         },
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-11",
-      "return_pct": -6.17,
-      "zscore": -1.18,
+      "return_pct": -7.39,
+      "zscore": -1.47,
       "max_abs_z_recent": 4.48,
       "recent_days": 10,
       "benchmark": "BTC",
