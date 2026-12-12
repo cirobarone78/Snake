@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-11T00:58:19.703709+00:00",
+  "generated_at": "2026-12-12T00:58:28.862782+00:00",
   "title": "Paper trading",
   "disclaimer": "Portafogli VIRTUALI (paper trading): nessun denaro reale. Ordini simulati col modello di costi del progetto, eseguiti alla barra successiva. Non è consulenza finanziaria.",
   "scenarios": [
     {
       "scenario_id": "etf_top5",
       "initial_cash": 10000.0,
-      "equity": 6583.58,
+      "equity": 6332.34,
       "cash": 1250.38,
-      "return_pct": -34.16,
+      "return_pct": -36.68,
       "realized_pnl": -246.61,
       "fees_paid": 69.45,
       "fully_marked": true,
-      "last_processed": "2026-12-09",
+      "last_processed": "2026-12-10",
       "positions": [
         {
           "symbol": "ETH",
           "qty": 1.58330159,
           "avg_cost": 2431.4604,
-          "price": 1509.6072,
-          "value": 2390.16,
-          "pnl_pct": -37.91
+          "price": 1448.0616,
+          "value": 2292.72,
+          "pnl_pct": -40.44
         },
         {
           "symbol": "LINK",
           "qty": 389.15095281,
           "avg_cost": 11.9575,
-          "price": 7.5627,
-          "value": 2943.04,
-          "pnl_pct": -36.75
+          "price": 7.1675,
+          "value": 2789.24,
+          "pnl_pct": -40.06
         }
       ],
       "targets": {},
       "metrics": {
-        "sharpe": -2.55,
+        "sharpe": -2.77,
         "max_drawdown_pct": -45.59,
-        "time_underwater_pct": 90.5,
-        "n_days": 105
+        "time_underwater_pct": 90.6,
+        "n_days": 106
       },
       "curve": [
         {
@@ -462,6 +462,10 @@
         {
           "t": "2026-12-09",
           "v": 6583.58
+        },
+        {
+          "t": "2026-12-10",
+          "v": 6332.34
         }
       ],
       "recent_orders": [
@@ -550,37 +554,37 @@
     {
       "scenario_id": "large_100k",
       "initial_cash": 100000.0,
-      "equity": 83237.36,
+      "equity": 80682.68,
       "cash": 3985.8,
-      "return_pct": -16.76,
+      "return_pct": -19.32,
       "realized_pnl": 26254.04,
       "fees_paid": 2156.83,
       "fully_marked": true,
-      "last_processed": "2026-12-09",
+      "last_processed": "2026-12-10",
       "positions": [
         {
           "symbol": "ETH",
           "qty": 25.50772006,
           "avg_cost": 2389.0531,
-          "price": 1509.6072,
-          "value": 38506.64,
-          "pnl_pct": -36.81
+          "price": 1448.0616,
+          "value": 36936.75,
+          "pnl_pct": -39.39
         },
         {
           "symbol": "POL",
           "qty": 651751.88226161,
           "avg_cost": 0.0941,
-          "price": 0.0625,
-          "value": 40744.92,
-          "pnl_pct": -33.56
+          "price": 0.061,
+          "value": 39760.12,
+          "pnl_pct": -35.17
         }
       ],
       "targets": {},
       "metrics": {
-        "sharpe": -0.56,
+        "sharpe": -0.69,
         "max_drawdown_pct": -46.49,
-        "time_underwater_pct": 91.5,
-        "n_days": 153
+        "time_underwater_pct": 91.6,
+        "n_days": 154
       },
       "curve": [
         {
@@ -1198,6 +1202,10 @@
         {
           "t": "2026-12-09",
           "v": 83237.36
+        },
+        {
+          "t": "2026-12-10",
+          "v": 80682.68
         }
       ],
       "recent_orders": [
@@ -1286,37 +1294,37 @@
     {
       "scenario_id": "mid_10k",
       "initial_cash": 10000.0,
-      "equity": 8323.74,
+      "equity": 8068.27,
       "cash": 398.58,
-      "return_pct": -16.76,
+      "return_pct": -19.32,
       "realized_pnl": 2625.4,
       "fees_paid": 215.68,
       "fully_marked": true,
-      "last_processed": "2026-12-09",
+      "last_processed": "2026-12-10",
       "positions": [
         {
           "symbol": "ETH",
           "qty": 2.55077201,
           "avg_cost": 2389.0531,
-          "price": 1509.6072,
-          "value": 3850.66,
-          "pnl_pct": -36.81
+          "price": 1448.0616,
+          "value": 3693.68,
+          "pnl_pct": -39.39
         },
         {
           "symbol": "POL",
           "qty": 65175.18822616,
           "avg_cost": 0.0941,
-          "price": 0.0625,
-          "value": 4074.49,
-          "pnl_pct": -33.56
+          "price": 0.061,
+          "value": 3976.01,
+          "pnl_pct": -35.17
         }
       ],
       "targets": {},
       "metrics": {
-        "sharpe": -0.56,
+        "sharpe": -0.69,
         "max_drawdown_pct": -46.49,
-        "time_underwater_pct": 91.5,
-        "n_days": 153
+        "time_underwater_pct": 91.6,
+        "n_days": 154
       },
       "curve": [
         {
@@ -1934,6 +1942,10 @@
         {
           "t": "2026-12-09",
           "v": 8323.74
+        },
+        {
+          "t": "2026-12-10",
+          "v": 8068.27
         }
       ],
       "recent_orders": [
@@ -2022,37 +2034,37 @@
     {
       "scenario_id": "small_1k",
       "initial_cash": 1000.0,
-      "equity": 832.37,
+      "equity": 806.83,
       "cash": 39.86,
-      "return_pct": -16.76,
+      "return_pct": -19.32,
       "realized_pnl": 262.54,
       "fees_paid": 21.57,
       "fully_marked": true,
-      "last_processed": "2026-12-09",
+      "last_processed": "2026-12-10",
       "positions": [
         {
           "symbol": "ETH",
           "qty": 0.2550772,
           "avg_cost": 2389.0531,
-          "price": 1509.6072,
-          "value": 385.07,
-          "pnl_pct": -36.81
+          "price": 1448.0616,
+          "value": 369.37,
+          "pnl_pct": -39.39
         },
         {
           "symbol": "POL",
           "qty": 6517.51882262,
           "avg_cost": 0.0941,
-          "price": 0.0625,
-          "value": 407.45,
-          "pnl_pct": -33.56
+          "price": 0.061,
+          "value": 397.6,
+          "pnl_pct": -35.17
         }
       ],
       "targets": {},
       "metrics": {
-        "sharpe": -0.56,
+        "sharpe": -0.69,
         "max_drawdown_pct": -46.49,
-        "time_underwater_pct": 91.5,
-        "n_days": 153
+        "time_underwater_pct": 91.6,
+        "n_days": 154
       },
       "curve": [
         {
@@ -2670,6 +2682,10 @@
         {
           "t": "2026-12-09",
           "v": 832.37
+        },
+        {
+          "t": "2026-12-10",
+          "v": 806.83
         }
       ],
       "recent_orders": [
