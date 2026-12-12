@@ -1,29 +1,29 @@
 # 🧭 Screener narrative crypto
 
-_Foto del momento (snapshot: **2026-12-11 07:09 UTC**) — **non è una previsione.**_
+_Foto del momento (snapshot: **2026-12-12 07:08 UTC**) — **non è una previsione.**_
 
 ## 🔥 Narrative in forza ora
 
 | # | Narrativa | Segnale | Forza | 24h | Mcap | Coin guida |
 |--:|---|:-:|--:|--:|--:|---|
-| 1 | Binance Buildkey TGE | hot | 0.98 | +19.3% | $105M | fight-2, river, zkpass |
-| 2 | Remora Markets Tokenized rStocks | hot | 0.97 | +8.0% | $179M | nvidia-rstock-2, tradr-2x-long-sndk-daily-etf-rstock, alphabet-rstock |
-| 3 | Reality Ecosystem | hot | 0.96 | +6.8% | $205M | nvidia-rstock-2, spacex-reality-protocol, tradr-2x-long-sndk-daily-etf-rstock |
-| 4 | Fan Token | hot | 0.95 | +8.8% | $156M | fight-2, croatian-ff-fan-token, galatasaray-fan-token |
-| 5 | Tokenized Exchange-Traded Product (ETPs) | hot | 0.91 | +1.0% | $798M | sp500-xstock, nasdaq-xstock, semicon-bull-3x-etf-bstocks-tokenized-stock |
-| 6 | Tokenized Exchange-Traded Funds (ETFs) | hot | 0.91 | +1.0% | $798M | sp500-xstock, nasdaq-xstock, semicon-bull-3x-etf-bstocks-tokenized-stock |
-| 7 | Sports | hot | 0.91 | +3.4% | $264M | chiliz, fight-2, flow |
-| 8 | Synthetic Issuer | hot | 0.87 | +0.2% | $176M | stp-network, havven, uma |
+| 1 | Crypto-Backed Tokens | hot | 0.99 | +39.2% | $329M | wrapped-steth, wrapped-beacon-eth, wrapped-bitcoin |
+| 2 | Remora Markets Tokenized rStocks | hot | 0.97 | +9.1% | $195M | nvidia-rstock-2, tradr-2x-long-sndk-daily-etf-rstock, alphabet-rstock |
+| 3 | Echo Launchpad | hot | 0.97 | +10.9% | $144M | plasma, lab |
+| 4 | Reality Ecosystem | hot | 0.95 | +8.5% | $222M | nvidia-rstock-2, spacex-reality-protocol, tradr-2x-long-sndk-daily-etf-rstock |
+| 5 | Gaming Utility Token | hot | 0.93 | +7.6% | $393M | axie-infinity, the-sandbox, apecoin |
+| 6 | PolitiFi | hot | 0.92 | +5.1% | $317M | official-trump, melania-meme, constitutiondao |
+| 7 | Robinhood Chain Meme | hot | 0.91 | +6.2% | $152M | cash-cat, artificial-inu-3, degen-base |
+| 8 | Buidlpad Launchpad | hot | 0.90 | +3.2% | $218M | falcon-finance-ff, lombard-protocol, sahara-ai |
 
 ## 📉 In calo / rischio ora
 
 | Narrativa | 24h | Mcap | Coin guida |
 |---|--:|--:|---|
-| Venice Ecosystem | -13.1% | $1.2B | venice-token, diem, dolphin-2 |
-| Gaming Utility Token | -10.8% | $365M | axie-infinity, the-sandbox, apecoin |
-| Buidlpad Launchpad | -10.4% | $212M | falcon-finance-ff, lombard-protocol, sahara-ai |
-| Parallelized EVM | -9.6% | $446M | sei-network, monad, pharos-network |
-| Echo Launchpad | -9.4% | $129M | plasma, lab |
+| Superstate Ecosystem | -5.1% | $758M | superstate-short-duration-us-government-securities-fund-ustb, superstate-uscc |
+| Fan Token | -4.8% | $150M | fight-2, croatian-ff-fan-token, galatasaray-fan-token |
+| AI Agents | -3.6% | $2.3B | venice-token, fetch-ai, kite-2 |
+| Murad Picks | -3.5% | $287M | spx6900, popcat, mog-coin |
+| Bitcoin Sidechains | -2.6% | $785M | blockstack, starknet, merlin-chain |
 
 ---
 > **Forza** = mossa 24h + turnover (volume/market-cap), robusta agli outlier; micro-cap filtrate come rumore. Questa è la **rotazione attuale**, non una previsione: il potere predittivo storico richiede l'accumulo della history (in corso).
