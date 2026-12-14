@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:10:12.676931+00:00",
+  "generated_at": "2026-12-14T07:19:41.141514+00:00",
   "title": "Rotazione ETF settoriali — regola dichiaratamente non predittiva",
   "status": "ok",
   "status_reason": null,
@@ -13,7 +13,7 @@
   "confidence_threshold": null,
   "confidence_threshold_note": "Soglia D7 disattivata: richiedeva una probabilità calibrata, che non esiste sotto questa regola (ADR-036).",
   "disclaimer": "Portafoglio VIRTUALE (paper trading): nessun denaro reale, nessuna raccomandazione di acquisto o vendita. La regola di selezione è stata misurata come NON predittiva (ADR-034): serve a validare l'infrastruttura di misura, non a generare rendimento.",
-  "as_of": "2026-12-04 05:00:00+00:00",
+  "as_of": "2026-12-11 05:00:00+00:00",
   "benchmark": "SPY",
   "regime": "bear_high_vol",
   "horizons": [
@@ -26,15 +26,15 @@
   "items": [
     {
       "rank": 1,
-      "asset": "CYBER",
-      "ticker": "CIBR",
-      "name": "Cybersecurity (CIBR)",
+      "asset": "STAPLES",
+      "ticker": "XLP",
+      "name": "Consumer Staples (XLP)",
       "selected": true,
       "target_weight": 0.2,
-      "selection_score": 0.220741,
+      "selection_score": 0.149237,
       "selection_rank_pct": 1.0,
-      "realized_vol_60": 0.4141,
-      "close": 111.47,
+      "realized_vol_60": 0.1835,
+      "close": 89.28,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -46,7 +46,7 @@
           "direction": "positive"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
       "rank": 2,
@@ -55,10 +55,10 @@
       "name": "Health Care (XLV)",
       "selected": true,
       "target_weight": 0.2,
-      "selection_score": 0.160193,
+      "selection_score": 0.140012,
       "selection_rank_pct": 0.95,
-      "realized_vol_60": 0.1918,
-      "close": 185.38,
+      "realized_vol_60": 0.197,
+      "close": 179.46,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -70,19 +70,19 @@
           "direction": "positive"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
       "rank": 3,
-      "asset": "STAPLES",
-      "ticker": "XLP",
-      "name": "Consumer Staples (XLP)",
+      "asset": "CYBER",
+      "ticker": "CIBR",
+      "name": "Cybersecurity (CIBR)",
       "selected": true,
       "target_weight": 0.2,
-      "selection_score": 0.158897,
+      "selection_score": 0.116972,
       "selection_rank_pct": 0.9,
-      "realized_vol_60": 0.1806,
-      "close": 92.62,
+      "realized_vol_60": 0.4217,
+      "close": 106.08,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -94,7 +94,7 @@
           "direction": "positive"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
       "rank": 4,
@@ -103,10 +103,10 @@
       "name": "Consumer Discretionary (XLY)",
       "selected": true,
       "target_weight": 0.2,
-      "selection_score": 0.110596,
+      "selection_score": 0.109966,
       "selection_rank_pct": 0.85,
-      "realized_vol_60": 0.2269,
-      "close": 119.95,
+      "realized_vol_60": 0.2314,
+      "close": 115.27,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -118,19 +118,19 @@
           "direction": "positive"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
       "rank": 5,
-      "asset": "UTILITIES",
-      "ticker": "XLU",
-      "name": "Utilities (XLU)",
+      "asset": "DEFENSE",
+      "ticker": "ITA",
+      "name": "Aerospace & Defense (ITA)",
       "selected": true,
       "target_weight": 0.2,
-      "selection_score": 0.089,
+      "selection_score": 0.101562,
       "selection_rank_pct": 0.8,
-      "realized_vol_60": 0.1517,
-      "close": 44.41,
+      "realized_vol_60": 0.249,
+      "close": 73.34,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -142,67 +142,19 @@
           "direction": "positive"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
       "rank": 6,
-      "asset": "BIOTECH",
-      "ticker": "XBI",
-      "name": "Biotech (XBI)",
-      "selected": false,
-      "target_weight": 0.0,
-      "selection_score": 0.085781,
-      "selection_rank_pct": 0.75,
-      "realized_vol_60": 0.3636,
-      "close": 164.49,
-      "regime": "bear_high_vol",
-      "probability_outperform": null,
-      "expected_excess_return": null,
-      "expected_volatility": null,
-      "confidence": "not_applicable",
-      "top_factors": [
-        {
-          "name": "rel_ret_60",
-          "direction": "positive"
-        }
-      ],
-      "freshness_days": 3.09
-    },
-    {
-      "rank": 7,
-      "asset": "MATERIALS",
-      "ticker": "XLB",
-      "name": "Materials (XLB)",
-      "selected": false,
-      "target_weight": 0.0,
-      "selection_score": 0.077691,
-      "selection_rank_pct": 0.7,
-      "realized_vol_60": 0.1891,
-      "close": 52.59,
-      "regime": "bear_high_vol",
-      "probability_outperform": null,
-      "expected_excess_return": null,
-      "expected_volatility": null,
-      "confidence": "not_applicable",
-      "top_factors": [
-        {
-          "name": "rel_ret_60",
-          "direction": "positive"
-        }
-      ],
-      "freshness_days": 3.09
-    },
-    {
-      "rank": 8,
       "asset": "REALESTATE",
       "ticker": "XLRE",
       "name": "Real Estate (XLRE)",
       "selected": false,
       "target_weight": 0.0,
-      "selection_score": 0.075974,
-      "selection_rank_pct": 0.65,
-      "realized_vol_60": 0.1602,
-      "close": 44.36,
+      "selection_score": 0.096067,
+      "selection_rank_pct": 0.75,
+      "realized_vol_60": 0.1635,
+      "close": 43.57,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -214,19 +166,67 @@
           "direction": "positive"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
+    },
+    {
+      "rank": 7,
+      "asset": "UTILITIES",
+      "ticker": "XLU",
+      "name": "Utilities (XLU)",
+      "selected": false,
+      "target_weight": 0.0,
+      "selection_score": 0.083107,
+      "selection_rank_pct": 0.7,
+      "realized_vol_60": 0.1618,
+      "close": 41.81,
+      "regime": "bear_high_vol",
+      "probability_outperform": null,
+      "expected_excess_return": null,
+      "expected_volatility": null,
+      "confidence": "not_applicable",
+      "top_factors": [
+        {
+          "name": "rel_ret_60",
+          "direction": "positive"
+        }
+      ],
+      "freshness_days": 3.1
+    },
+    {
+      "rank": 8,
+      "asset": "COMMSERV",
+      "ticker": "XLC",
+      "name": "Communication Svcs (XLC)",
+      "selected": false,
+      "target_weight": 0.0,
+      "selection_score": 0.063916,
+      "selection_rank_pct": 0.65,
+      "realized_vol_60": 0.2354,
+      "close": 110.98,
+      "regime": "bear_high_vol",
+      "probability_outperform": null,
+      "expected_excess_return": null,
+      "expected_volatility": null,
+      "confidence": "not_applicable",
+      "top_factors": [
+        {
+          "name": "rel_ret_60",
+          "direction": "positive"
+        }
+      ],
+      "freshness_days": 3.1
     },
     {
       "rank": 9,
-      "asset": "DEFENSE",
-      "ticker": "ITA",
-      "name": "Aerospace & Defense (ITA)",
+      "asset": "BIOTECH",
+      "ticker": "XBI",
+      "name": "Biotech (XBI)",
       "selected": false,
       "target_weight": 0.0,
-      "selection_score": 0.043487,
+      "selection_score": 0.060722,
       "selection_rank_pct": 0.6,
-      "realized_vol_60": 0.24,
-      "close": 73.17,
+      "realized_vol_60": 0.3675,
+      "close": 156.33,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -238,19 +238,19 @@
           "direction": "positive"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
       "rank": 10,
-      "asset": "INDUSTRIAL",
-      "ticker": "XLI",
-      "name": "Industrials (XLI)",
+      "asset": "MATERIALS",
+      "ticker": "XLB",
+      "name": "Materials (XLB)",
       "selected": false,
       "target_weight": 0.0,
-      "selection_score": 0.040147,
+      "selection_score": 0.060617,
       "selection_rank_pct": 0.55,
-      "realized_vol_60": 0.2118,
-      "close": 170.65,
+      "realized_vol_60": 0.2093,
+      "close": 49.86,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -262,7 +262,7 @@
           "direction": "positive"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
       "rank": 11,
@@ -271,10 +271,10 @@
       "name": "Financials (XLF)",
       "selected": false,
       "target_weight": 0.0,
-      "selection_score": 0.032999,
+      "selection_score": 0.048198,
       "selection_rank_pct": 0.5,
-      "realized_vol_60": 0.1747,
-      "close": 56.45,
+      "realized_vol_60": 0.1803,
+      "close": 54.31,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -286,67 +286,43 @@
           "direction": "positive"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
       "rank": 12,
+      "asset": "INDUSTRIAL",
+      "ticker": "XLI",
+      "name": "Industrials (XLI)",
+      "selected": false,
+      "target_weight": 0.0,
+      "selection_score": 0.043031,
+      "selection_rank_pct": 0.45,
+      "realized_vol_60": 0.2271,
+      "close": 163.53,
+      "regime": "bear_high_vol",
+      "probability_outperform": null,
+      "expected_excess_return": null,
+      "expected_volatility": null,
+      "confidence": "not_applicable",
+      "top_factors": [
+        {
+          "name": "rel_ret_60",
+          "direction": "positive"
+        }
+      ],
+      "freshness_days": 3.1
+    },
+    {
+      "rank": 13,
       "asset": "ENERGY",
       "ticker": "XLE",
       "name": "Energy (XLE)",
       "selected": false,
       "target_weight": 0.0,
-      "selection_score": 0.01152,
-      "selection_rank_pct": 0.45,
-      "realized_vol_60": 0.25,
-      "close": 62.91,
-      "regime": "bear_high_vol",
-      "probability_outperform": null,
-      "expected_excess_return": null,
-      "expected_volatility": null,
-      "confidence": "not_applicable",
-      "top_factors": [
-        {
-          "name": "rel_ret_60",
-          "direction": "positive"
-        }
-      ],
-      "freshness_days": 3.09
-    },
-    {
-      "rank": 13,
-      "asset": "COMMSERV",
-      "ticker": "XLC",
-      "name": "Communication Svcs (XLC)",
-      "selected": false,
-      "target_weight": 0.0,
-      "selection_score": 0.008943,
+      "selection_score": -0.009503,
       "selection_rank_pct": 0.4,
-      "realized_vol_60": 0.2329,
-      "close": 108.03,
-      "regime": "bear_high_vol",
-      "probability_outperform": null,
-      "expected_excess_return": null,
-      "expected_volatility": null,
-      "confidence": "not_applicable",
-      "top_factors": [
-        {
-          "name": "rel_ret_60",
-          "direction": "positive"
-        }
-      ],
-      "freshness_days": 3.09
-    },
-    {
-      "rank": 14,
-      "asset": "OILGAS",
-      "ticker": "XOP",
-      "name": "Oil & Gas E&P (XOP)",
-      "selected": false,
-      "target_weight": 0.0,
-      "selection_score": -0.082104,
-      "selection_rank_pct": 0.35,
-      "realized_vol_60": 0.3076,
-      "close": 171.53,
+      "realized_vol_60": 0.259,
+      "close": 58.82,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -358,19 +334,19 @@
           "direction": "negative"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
-      "rank": 15,
+      "rank": 14,
       "asset": "ROBOTICS",
       "ticker": "BOTZ",
       "name": "Robotics & AI (BOTZ)",
       "selected": false,
       "target_weight": 0.0,
-      "selection_score": -0.088848,
-      "selection_rank_pct": 0.3,
-      "realized_vol_60": 0.3451,
-      "close": 30.39,
+      "selection_score": -0.083632,
+      "selection_rank_pct": 0.35,
+      "realized_vol_60": 0.3546,
+      "close": 29.62,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -382,19 +358,19 @@
           "direction": "negative"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
-      "rank": 16,
+      "rank": 15,
       "asset": "TECH",
       "ticker": "XLK",
       "name": "Technology (XLK)",
       "selected": false,
       "target_weight": 0.0,
-      "selection_score": -0.093905,
-      "selection_rank_pct": 0.25,
-      "realized_vol_60": 0.4056,
-      "close": 160.81,
+      "selection_score": -0.096283,
+      "selection_rank_pct": 0.3,
+      "realized_vol_60": 0.4129,
+      "close": 156.07,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -406,19 +382,19 @@
           "direction": "negative"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
-      "rank": 17,
+      "rank": 16,
       "asset": "GOLD_MINERS",
       "ticker": "GDX",
       "name": "Gold Miners (GDX)",
       "selected": false,
       "target_weight": 0.0,
-      "selection_score": -0.100274,
-      "selection_rank_pct": 0.2,
-      "realized_vol_60": 0.5088,
-      "close": 82.86,
+      "selection_score": -0.105002,
+      "selection_rank_pct": 0.25,
+      "realized_vol_60": 0.5227,
+      "close": 78.86,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -430,7 +406,31 @@
           "direction": "negative"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
+    },
+    {
+      "rank": 17,
+      "asset": "OILGAS",
+      "ticker": "XOP",
+      "name": "Oil & Gas E&P (XOP)",
+      "selected": false,
+      "target_weight": 0.0,
+      "selection_score": -0.107441,
+      "selection_rank_pct": 0.2,
+      "realized_vol_60": 0.3117,
+      "close": 157.24,
+      "regime": "bear_high_vol",
+      "probability_outperform": null,
+      "expected_excess_return": null,
+      "expected_volatility": null,
+      "confidence": "not_applicable",
+      "top_factors": [
+        {
+          "name": "rel_ret_60",
+          "direction": "negative"
+        }
+      ],
+      "freshness_days": 3.1
     },
     {
       "rank": 18,
@@ -439,10 +439,10 @@
       "name": "Clean Energy (ICLN)",
       "selected": false,
       "target_weight": 0.0,
-      "selection_score": -0.111838,
+      "selection_score": -0.114963,
       "selection_rank_pct": 0.15,
-      "realized_vol_60": 0.2996,
-      "close": 15.17,
+      "realized_vol_60": 0.3007,
+      "close": 14.4,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -454,7 +454,7 @@
           "direction": "negative"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
       "rank": 19,
@@ -463,10 +463,10 @@
       "name": "Semiconductors (SMH)",
       "selected": false,
       "target_weight": 0.0,
-      "selection_score": -0.176397,
+      "selection_score": -0.165422,
       "selection_rank_pct": 0.1,
-      "realized_vol_60": 0.6315,
-      "close": 440.79,
+      "realized_vol_60": 0.6404,
+      "close": 427.03,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -478,7 +478,7 @@
           "direction": "negative"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     },
     {
       "rank": 20,
@@ -487,10 +487,10 @@
       "name": "Uranium/Nuclear (URA)",
       "selected": false,
       "target_weight": 0.0,
-      "selection_score": -0.293573,
+      "selection_score": -0.255403,
       "selection_rank_pct": 0.05,
-      "realized_vol_60": 0.4674,
-      "close": 30.13,
+      "realized_vol_60": 0.4684,
+      "close": 28.67,
       "regime": "bear_high_vol",
       "probability_outperform": null,
       "expected_excess_return": null,
@@ -502,10 +502,210 @@
           "direction": "negative"
         }
       ],
-      "freshness_days": 3.09
+      "freshness_days": 3.1
     }
   ],
   "past_predictions": [
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "HEALTH",
+      "horizon_days": 20,
+      "selected": true,
+      "selection_rank": 1,
+      "excess_return": 0.022166,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "STAPLES",
+      "horizon_days": 20,
+      "selected": true,
+      "selection_rank": 2,
+      "excess_return": 0.045554,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "ENERGY",
+      "horizon_days": 20,
+      "selected": true,
+      "selection_rank": 3,
+      "excess_return": 0.033363,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "MATERIALS",
+      "horizon_days": 20,
+      "selected": true,
+      "selection_rank": 4,
+      "excess_return": 0.014817,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "DISCRETIONARY",
+      "horizon_days": 20,
+      "selected": true,
+      "selection_rank": 5,
+      "excess_return": 0.017118,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "GOLD_MINERS",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 6,
+      "excess_return": -0.0424,
+      "outperformed": false,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "UTILITIES",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 7,
+      "excess_return": 0.043125,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "FINANCE",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 8,
+      "excess_return": 0.003324,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "REALESTATE",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 9,
+      "excess_return": 0.023562,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "OILGAS",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 10,
+      "excess_return": -0.000207,
+      "outperformed": false,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "BIOTECH",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 11,
+      "excess_return": 0.080935,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "COMMSERV",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 12,
+      "excess_return": 0.068104,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "CLEANENERGY",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 13,
+      "excess_return": -0.080452,
+      "outperformed": false,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "CYBER",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 14,
+      "excess_return": 0.201581,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "INDUSTRIAL",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 15,
+      "excess_return": 0.045309,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "TECH",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 16,
+      "excess_return": -0.026343,
+      "outperformed": false,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "DEFENSE",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 17,
+      "excess_return": 0.062155,
+      "outperformed": true,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "ROBOTICS",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 18,
+      "excess_return": -0.02198,
+      "outperformed": false,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "SEMIS",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 19,
+      "excess_return": -0.06835,
+      "outperformed": false,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "emitted_at": "2026-11-09T07:08:45.874339+00:00",
+      "asset": "URANIUM",
+      "horizon_days": 20,
+      "selected": false,
+      "selection_rank": 20,
+      "excess_return": -0.066099,
+      "outperformed": false,
+      "resolved_price_date": "2026-12-07T05:00:00+00:00"
+    },
     {
       "emitted_at": "2026-11-02T07:09:19.397383+00:00",
       "asset": "OILGAS",
@@ -905,206 +1105,6 @@
       "excess_return": 0.073924,
       "outperformed": true,
       "resolved_price_date": "2026-11-20T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "GOLD_MINERS",
-      "horizon_days": 20,
-      "selected": true,
-      "selection_rank": 1,
-      "excess_return": -0.057571,
-      "outperformed": false,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "ENERGY",
-      "horizon_days": 20,
-      "selected": true,
-      "selection_rank": 2,
-      "excess_return": -0.036431,
-      "outperformed": false,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "OILGAS",
-      "horizon_days": 20,
-      "selected": true,
-      "selection_rank": 3,
-      "excess_return": -0.066118,
-      "outperformed": false,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "CYBER",
-      "horizon_days": 20,
-      "selected": true,
-      "selection_rank": 4,
-      "excess_return": -0.026617,
-      "outperformed": false,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "HEALTH",
-      "horizon_days": 20,
-      "selected": true,
-      "selection_rank": 5,
-      "excess_return": 0.080335,
-      "outperformed": true,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "STAPLES",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 6,
-      "excess_return": 0.065618,
-      "outperformed": true,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "COMMSERV",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 7,
-      "excess_return": -0.003141,
-      "outperformed": false,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "DISCRETIONARY",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 8,
-      "excess_return": 0.078503,
-      "outperformed": true,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "TECH",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 9,
-      "excess_return": -0.060257,
-      "outperformed": false,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "MATERIALS",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 10,
-      "excess_return": 0.037361,
-      "outperformed": true,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "FINANCE",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 11,
-      "excess_return": 0.068551,
-      "outperformed": true,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "ROBOTICS",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 12,
-      "excess_return": -0.042575,
-      "outperformed": false,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "BIOTECH",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 13,
-      "excess_return": 0.054802,
-      "outperformed": true,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "REALESTATE",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 14,
-      "excess_return": 0.064054,
-      "outperformed": true,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "SEMIS",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 15,
-      "excess_return": -0.086626,
-      "outperformed": false,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "INDUSTRIAL",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 16,
-      "excess_return": 0.017715,
-      "outperformed": true,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "UTILITIES",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 17,
-      "excess_return": 0.054989,
-      "outperformed": true,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "CLEANENERGY",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 18,
-      "excess_return": -0.020209,
-      "outperformed": false,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "DEFENSE",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 19,
-      "excess_return": 0.03775,
-      "outperformed": true,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "emitted_at": "2026-10-19T14:20:02.885430+00:00",
-      "asset": "URANIUM",
-      "horizon_days": 20,
-      "selected": false,
-      "selection_rank": 20,
-      "excess_return": -0.089692,
-      "outperformed": false,
-      "resolved_price_date": "2026-11-13T05:00:00+00:00"
     }
   ]
 }
