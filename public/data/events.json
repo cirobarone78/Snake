@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:37:00+00:00",
+  "generated_at": "2026-12-14T18:41:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -1007,7 +1007,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.32,
+            "zscore": -0.33,
             "spike": false
           }
         },
@@ -2419,6 +2419,45 @@
       "universe": "equity",
       "moves": [
         {
+          "date": "2026-12-14",
+          "return_pct": 1.42,
+          "zscore": 1.64,
+          "classification": "asset-specific",
+          "severity": "notable",
+          "market_return_pct": -0.35,
+          "events": [
+            {
+              "source": "googlenews_utilities",
+              "title": "Malaysian power sector now attractive following correction, says analyst - The Edge Malaysia",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GS1dNMWozUWxYSkptYkNmUnNnVGtSY3FnSUZWVHJjNUpBLUZnUS1NQy1iTEJWSXZsdXJ1bXFFMzhKQTN4RlU2azFCYnJOaDEx?oc=5",
+              "sentiment": 0.44,
+              "relevance": 0.776,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Fed’s Musalem: US economy strong enough for higher interest rates - Crypto Briefing",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHlDV3dhOVlDWlZTS1hNM2RyellTZGRkdGFwUGgyVHZMczVBUTM4ckZHbUc3UnoySkZvbGs0UnRSZjRoQXlBbHhTckcyUXd4aWlZUmkxTGUwZ3dTRXNsSnRKQkctallyWjlCVnY1WnZOc0NoNnNaajZ5Ql9VVjJvV0lTeXJWNE1GX1N2SkcxOU96cGRQOGc?oc=5",
+              "sentiment": 0.743,
+              "relevance": 0.538,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjdNVm9vbkY4dVVYeTZZRmZKY3FHbTRBLXFCRERrUE1lRFotTU5kdzRWSUNjSzJmZlZHT21nMU1jOWRISWpTRFRxXzJoamFwNVFvQUtwMHRVSHg3TUlSOHlvdGpYbmFYcGFVVE5Rc2dISFlqQ3dnRlBOeUhfNVFNSTdVMWFfQ2w0WDVHdHdmY1FKUFYxNEpQM0ZfTjRJTWFHYWs3dTlWYmlFUkw5SnhGSE9MV3g?oc=5",
+              "sentiment": 0.727,
+              "relevance": 0.534,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 1,
+            "zscore": -0.71,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-11",
           "return_pct": -2.5,
           "zscore": -2.94,
@@ -2492,7 +2531,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.16,
+            "zscore": 0.14,
             "spike": false
           }
         },
@@ -2612,45 +2651,6 @@
             "zscore": -0.32,
             "spike": false
           }
-        },
-        {
-          "date": "2026-10-19",
-          "return_pct": -2.01,
-          "zscore": -2.0,
-          "classification": "asset-specific",
-          "severity": "notable",
-          "market_return_pct": 0.41,
-          "events": [
-            {
-              "source": "googlenews_utilities",
-              "title": "Canadian utility stocks offering the greatest potential upside - The Globe and Mail",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGMya3NMUUhBRGtjT2pLMy1rc3NTTGZzYlNMT0RpaGlsSTJTS0N3ZS03dlkwNEV0QURsU3NDZUxDV1o4QUl4NzVzSHpEV0xEUmxGVlBRelBrbmNiUFJwZjJVU3dKcEw2VFBSX0t1WWFua3hnZkN2R3RtNGlVSV84UXF0RG1vTGw5WXRCSk8wazlPRjRydWwxU2Z4dEpfU0pCVDdWRnFyNVRWWFBqc0dWZ1dsOWROTk9QMzBHQXZCT2l4bG1qUzJzYVdHWXYyMVJqc19kX0RkNkk0MkFxQlpv?oc=5",
-              "sentiment": 0.637,
-              "relevance": 0.6,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_utilities",
-              "title": "Is Energias de Portugal (EDPFY) Stock Outpacing Its Utilities Peers This Year? - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGdtRk92aFcxZldRMGVyeDZGRUJDNTJudExxRC1VaV96dy04aktBc2NVOThGSHBkLWR4VmF5R2hhWEJGZmVUV3Foa0Z4RnRZa2xacjZuRXAyNl9wekVMVUwwWjFjdlliWk1VdkpSMHRLdmp0cWxaRDF1ektTMEM5RUx4TDFtbnNWTlI5S3pvV1F1WkhSeDhZYU1GYXc2VXRWd2ZPeDkxMA?oc=5",
-              "sentiment": 0.0,
-              "relevance": 0.6,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_utilities",
-              "title": "S&P 500 Utilities (Sector) Top (^SPXTU5UN) charts, data and news - Yahoo Finance Australia",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RWUl4Z1hid2dqYzZDanhOd1FTOEhhMHdGTjJnS2x4ZEhDNW1UY24xQW5QUGkyNXZvSGRDMm9xVTg5dzQyWnBMdHd6THRqZ0t0cnVLS0Y3N0VDTTA?oc=5",
-              "sentiment": 0.202,
-              "relevance": 0.6,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 6,
-            "zscore": 1.19,
-            "spike": false
-          }
         }
       ]
     },
@@ -2693,8 +2693,8 @@
             }
           ],
           "coverage": {
-            "count": 22,
-            "zscore": 2.51,
+            "count": 23,
+            "zscore": 2.7,
             "spike": true
           }
         },
@@ -3416,9 +3416,9 @@
             }
           ],
           "coverage": {
-            "count": 16,
-            "zscore": 2.56,
-            "spike": true
+            "count": 15,
+            "zscore": 2.3,
+            "spike": false
           }
         },
         {
@@ -4139,8 +4139,8 @@
             }
           ],
           "coverage": {
-            "count": 4,
-            "zscore": 0.8,
+            "count": 3,
+            "zscore": 0.37,
             "spike": false
           }
         },
@@ -5625,7 +5625,7 @@
           ],
           "coverage": {
             "count": 33,
-            "zscore": 1.78,
+            "zscore": 1.79,
             "spike": false
           }
         },
@@ -5792,6 +5792,45 @@
       "name": "Gold Miners (GDX)",
       "universe": "equity",
       "moves": [
+        {
+          "date": "2026-12-14",
+          "return_pct": -2.95,
+          "zscore": -0.74,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": -0.35,
+          "events": [
+            {
+              "source": "googlenews_gold_miners",
+              "title": "How to read jurisdiction risk in junior mining stocks - Kitco",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT1Ayd0Z3eEF6a1pER1JfSDE2b1RrcHd5SUVrdks5UGF1SDVIeDZHdl9QeU9EWkVITGMyNnJGUTB1LTZQN3EyVmFDbGdoUWRuMkZUQVJsOEUwY3N4QWdxWV9FRFJyVnpFeWo2R1didEZIcEgta215dHRsNkdRVG1mclQ0aFJPaTRCdGZqLWJpalhXZw?oc=5",
+              "sentiment": -0.273,
+              "relevance": 0.709,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_gold_miners",
+              "title": "Goldman Sachs Calls Buy on Chinese Gold Miners: Sees Gold Back at $5,600 by 2028, HK$170 Target for Zijin Gold International - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mcWNtTDVUWUNvOEs2TFQ3OXY5bnVQTUw4bGFqdmxfUTVmMUxFQndBbkhFbV9sOTI2QlhpZ0FhYk9VVmRObDNQeFJFZjYtUmZyYzE3MllBTVNITlBkMzVuVWExdnItZ0FfNzY5aFlKZEVPbGdjTWc?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_gold_miners",
+              "title": "Amex Gold Mining Inc. (AMX): Looking Beyond the Beta — Understanding High-Volatility Exposure and Its Trade-Offs for Investors - kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeG1OSVBPdjZ3aVozYWxwcEcybUlRZ1pmZ3ZfQlpxTm54dlFuWUxMWE1sQkxZZWRGbjZSMGFuRGNFVFZ4Q19kNHVFRXpZYTVrZ1laUFZaQWNBR0JuQzBodml4VjBva05ic1RiQ01aRjQzb053YUF4YlVZQ0Jja0ZnWnlqMVpCRHdLWGRmTDBhNmdnbDhEa0ItdC1aWmRDcVZxdndiczljendLZ3gwYk5lWElSR3ZsdjVnenNFdmxycTZud3lWZGNkUWlGVTFFVEVxN296ZkRyckVjQmd4ZWZIZ244LVJ5Zw?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 8,
+            "zscore": -1.1,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-10",
           "return_pct": -6.86,
@@ -5986,45 +6025,6 @@
             "zscore": 1.39,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-20",
-          "return_pct": -5.0,
-          "zscore": -1.29,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -3.7,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "Peter Schiff Warns Fed’s Inflation Fight Means ‘Greater Financial Crisis' Than 2008 - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLS10UHVHZTJZekExR0JhekVHQlYyN2w5RkFnZzNjNVVRVVBYV0gwY0NvSXpCTnpFa1dFVU1vSzRhNUF6UEdhaHpWMjRSa2YxQXJRcGFaNGdqbk9BUW5CSVBEa3NfeHJjcjdGNUpZY0JEYy1aTVVLNGloTGdiSF9xTTJSYnJhQWR3d0tNWFRmRE1PRlpSR2xXTW1ab2hBZw?oc=5",
-              "sentiment": -0.796,
-              "relevance": 0.919,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Nasdaq Composite lost 0.6% as AI-sector unease persisted despite Anthr… - Rich Picks Daily",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2J1QWN1aUMzTHBjRjVmb3dObEhQUXZiRnZiWFNRTjhKekhJcG1UTEhpQ1V3VExwa1dTaGJDbkE5TldkckEwejFkUDNSTnhpaFRKbDNZNTVJQThsOVlnY3YyNFJOZzFRNFl5SlBrSUFraHBvQW1EcFRCZk9fTG1UUHNaZ1VhUFNsMUt3Q1RQYzdiejJ0VmRYcGdZSl9jWTR2Q0E?oc=5",
-              "sentiment": -0.786,
-              "relevance": 0.914,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "While the United States disregards recession risks, a global recession is quietly unfolding. - Moomoo",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcGNGbnI1Q2E1aE82RU1mQm5tbTlXV2JWcGxUamF4MTV3SDd6WmNDcURSdzFoVkZWbWhWd0V0c05mT0RsUTRtNHVLNWs2VF9IdGk0ZDJUbmx1ZDZwUWdlcnd4d21tVlVuN2FIa0trVHd4dEFPa3hiRDAwYV9wbzVNbUI3cE1fOEVZVnA3YXVLV0N3VnB6RXZ3b1dlVVJlZ09GZ2pHU1lEeFZmamR5eVN0V0gxMA?oc=5",
-              "sentiment": -0.743,
-              "relevance": 0.897,
-              "event_type": "macro"
-            }
-          ],
-          "coverage": {
-            "count": 32,
-            "zscore": 0.18,
-            "spike": false
-          }
         }
       ]
     }
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-14",
-      "return_pct": -1.1,
-      "zscore": 0.0,
+      "return_pct": -1.81,
+      "zscore": -0.16,
       "max_abs_z_recent": 2.77,
       "recent_days": 10,
       "benchmark": "BTC",
@@ -6041,12 +6041,12 @@
     },
     "equity": {
       "date": "2026-12-14",
-      "return_pct": 0.53,
-      "zscore": 0.46,
+      "return_pct": -0.35,
+      "zscore": -0.04,
       "max_abs_z_recent": 1.62,
       "recent_days": 10,
       "benchmark": "SPX",
-      "days_since_last_major": 3
+      "days_since_last_major": 0
     }
   }
 }
