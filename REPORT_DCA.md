@@ -6,9 +6,9 @@ Motivo: è il più sotto peso rispetto al target.
 
 | # | Asset | Peso ora | Target | Scarto | Posizione nel range | Punteggio |
 |---|-------|----------|--------|--------|---------------------|-----------|
-| 1 | POL | 13.5% | 33.3% | +19.9 pp | 7% | 1.000 |
-| 2 | LINK | 40.1% | 33.3% | -6.8 pp | 1% | 0.500 |
-| 3 | SOL | 46.4% | 33.3% | -13.1 pp | 2% | 0.000 |
+| 1 | POL | 13.3% | 33.3% | +20.0 pp | 6% | 1.000 |
+| 2 | LINK | 40.4% | 33.3% | -7.1 pp | 3% | 0.500 |
+| 3 | SOL | 46.3% | 33.3% | -13.0 pp | 2% | 0.000 |
 
 ### Cosa dice la verifica storica
 
@@ -24,14 +24,14 @@ Per ogni progetto: cosa fa, **se e come il valore che produce arriva a chi tiene
 
 ### Il token cattura valore dalla rete
 
-**TRX — TRON**
+**AAVE — Aave**
 
-Layer 1 usato soprattutto per il transito di stablecoin (USDT).
+Protocollo di prestito on-chain fra i più grandi per depositi.
 
-- **Cattura del valore**: le commissioni bruciano offerta. Le commissioni bruciano TRX e il volume di stablecoin è reale. Il rischio è di governance e concentrazione, non di assenza d'uso.
-- **Offerta**: offerta in calo.
+- **Cattura del valore**: i ricavi finanziano riacquisti del token. I ricavi finanziano acquisti di AAVE e chi mette il token nel Safety Module è pagato — ma quello stesso stake è la garanzia che copre eventuali insolvenze del protocollo.
+- **Offerta**: offerta con tetto massimo — valutazione diluita 1.04 volte la capitalizzazione attuale.
 - **Sviluppo**: repository non mappato: dato assente.
-- **Età**: 9.3 anni.
+- **Età**: almeno 6.1 anni.
 - ⚠️ Scheda incompleta: nota solo per l'80% dei criteri.
 
 **ADA — Cardano**
@@ -115,7 +115,7 @@ Nessun prodotto oltre i pagamenti base; nato come parodia.
 
 - capitalizzazione sotto la soglia: 30
 - stablecoin o token ancorato: 23
-- volume troppo basso rispetto alla capitalizzazione: 13
+- volume troppo basso rispetto alla capitalizzazione: 17
 - già in portafoglio: 6
 
 ## Limiti
