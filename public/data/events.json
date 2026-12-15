@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:42:00+00:00",
+  "generated_at": "2026-12-15T06:49:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,12 +10,28 @@
       "moves": [
         {
           "date": "2026-12-15",
-          "return_pct": -5.1,
-          "zscore": -0.93,
+          "return_pct": -8.24,
+          "zscore": -1.66,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -5.1,
+          "market_return_pct": -8.24,
           "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Jack Mallers opposes freezing Satoshi's bitcoin, dormant BTC whale moves $186 million, and more - The Block",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX05pcWFYdzZud2xIVTItdm5DdUN1TGNzTTY5MXpOVzRGQ21ObXR6NVpYMTMwUC02TlBOWEFHTFkxWmY4X3VsSHlEWno1WnhibklfVWtJbHZMME9GdGgwUmo0YlUwcVdLbEc4UGViWkpuR0VEaUpYeWpZa1puRHNNbnZmaEw3QndKWVdrRFZGdHhxQ2R3dWE4QmdHRk5xS2s3TXlDeXJ2MDRKWjJIRXlod0JHc0Z0WVZVTWVQU2ZrSFF4OGlCY3p4Uk1SYWROWjFUN2hlNkZLYjBxdWNLWFpr?oc=5",
+              "sentiment": -0.552,
+              "relevance": 0.821,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Fed Rate Hike Fears Lift Dollar as S&P 500 and Bitcoin Slide - FXEmpire",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjZjZ0h3dmFKSzN3Z1k3MzREa1VzQUt6bEpjTUJwZGFrdjY3NW16cFJsNnRJRmRxUE9ad2NjUE4wcWdTdXBXTk5VRDNVcHVCSHM1b2dzSUZWdndvVTBPRGFVazlRX1ZHeVBYX3JPaTUxSnRLeVNSVjN3QTJUUmF4WWJyYXp1SHlXNjRZS0xVS0FLeFZMdEsyRG5zSjUzWXNwNEZMYVc1VTVZaUZXYnVR?oc=5",
+              "sentiment": -0.421,
+              "relevance": 0.769,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_btc",
               "title": "Bitcoin Price Prediction – Is a Crash Below $40,000 Before the End of the Year Imminent? - Coinpedia",
@@ -23,27 +39,11 @@
               "sentiment": -0.402,
               "relevance": 0.761,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Billionaire Mark Cuban Says Crypto Has Failed to Deliver On Its Original Promise. Here's Why He's Right. - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS0VFM0tVWFdqNDhwY0lCS3JtaG5ueUpwdU53S0haaGdMbUVDRzVPZEIzemRRbUl0QXNpaXZrbURkRUNjdGxkUGFwdHgwTzBkeUV1MkZ6WWhLM21fMlBDM254Mi0tQ29QT09lRTJBSjlncFZENXV5Y05pcEM0SHlhRDVPbDNvZ2FCNXd6RlFxU2tSeFdnU3lqSVFMNmpDRzdNSVNCeEJjczlidFJzemgwbGRyM2ZhVGxCRkZPRjcxRWFHbTVqRUEySWg0VFE4Y096cUFHY2pZdlE0TEsxTkE?oc=5",
-              "sentiment": -0.382,
-              "relevance": 0.753,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNnRKRnpBZnYwcmxuckVHNXpHM0loTDJHZ2pUQTZrQ2xOTWRwRUs1U3dxcEZBbWpwLWQyZHBmbXpqNUFoRkxXTVQ2UVdGMUlrTWxUNTVkc1pGR1RsQmp3MHBZUEptSnBsbEowb0REZ0lpdEhCaWJRajRfRnFReUFtUzZDODc2MWUzTVA2YUVRMG54VE9pVkZxekZ3MFJPMURkUHI0NXBsVFYtYUNFU1pYRnZkdUo0ck0?oc=5",
-              "sentiment": -0.813,
-              "relevance": 0.725,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 7,
-            "zscore": -3.32,
+            "count": 22,
+            "zscore": -2.92,
             "spike": false
           }
         },
@@ -199,7 +199,7 @@
           ],
           "coverage": {
             "count": 78,
-            "zscore": -1.3,
+            "zscore": -1.29,
             "spike": false
           }
         },
@@ -237,8 +237,8 @@
             }
           ],
           "coverage": {
-            "count": 177,
-            "zscore": 1.55,
+            "count": 178,
+            "zscore": 1.58,
             "spike": false
           }
         }
@@ -251,11 +251,11 @@
       "moves": [
         {
           "date": "2026-12-15",
-          "return_pct": -6.14,
-          "zscore": -1.35,
+          "return_pct": -7.72,
+          "zscore": -1.75,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -5.1,
+          "market_return_pct": -8.24,
           "events": [
             {
               "source": "googlenews_eth",
@@ -266,25 +266,25 @@
               "event_type": "upgrade"
             },
             {
+              "source": "googlenews_fed",
+              "title": "Fed Rate Hike Fears Lift Dollar as S&P 500 and Bitcoin Slide - FXEmpire",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjZjZ0h3dmFKSzN3Z1k3MzREa1VzQUt6bEpjTUJwZGFrdjY3NW16cFJsNnRJRmRxUE9ad2NjUE4wcWdTdXBXTk5VRDNVcHVCSHM1b2dzSUZWdndvVTBPRGFVazlRX1ZHeVBYX3JPaTUxSnRLeVNSVjN3QTJUUmF4WWJyYXp1SHlXNjRZS0xVS0FLeFZMdEsyRG5zSjUzWXNwNEZMYVc1VTVZaUZXYnVR?oc=5",
+              "sentiment": -0.421,
+              "relevance": 0.769,
+              "event_type": "fed"
+            },
+            {
               "source": "googlenews_eth",
               "title": "Is Bitcoin's 17% recovery a bull trap before another brutal crash? - Invezz",
               "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTzZjeUVyTWVKUGswQ1dzVFdEMlppSE1YNEZ5ODRtN2xtQnNNc245N1RieWVoWWpQSy1yaEpCYkcyV0psSEdQa1pWUGdmYWRLaGNqb0ZzT0hveWlhVUljVnhJa2xLXy1iZTZlTkpFUUM2emhQS3RJbnZkelBDVUVkenpMNzlqQm00Nkw1b0FMaGRhNm50RldMOG42ZmdyYUZf?oc=5",
               "sentiment": -0.844,
               "relevance": 0.738,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Is Bitcoin's 17% recovery a bull trap before another brutal crash? - Invezz",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ1hIbHlHbVlOZG1MLXlqN3o0Zk5veDNDc1RFb3ZMLThHWlcyX2hmeUF4cUh4R3hTdXhiVXdJN0VZd2VyTk1mLU9WMC1qNHpoamNBem96WkluRG1Ob2k2NkQxMXpRODAtRXdPWEczbzI3OU9Lc2tSelF3bzVyRlJsc1VTSEEzdnB0UVZTRDFNWjlZWXFfcG1FTlBZMGJ1bWxYODR6UDVmUW5KNk5VTm1hTEdB?oc=5",
-              "sentiment": -0.844,
-              "relevance": 0.738,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 5,
-            "zscore": -3.38,
+            "count": 21,
+            "zscore": -2.65,
             "spike": false
           }
         },
@@ -491,6 +491,45 @@
       "universe": "crypto",
       "moves": [
         {
+          "date": "2026-12-15",
+          "return_pct": -4.76,
+          "zscore": -0.84,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": -8.24,
+          "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Fed Rate Hike Fears Lift Dollar as S&P 500 and Bitcoin Slide - FXEmpire",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjZjZ0h3dmFKSzN3Z1k3MzREa1VzQUt6bEpjTUJwZGFrdjY3NW16cFJsNnRJRmRxUE9ad2NjUE4wcWdTdXBXTk5VRDNVcHVCSHM1b2dzSUZWdndvVTBPRGFVazlRX1ZHeVBYX3JPaTUxSnRLeVNSVjN3QTJUUmF4WWJyYXp1SHlXNjRZS0xVS0FLeFZMdEsyRG5zSjUzWXNwNEZMYVc1VTVZaUZXYnVR?oc=5",
+              "sentiment": -0.421,
+              "relevance": 0.769,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Fed raises rates despite Trump’s calls for cuts - Crypto Briefing",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTVlVtSEJmVGNfWHN3RFpJTEFPTElMblJMSUVqZXV1R0JSUkd4VC1ST2tSNjJpY3lSWHFVYXhTZ2tkSkg3eW1ySkdpODlLemgtUWJSVzQ5TGdUUFJxNFJwcF9pNEthUkYyQ3BHVU83czRramtEb28tVU9La3Qyck0?oc=5",
+              "sentiment": -0.296,
+              "relevance": 0.718,
+              "event_type": "fed"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Firmer US Dollar nudges Euro lower as ECB rate decision approaches - www.tmgm.com",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOEJRZzRuQlc3cFlkdnRNWk5sSTRpUHhQX004a1p2TUFhSmpQRERIOXh0MWQwZWl5TUhJMUt6ZGFLekU0WjFSUjBfSThtaWdCVnVqYU51aEdFUFlwOUdSTmV1Sm9LTHFWSVNVRDZyR0RPVVk3dmMzc3dzWElEYS1xbkE4VHFwNmtRblhEd2xTQ2lUSmpJTmhrM0Z2MEs2alloVVZ5SWlpT0pRU05DM0ZqaXhSbWttcEpaUEtlRDU5V3RrRXlTbHhFb1BmNGdqcWExS2VkYU1EN0RWWXd2X19RcC0wQVdlZGc?oc=5",
+              "sentiment": -0.296,
+              "relevance": 0.718,
+              "event_type": "fed"
+            }
+          ],
+          "coverage": {
+            "count": 4,
+            "zscore": -2.47,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-10",
           "return_pct": -7.22,
           "zscore": -1.39,
@@ -684,45 +723,6 @@
             "zscore": 0.16,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-17",
-          "return_pct": 5.03,
-          "zscore": 2.14,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": 0.06,
-          "events": [
-            {
-              "source": "googlenews_sol",
-              "title": "SOL holds gains as technical progress and buyer control support the latest rally - Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMHZ4ZWVaY3ROWnpRYU5UQTZqYVdfRmZvX2Mya3RUbHpNajdQS2xEZWEyZ2RqWThlR3V1bURNcnZsS3pwYmRfOUg3d2lsUzFtMi0yN1BqR0hLcThxV1o4c3Y2V0FTY0t6ZU85WlhUVENFa1ZEcmhWeGNqck16WHluTk1QUmF4UTU4VVdxTVFVcXl4NmdmN09PYWhQc1A?oc=5",
-              "sentiment": 0.784,
-              "relevance": 0.914,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Bitwise Shares Ultra-Bullish SOL Price Prediction: $1,100 by 2031 in Best Case - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc1NXODJLTE9uOE5xck9nUmVnd0E0VjZ4TE9FeENBeUVTeDlqcm9TOFFoYmp4ZExIamRsUV8tWFJMNTYxcGlQY29jZkNib01vcHJSVU9Gd2tKdEY3MTBZYjR3Z016cnRzamNFZUM1cUxDeUl0X3RoV0JpTzZGZzhWRmEyWXdFaUxVbTZtZVpXS18xc2JpNmVxc2tKc2lBRktsUFJMRkFCeERsMnd4M1l4NVp3T05oeXExa0RDRVJvdm40aXE0RXdjWWlPOUVTRlhlWEY4?oc=5",
-              "sentiment": 0.751,
-              "relevance": 0.9,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Crypto Winter Hits South Korea's Upbit and Bithumb as Coin Holdings Plunge, Deposits Evaporate by 2.5 Trillion Won - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NYVluSERDVktCcS12cFZ2b2pILWI2TjhZLTRIOTZOcTRTYWY3WEc2Mmd4cHlFMmg3aWhtc05oYWloZkN6UWxzRnJvdGdPNGVSMEFwVWt0U3hxcVZCV2JOWm84bjg5WE4yWW0yamNSSFdURGNqaHc?oc=5",
-              "sentiment": 0.572,
-              "relevance": 0.829,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 63,
-            "zscore": 1.0,
-            "spike": false
-          }
         }
       ]
     },
@@ -733,12 +733,20 @@
       "moves": [
         {
           "date": "2026-12-15",
-          "return_pct": -4.87,
-          "zscore": -1.04,
+          "return_pct": -6.3,
+          "zscore": -1.42,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -5.1,
+          "market_return_pct": -8.24,
           "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Fed Rate Hike Fears Lift Dollar as S&P 500 and Bitcoin Slide - FXEmpire",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjZjZ0h3dmFKSzN3Z1k3MzREa1VzQUt6bEpjTUJwZGFrdjY3NW16cFJsNnRJRmRxUE9ad2NjUE4wcWdTdXBXTk5VRDNVcHVCSHM1b2dzSUZWdndvVTBPRGFVazlRX1ZHeVBYX3JPaTUxSnRLeVNSVjN3QTJUUmF4WWJyYXp1SHlXNjRZS0xVS0FLeFZMdEsyRG5zSjUzWXNwNEZMYVc1VTVZaUZXYnVR?oc=5",
+              "sentiment": -0.421,
+              "relevance": 0.769,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_fed",
               "title": "Fed raises rates despite Trump’s calls for cuts - Crypto Briefing",
@@ -754,14 +762,6 @@
               "sentiment": -0.296,
               "relevance": 0.718,
               "event_type": "fed"
-            },
-            {
-              "source": "googlenews_link",
-              "title": "Is Chainlink Dead? What LINK's Price and Data Feeds Show - Phemex",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IcHpiWkYxQ2Y3dHpfRUIyYlRNVGZUdzdfdzE0LTY3VGdYT1NlS0ZObzRCQlJWdjBFalphSE1pSjR1SkNuTVN5N2xadEhPTUY3SlQ0Tw?oc=5",
-              "sentiment": -0.649,
-              "relevance": 0.659,
-              "event_type": "other"
             }
           ],
           "coverage": {
@@ -974,12 +974,20 @@
       "moves": [
         {
           "date": "2026-12-15",
-          "return_pct": -5.41,
-          "zscore": -1.27,
+          "return_pct": -5.62,
+          "zscore": -1.34,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -5.1,
+          "market_return_pct": -8.24,
           "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "Fed Rate Hike Fears Lift Dollar as S&P 500 and Bitcoin Slide - FXEmpire",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjZjZ0h3dmFKSzN3Z1k3MzREa1VzQUt6bEpjTUJwZGFrdjY3NW16cFJsNnRJRmRxUE9ad2NjUE4wcWdTdXBXTk5VRDNVcHVCSHM1b2dzSUZWdndvVTBPRGFVazlRX1ZHeVBYX3JPaTUxSnRLeVNSVjN3QTJUUmF4WWJyYXp1SHlXNjRZS0xVS0FLeFZMdEsyRG5zSjUzWXNwNEZMYVc1VTVZaUZXYnVR?oc=5",
+              "sentiment": -0.421,
+              "relevance": 0.769,
+              "event_type": "fed"
+            },
             {
               "source": "googlenews_fed",
               "title": "Fed raises rates despite Trump’s calls for cuts - Crypto Briefing",
@@ -995,19 +1003,11 @@
               "sentiment": -0.296,
               "relevance": 0.718,
               "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0dJMjZia0VLSzk2V0J3NjZsQUtkVmZvd2I3eWExVW5ib2xGQ0FUdjVSaTZrdlZfZnhpYmo1ZmN0NjlTVEszYlpXcTdtQ3F5YVp5T3NZLXBKSGYwQ1AydjJXdXdBa2tFQ0xGY2V4SUlFbkkyYlFQMUQ5NlBvSkNaUGhpMjJvTXh5ZjJrSkpGT01LZHhwS0szRUZVUUNzVUkx?oc=5",
-              "sentiment": -0.637,
-              "relevance": 0.655,
-              "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -0.85,
+            "count": 2,
+            "zscore": -0.53,
             "spike": false
           }
         },
@@ -1489,7 +1489,7 @@
           ],
           "coverage": {
             "count": 28,
-            "zscore": 4.43,
+            "zscore": 4.32,
             "spike": true
           }
         },
@@ -1511,24 +1511,24 @@
             },
             {
               "source": "googlenews_energy",
+              "title": "Why Peabody Energy Stock Slumped Today - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVZMQmtxYmhIVGd5TF9POG9MMmdFdTQzV2lSZHJQb2s1UlJxYzY3a0xobGdZajVERG9Yc25td3ZTM0FGVEdpX1dXZUlYV24tTzZfTXBwVGxnTGxKc055MExpUjNYVldvSG42aDZ1Zjc1UGZ1QkV1STRxaXpIS3BuNElpaW9jMlNw?oc=5",
+              "sentiment": -0.202,
+              "relevance": 0.681,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_energy",
               "title": "Energy Stocks Slipped As Oil Prices Edged Lower - Finimize",
               "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVoxVkZDQml1UVFzYjk3T1J3eXRxTEFqVVMwYWFLWW5DdGpIcGJzNW01elNIM0p3WUJGMVNiMXprTC1uWG1pbDdlNk56TDl1b1g1dXppdzlXNlFXM1g4a2ZUQUVoZkFtZHc5UktROXpNRzdBV2ZCbkR2b3ZIekR3R19Hd1k?oc=5",
               "sentiment": -0.026,
               "relevance": 0.61,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_energy",
-              "title": "It’s not too late to add U.S. energy companies to your 401(k). They’ve been making out like bandits. - MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQkhhWnJ4MlA0NW1zc0JNd1ZOVW9JTFhQamVJWHpNSnBNcVBVdWEyZjhvdmFPcVZtdmt2VXhzOU1BRV9MVE1qRFFpUjg2R2dXY0V1MF9QempzOGs3MEhxUFFnNWJnTGNkcXFkXy01VEJYMXhfaG1KejR0WE84bUw1akp3Q1g1WXBkZmVaSWQwUUtlZGVhUlNua0xiY2Y2ZGJkMG1VR2NZbUdlNEFkWFItRUFGZWVOaWhnWkhyX04xelFKQ0ljQVJDQWN6SFd1cEFuQ2h3?oc=5",
-              "sentiment": 0.557,
-              "relevance": 0.6,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 7,
-            "zscore": -0.61,
+            "count": 8,
+            "zscore": -0.45,
             "spike": false
           }
         },
@@ -2211,8 +2211,8 @@
             }
           ],
           "coverage": {
-            "count": 33,
-            "zscore": 2.11,
+            "count": 34,
+            "zscore": 2.19,
             "spike": false
           }
         },
@@ -2694,7 +2694,7 @@
           ],
           "coverage": {
             "count": 23,
-            "zscore": 2.77,
+            "zscore": 2.8,
             "spike": true
           }
         },
@@ -3416,8 +3416,8 @@
             }
           ],
           "coverage": {
-            "count": 16,
-            "zscore": 2.59,
+            "count": 17,
+            "zscore": 2.86,
             "spike": true
           }
         },
@@ -3882,24 +3882,24 @@
             },
             {
               "source": "googlenews_semis",
-              "title": "\"Friday's drop was excessive\" — KOSPI rises over 2% on rebound in U.S. tech stocks - 머니투데이",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hRUtQVnlUZ0ExNG0xd25pXzBpTXV3c2RVLTBkTUdYRHRyVU5GWjFfTkNuS2s4SlkwSFVWci1oeDBtT0ZQRWlFd0QwQW9ZdEpJT29DVHE4ZU1jSm0xUkRaVTFPNmNDeXotMVpfTg?oc=5",
-              "sentiment": -0.273,
-              "relevance": 0.709,
+              "title": "Micron Stock Has Become a Solid Buy After This Latest Development - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGtUbHplUVU4MFpXaG5uTi02LVFIUDBmRUNvRmR2U3hJM1Jpd0ptVVFvcHZOdHktMThkbDQzRjFwbk1hM092Q1lJUUxTY3g3OGJwbHFGVkZ0YjFEQmdLcmFHVWFzNXFQZ25sT24wTVJkVHl6MUV6ZEZPdmhPWW9iRVJGemRzbDFHLVVvY3NIaXZBSjZIWGhJLTgzQUc2elpGanlJTF90cjJMRFF0?oc=5",
+              "sentiment": -0.318,
+              "relevance": 0.727,
               "event_type": "other"
             },
             {
               "source": "googlenews_semis",
-              "title": "Chip Stocks Have Lost More Than A Third Of Their Value Since June. Could A Nvidia Forecast Cut Be The Turning Point? - International Business Times",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSzY4OGJSY1lvSmZ5RWQwT0w3THJwVy1iSUtib1R6R0RCRTdOdU5EdDBHaXhRQ2ZlUjNadkVTOHJMSzNROXJvc09lTkkxTmQ1b1FHZU5oci1RWFlWY1ZFSUUxeXlHWmxGcFFQMURoWEhDWHFWbVVneDMwS29xNXo3WlpnY05sSE4xaXRxZ0JB?oc=5",
-              "sentiment": -0.25,
-              "relevance": 0.7,
+              "title": "Nvidia Export-Control Controversy Sends New York Stocks Broadly Lower; Philadelphia Semiconductor Index Plunges 3% - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TNzM5SnJIVXFIYjJ5bmdqNHd1TDRWQlpuM3BOR3hmNUJKVFp3M190R3p4b2dXTi1SSFFGWVJsb29jcnRiTXFTNDluenR4M0xvMjVGN2x5QjJXVHBFXzNmZF9lSEVWYjVmSHQ5RUhkVmJCY0gwLWc?oc=5",
+              "sentiment": -0.296,
+              "relevance": 0.718,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 66,
-            "zscore": 0.31,
+            "count": 69,
+            "zscore": 0.41,
             "spike": false
           }
         },
@@ -4622,7 +4622,7 @@
           ],
           "coverage": {
             "count": 19,
-            "zscore": -0.3,
+            "zscore": -0.31,
             "spike": false
           }
         },
@@ -5818,8 +5818,8 @@
             },
             {
               "source": "googlenews_gold_miners",
-              "title": "Amex Gold Mining Inc. (AMX): Looking Beyond the Beta — Understanding High-Volatility Exposure and Its Trade-Offs for Investors - kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeG1OSVBPdjZ3aVozYWxwcEcybUlRZ1pmZ3ZfQlpxTm54dlFuWUxMWE1sQkxZZWRGbjZSMGFuRGNFVFZ4Q19kNHVFRXpZYTVrZ1laUFZaQWNBR0JuQzBodml4VjBva05ic1RiQ01aRjQzb053YUF4YlVZQ0Jja0ZnWnlqMVpCRHdLWGRmTDBhNmdnbDhEa0ItdC1aWmRDcVZxdndiczljendLZ3gwYk5lWElSR3ZsdjVnenNFdmxycTZud3lWZGNkUWlGVTFFVEVxN296ZkRyckVjQmd4ZWZIZ244LVJ5Zw?oc=5",
+              "title": "Goldman Sachs Bullish on Medium- to Long-Term Gold Outlook, Highlights Chinese Mining Stocks - Moomoo",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZDg3X05LeC1ySzJ0YXoyQ2VqdWszNjRCaDduMXg1enZnT2hSYno2WkF1WkpfT3o0dmc3Ri10UmUzQnNjQjlxeVFzTWtvMUdiNjRXUjZJWDhMLU5OZUNydnhMQlVDR051Rk5YcHd2cjhtZGkwdVRXcWpwMU9NdU9TWkVDdjRCYWRpRk8wbU4ySG9UUXpveFFjTjFLbTRZQUZFZDlR?oc=5",
               "sentiment": 0.0,
               "relevance": 0.6,
               "event_type": "other"
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-15",
-      "return_pct": -5.1,
-      "zscore": -0.93,
+      "return_pct": -8.24,
+      "zscore": -1.66,
       "max_abs_z_recent": 2.77,
       "recent_days": 10,
       "benchmark": "BTC",
