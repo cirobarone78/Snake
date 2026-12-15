@@ -6,9 +6,9 @@ Motivo: è il più sotto peso rispetto al target.
 
 | # | Asset | Peso ora | Target | Scarto | Posizione nel range | Punteggio |
 |---|-------|----------|--------|--------|---------------------|-----------|
-| 1 | POL | 13.3% | 33.3% | +20.0 pp | 6% | 1.000 |
-| 2 | LINK | 40.4% | 33.3% | -7.1 pp | 3% | 0.500 |
-| 3 | SOL | 46.3% | 33.3% | -13.0 pp | 2% | 0.000 |
+| 1 | POL | 13.2% | 33.3% | +20.1 pp | 0% | 1.000 |
+| 2 | LINK | 39.9% | 33.3% | -6.6 pp | 0% | 0.500 |
+| 3 | SOL | 46.9% | 33.3% | -13.5 pp | 0% | 0.000 |
 
 ### Cosa dice la verifica storica
 
@@ -24,14 +24,14 @@ Per ogni progetto: cosa fa, **se e come il valore che produce arriva a chi tiene
 
 ### Il token cattura valore dalla rete
 
-**AAVE — Aave**
+**TRX — TRON**
 
-Protocollo di prestito on-chain fra i più grandi per depositi.
+Layer 1 usato soprattutto per il transito di stablecoin (USDT).
 
-- **Cattura del valore**: i ricavi finanziano riacquisti del token. I ricavi finanziano acquisti di AAVE e chi mette il token nel Safety Module è pagato — ma quello stesso stake è la garanzia che copre eventuali insolvenze del protocollo.
-- **Offerta**: offerta con tetto massimo — valutazione diluita 1.04 volte la capitalizzazione attuale.
+- **Cattura del valore**: le commissioni bruciano offerta. Le commissioni bruciano TRX e il volume di stablecoin è reale. Il rischio è di governance e concentrazione, non di assenza d'uso.
+- **Offerta**: offerta in calo.
 - **Sviluppo**: repository non mappato: dato assente.
-- **Età**: almeno 6.1 anni.
+- **Età**: 9.3 anni.
 - ⚠️ Scheda incompleta: nota solo per l'80% dei criteri.
 
 **ADA — Cardano**
@@ -51,7 +51,7 @@ Layer 1 recente, orientato a gaming e applicazioni ad alta frequenza.
 - **Cattura del valore**: chi mette in staking incassa le commissioni. Staking pagato dalle commissioni, ma meno della metà dell'offerta è circolante: gli sblocchi programmati sono il fattore dominante sul prezzo.
 - **Offerta**: sblocchi importanti ancora davanti — valutazione diluita 2.40 volte la capitalizzazione attuale.
 - **Sviluppo**: repository non mappato: dato assente.
-- **Età**: almeno 3.1 anni.
+- **Età**: almeno 3.2 anni.
 - ⚠️ Scheda incompleta: nota solo per l'80% dei criteri.
 
 **HYPE — Hyperliquid**
@@ -113,9 +113,9 @@ Nessun prodotto oltre i pagamenti base; nato come parodia.
 
 ### Escluse dal filtro
 
-- capitalizzazione sotto la soglia: 30
+- capitalizzazione sotto la soglia: 34
 - stablecoin o token ancorato: 23
-- volume troppo basso rispetto alla capitalizzazione: 17
+- volume troppo basso rispetto alla capitalizzazione: 10
 - già in portafoglio: 6
 
 ## Limiti
