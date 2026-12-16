@@ -1,6 +1,6 @@
 # 🏛️ Screener settori / temi equity
 
-_Foto del momento (snapshot: **2026-12-15 07:39 UTC**) — **non è una previsione.**_
+_Foto del momento (snapshot: **2026-12-16 07:34 UTC**) — **non è una previsione.**_
 
 ## 🔥 Settori in forza ora
 
