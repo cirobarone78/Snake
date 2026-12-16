@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:34:00+00:00",
+  "generated_at": "2026-12-16T18:35:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -251,12 +251,28 @@
       "moves": [
         {
           "date": "2026-12-16",
-          "return_pct": -4.62,
-          "zscore": -1.01,
+          "return_pct": -4.32,
+          "zscore": -0.93,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": -3.04,
+          "market_return_pct": -3.57,
           "events": [
+            {
+              "source": "googlenews_macro",
+              "title": "Bond Market’s Go-To Recession Gauge Loses Sense of Menace - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+              "sentiment": -0.807,
+              "relevance": 0.923,
+              "event_type": "macro"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "Ethereum Whale's $300M Forced Sale Leaves $115M Debt and a Thin $20M Buffer - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWThwY1NNRXBoQk9lekJmQTRvYUEtQlExem51cjgzNWtRNENmQ0d1M3pLTVdZTlNVNUFSODROcmhLUTE0SGpzTG9TXy1NTXg4V1R3eW45eGd6aGxRdm5QajJBRUZPOTNqU1NQWmdtLS03X2ExOEE?oc=5",
+              "sentiment": -0.67,
+              "relevance": 0.868,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_fed",
               "title": "Bank Indonesia Faces Tough Rate Call as Rupiah Weakness Persists - Bloomberg.com",
@@ -264,27 +280,11 @@
               "sentiment": -0.511,
               "relevance": 0.804,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Why is the crypto market struggling to regain ground? - FXStreet",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMXJVUVZYOE1CQ2lsekNycmZhT04wd0hoRnhCYklva0xvUXdDM3RqbjZYQ2pqU0ExUlJfaURJSjlFNWZ2c2VGX3EtVVphVElmM0hIS0FNYkw3dHNrc0YzN01GRnZXeGpVLVVnSXF4WkJsUEVFTlRmWnBZNktuVEFYUFUtaUh5RjduODc2UjJIY2wxRGE3blBEUzRqbDdxVktHNElISS1MUmNVOTNtTFJKSExLYUMtS0JTZVJZ?oc=5",
-              "sentiment": -0.421,
-              "relevance": 0.769,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Ethereum’s $1,408.21 pivot separates recovery from renewed weakness - Cryptonews.net",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MNEFEOUU3SDNBeE01NkE4b05GeDhqWjItWEtvdEpiR3gtU0pDZy05WUoxQklUVzdnR0VxUWowRW5temswVlVrZkJKWlJtc0tIRF9LRlZ1eTl4Zw?oc=5",
-              "sentiment": -0.421,
-              "relevance": 0.769,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 54,
-            "zscore": -1.2,
+            "count": 72,
+            "zscore": -0.4,
             "spike": false
           }
         },
@@ -322,8 +322,8 @@
             }
           ],
           "coverage": {
-            "count": 125,
-            "zscore": 2.24,
+            "count": 126,
+            "zscore": 2.29,
             "spike": false
           }
         },
@@ -2212,7 +2212,7 @@
           ],
           "coverage": {
             "count": 34,
-            "zscore": 2.2,
+            "zscore": 2.19,
             "spike": false
           }
         },
@@ -2694,7 +2694,7 @@
           ],
           "coverage": {
             "count": 23,
-            "zscore": 2.73,
+            "zscore": 2.76,
             "spike": true
           }
         },
@@ -3866,11 +3866,11 @@
       "moves": [
         {
           "date": "2026-12-16",
-          "return_pct": 4.0,
-          "zscore": 0.9,
+          "return_pct": 3.83,
+          "zscore": 0.86,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": 0.3,
+          "market_return_pct": 0.66,
           "events": [
             {
               "source": "googlenews_semis",
@@ -3882,24 +3882,24 @@
             },
             {
               "source": "googlenews_semis",
+              "title": "onsemi Shares Rise as Semiconductor Rebound Adds to AI Data-Center Optimism - Quiver Quantitative",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1YtUkRGT3FtVHJwQXNuTm9qMXhtWGRUOEFOSFMyd29lVHZlU2EyQXVCczIzMk9kNENybzZiQjYyYkxZZXlnbFQxVVA3Vm81RmhLZ0cwMUkzMFR6bjF5SXFXc0ExVDZuSVdQdURaR1FSZVZJYm81dHRHRTZJN1cwNGRFbGw5MHRlRFR1VnZGcFJkZV9yVmpKM0hhY1l6VVQ4eHhlOWJnMkRkR29K?oc=5",
+              "sentiment": 0.691,
+              "relevance": 0.876,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_semis",
               "title": "Oracle jumps, but US stocks close down as energy shares fade - Jefferson City News Tribune",
               "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeWpkUk8ySW9DSW1tcThmN0VuN1VlVWkyUHU1c0tFQV9sUDRwREJWRzBLdzlsS0VJZXBCNmJQMElCYTNtRWdFTVBHQlVWY1RVRVJuUjdlakFXanBTbXl0aTVKWEFQeTZOZW1CZXlLYTZ2TnZyRWJYUUduaXQ2LUZYNUloVHkyWFFkb2UtWDMwZlAzRFhkUGJHbw?oc=5",
               "sentiment": 0.665,
               "relevance": 0.866,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_semis",
-              "title": "Bank of America's 2027 Semiconductor Outlook: Five Top Picks Named, Nvidia Surprisingly Absent - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fZjJWNTQ4QTBWZ1BFN3NVa0xYMEYxRUtGam4wU19xZ2Jidmdsa2J6a1otd3QtbHBLNzZ0cms3RXJCcE5QckZYZEhXTmJwNFlqa1BUY0NORDB0NkVETFpaRC1hMEh0WGtkZXMzeGI5bWdxM2xaRnc?oc=5",
-              "sentiment": 0.459,
-              "relevance": 0.784,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 29,
-            "zscore": -1.09,
+            "count": 51,
+            "zscore": -0.31,
             "spike": false
           }
         },
@@ -3937,8 +3937,8 @@
             }
           ],
           "coverage": {
-            "count": 75,
-            "zscore": 0.61,
+            "count": 76,
+            "zscore": 0.65,
             "spike": false
           }
         },
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-16",
-      "return_pct": -3.04,
-      "zscore": -0.44,
+      "return_pct": -3.57,
+      "zscore": -0.56,
       "max_abs_z_recent": 2.03,
       "recent_days": 10,
       "benchmark": "BTC",
@@ -6041,8 +6041,8 @@
     },
     "equity": {
       "date": "2026-12-16",
-      "return_pct": 0.3,
-      "zscore": 0.33,
+      "return_pct": 0.66,
+      "zscore": 0.54,
       "max_abs_z_recent": 1.62,
       "recent_days": 10,
       "benchmark": "SPX",
