@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:34:00+00:00",
+  "generated_at": "2026-12-17T12:36:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -8,6 +8,45 @@
       "name": "Bitcoin",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-17",
+          "return_pct": 4.04,
+          "zscore": 1.24,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 4.04,
+          "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Live updates: bitcoin rebounds as dollar strength fades ahead of central bank decisions - CoinDesk",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSzJLU1JMMW0zS2VOdktCZEdTbm11WURzdTUyTEN6YlhvS2pCazE2Y01UZXpUZ2hMdVQtdXpldEQ0eTlySFVEWVhSd2loOHlSaGZNdDFJVlhjZHY3QXJYeVNKa3dKMW9mbWI5TDJXY0FFRlZSR0hqQk52N0x1ZWh6MlZJM2Vxc1pMUGxxX0RYdUtsU3Q1YnR0UVljVDJaMUNLMDVRbEVmZFN1d05JaGZQOWhDbUhtMFh6WUE?oc=5",
+              "sentiment": 0.494,
+              "relevance": 0.798,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "USD/JPY Signal: Japanese yen outlook as analysts see Japan interest rates hitting 2% - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDJKZWdDYmFteUJBNm9mYTljNlZrakVqNk1kc3R3OG1ITjF6MHdtS05kNFlHd3FFZzVwbFBUOC1NanZkeXdSVzdKdFo5S1l6aVdpRVM3bjc5ZU5PajF1Y0s5Yk1BWjRzVnFhQVNOMng1ZjlsMDdncFYxREthekRoNVZucXd3TDdSSUlVaGp2cmJoZ1EtU1NFZ0owVGpMQmd1SXVJLXFya1RwSWY3cFF6dks3V1lVNlZ0YUtqcGhWRnZ1SGZNVFE?oc=5",
+              "sentiment": 0.459,
+              "relevance": 0.784,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "USD/JPY Signal: Japanese yen outlook as analysts see Japan interest rates hitting 2% - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVjd3dml6UDlaVVNPZC1rX3BwWlFKbVBvMFBvb0hFZG9NU1RpbS12UjJRUmZFTnZhRi1uV3NiYU5VcXIyaV9iT1BZcjJ2ZjBTaTc5ZUZucF8tZmd5VDgwZmxoNllzd09WOXF3djlCUF9OT3kzU25WY2tIZUNJOTMxOHY2b0tYUzNyc1hhVG5iWGNxcy1sZFVRNFZsWm1RR1lpWDQ3S0QzcUJDcWQ3QXMwcFJWZ3c3U1ZSMS13STh3LVM1bVZzNVE?oc=5",
+              "sentiment": 0.459,
+              "relevance": 0.784,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 53,
+            "zscore": -2.17,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-10",
           "return_pct": -7.03,
@@ -202,45 +241,6 @@
             "zscore": 1.58,
             "spike": false
           }
-        },
-        {
-          "date": "2026-12-03",
-          "return_pct": -10.37,
-          "zscore": -4.11,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -10.37,
-          "events": [
-            {
-              "source": "googlenews_btc",
-              "title": "'No need to panic': CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles - The Block",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGRIVHVXMlBxeWFrOEJhSE1ncU1tTTVsNzdRUTAxMDZGdElaOEx3b1ZZLWlkdlgtWEYyM1J3Wm9Vb0I1dHBrdDNlNjZoYlZtVklJNGJIdEZqejlmU0RYQS0ybXlLbVhkdWhiRHRJeUNpSXVEUjJnTFRLSjJtZ2swNk1yM0RwQlM0UHk1M0RJV2tVdDEyd2YwczRUdlJLZGZjYTRVVXJ4ZEZiYXMwRWl4SDhxeWwtT3A1d21F?oc=5",
-              "sentiment": -0.84,
-              "relevance": 0.936,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin's $38,000 risk comes with a terrifying AI warning - Yahoo Finance Australia",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa19aWkFiNUtDMnhILUc3dzNPOFFpb2dwMlNzcXlLamRrbVQ5eW81d1JqdDV1cnJOTHlEVHd4aG10NWZNWXBQLWtHZURDTXN0M2R3LXNONDJxcnVXSjhjNG1xRVlFY0c0c0V2OXZTTmktemxBb2ZJZXVkTzZfcElTYQ?oc=5",
-              "sentiment": -0.802,
-              "relevance": 0.921,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Kicks Off December With AI Crash That's 'No Immediate Threat,' Expert Says - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcktpNWhxUUhTcVRMd3l4UWtEN01lbG9LN2pCcTVvRlFJT20tWXFCNW5OaHo0QlhtWTRkelZSMllQcEZhU0J1M3dVVG5GRVI1TnNsV19SM2NpYU5Hb0k0OENaaGJqSGxzdkdrc2lrb01zSW1fT1ZSaGU3RTRFMldjVFliS185VTlLbVBNUTAwOWVJNjVxaFZlVG1YSHhOU0dDOU13aDF0Y3VFZ1dyOWRQQVpzVllHb1hBQlpCM0pYeU4xaXNxR3V5cnZ5Q1RkMWJvMXlHS3RBQQ?oc=5",
-              "sentiment": -0.727,
-              "relevance": 0.891,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 220,
-            "zscore": 3.36,
-            "spike": true
-          }
         }
       ]
     },
@@ -249,6 +249,45 @@
       "name": "Ethereum",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-17",
+          "return_pct": 6.02,
+          "zscore": 1.86,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 4.04,
+          "events": [
+            {
+              "source": "googlenews_fed",
+              "title": "USD/JPY Signal: Japanese yen outlook as analysts see Japan interest rates hitting 2% - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDJKZWdDYmFteUJBNm9mYTljNlZrakVqNk1kc3R3OG1ITjF6MHdtS05kNFlHd3FFZzVwbFBUOC1NanZkeXdSVzdKdFo5S1l6aVdpRVM3bjc5ZU5PajF1Y0s5Yk1BWjRzVnFhQVNOMng1ZjlsMDdncFYxREthekRoNVZucXd3TDdSSUlVaGp2cmJoZ1EtU1NFZ0owVGpMQmd1SXVJLXFya1RwSWY3cFF6dks3V1lVNlZ0YUtqcGhWRnZ1SGZNVFE?oc=5",
+              "sentiment": 0.459,
+              "relevance": 0.784,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "USD/JPY Signal: Japanese yen outlook as analysts see Japan interest rates hitting 2% - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVjd3dml6UDlaVVNPZC1rX3BwWlFKbVBvMFBvb0hFZG9NU1RpbS12UjJRUmZFTnZhRi1uV3NiYU5VcXIyaV9iT1BZcjJ2ZjBTaTc5ZUZucF8tZmd5VDgwZmxoNllzd09WOXF3djlCUF9OT3kzU25WY2tIZUNJOTMxOHY2b0tYUzNyc1hhVG5iWGNxcy1sZFVRNFZsWm1RR1lpWDQ3S0QzcUJDcWQ3QXMwcFJWZ3c3U1ZSMS13STh3LVM1bVZzNVE?oc=5",
+              "sentiment": 0.459,
+              "relevance": 0.784,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_eth",
+              "title": "Bitcoin, Dogecoin Inch Up, While Ethereum, XRP Slip: Whales Loading Up on BTC Again, Says Popular Analyst - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDZGN3E2dmVUNXJ6NFJhOHF3SGszeVlwMGNVSmVOYUdwU3J1TjU3LWt4bnktbk9vc1V6SUsxeHcyNklIbTZKdXkyQThjZWxpWTBHSGVxWDlLWkpqWDVTTmpuYm9OemYySThsSGRlTzBDSEpHY3kwdGtHdlNVdVlpY0hSZGpkY2hmZ01JWjg1bnR6RG9CVUt2X1AtS2FTRkM1TFZnVFJxOERxODlO?oc=5",
+              "sentiment": 0.421,
+              "relevance": 0.769,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 27,
+            "zscore": -2.42,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-14",
           "return_pct": -5.86,
@@ -443,45 +482,6 @@
             "zscore": -1.46,
             "spike": false
           }
-        },
-        {
-          "date": "2026-12-04",
-          "return_pct": -12.33,
-          "zscore": -3.46,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -14.03,
-          "events": [
-            {
-              "source": "googlenews_eth",
-              "title": "Bitcoin Drowns Below $52,000, Ethereum, XRP, Dogecoin Also Crumble as Quantum Fears Trigger Bloodbath: Co - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWRiUjFOS3ZuQ3NvR1FBUS1pUzM4U1N6UjRsX2xsUW5OMkFBQ2wzU2tOVkpkdk9XSWE0TmR6dnZBcUVpLVgxLWpyT1J4OTQtMXJucUxJTUpORzB5OVlfZEdTZHlDeXFGZzdpcHFJNVNqS2JPQm9oX3NJOWhuRnZzQzRyQ1dfSG8yLURrQ3NPX000bW9FV1BhMzJGa3lLNEhSWHVSUmtObEN4QkdpZlV4LXBB?oc=5",
-              "sentiment": -0.718,
-              "relevance": 0.887,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "About 70% of Ethereum Is Vulnerable to Quantum Attacks, 88.97 Million ETH Within Risk Zone; US Research Firm Publishes Visualization Dashboard - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SY3p5cnhZdnh6NG9fTjdCOFI1bktNZGhPYzlrV3g2OTJyMlJSMkZYOFJFdVhkUmJ1VC1fWnJwaHU5RmFFanNNNGwyQk42Yy02am1Ca3dfWnRaTW9UTDZsT2NzZW5sZzhpLUxYNnE1Qm4xZ2ZTRkE?oc=5",
-              "sentiment": -0.71,
-              "relevance": 0.884,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Ethereum price rebounds from $1,500, but a more dangerous signal is emerging - Cryptonews.net",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzczhvSTJLc3NsZV9xcXNyS0YtRHJ6MVY3OTh4VWFJaWl5MVIyT1BJU0tGMi1wSHBGemtEM25qV2Y5aUtNanQwSzZXemZiM2o5bng2TTUwMmhFQQ?oc=5",
-              "sentiment": -0.68,
-              "relevance": 0.872,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 98,
-            "zscore": 1.03,
-            "spike": false
-          }
         }
       ]
     },
@@ -492,11 +492,11 @@
       "moves": [
         {
           "date": "2026-12-17",
-          "return_pct": 4.04,
-          "zscore": 1.17,
-          "classification": "asset-specific",
+          "return_pct": 5.2,
+          "zscore": 1.44,
+          "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 2.26,
+          "market_return_pct": 4.04,
           "events": [
             {
               "source": "googlenews_sol",
@@ -507,25 +507,25 @@
               "event_type": "other"
             },
             {
-              "source": "googlenews_sol",
-              "title": "Solana co-founder says quantum-resistant finality is achievable by March 2027 - Crypto News",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mT1dvV05aOUFQLXZQaC1ObjdmVnJPZ0FxRHVjNmJnMnVSZGFXVFVKVEhCQ1ZDYVByREZSTlhwS3dtWjQtMGxwTDZwZGVIY05pRWZBbVpKcURIR1N4dVhOTWZTSFA4SjVod05yb2tHaV83Y2c?oc=5",
-              "sentiment": 0.318,
-              "relevance": 0.727,
+              "source": "googlenews_fed",
+              "title": "USD/JPY Signal: Japanese yen outlook as analysts see Japan interest rates hitting 2% - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDJKZWdDYmFteUJBNm9mYTljNlZrakVqNk1kc3R3OG1ITjF6MHdtS05kNFlHd3FFZzVwbFBUOC1NanZkeXdSVzdKdFo5S1l6aVdpRVM3bjc5ZU5PajF1Y0s5Yk1BWjRzVnFhQVNOMng1ZjlsMDdncFYxREthekRoNVZucXd3TDdSSUlVaGp2cmJoZ1EtU1NFZ0owVGpMQmd1SXVJLXFya1RwSWY3cFF6dks3V1lVNlZ0YUtqcGhWRnZ1SGZNVFE?oc=5",
+              "sentiment": 0.459,
+              "relevance": 0.784,
               "event_type": "other"
             },
             {
-              "source": "googlenews_sol",
-              "title": "What $1,000 in Solana, Dogecoin or Cardano 5 Years Ago Is Worth Today - 24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTTFNUGV1Rmh4aTI2TkNfdGdRS2U5Q1dLMk56WHJ4R3RTWnpnMU92MzdfbkpIWFA4VVkxUTNTeEY3eGZtU2p5amxSTkFrXzFEYVF3aXNsZkFVeUVTaVBOOEFudnFJRll4VTRocHo0REhHXzR4MEJPbmE1YzV6M1ZhTHpPSEF2YWUwZVgtTVFoZVdobXZDc1FtQVlFRmd3ZXlTczdTNHhRNjJzZVo4NWw4aFdlc0lDeF93Unk4alQ4WGlXM19kcDBTVndRU2tiT0FMOVRMSEJLV05maFp2cDFfSEhNY0dpWlVNSjVodE9QZlhmdw?oc=5",
-              "sentiment": 0.226,
-              "relevance": 0.691,
+              "source": "googlenews_fed",
+              "title": "USD/JPY Signal: Japanese yen outlook as analysts see Japan interest rates hitting 2% - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVjd3dml6UDlaVVNPZC1rX3BwWlFKbVBvMFBvb0hFZG9NU1RpbS12UjJRUmZFTnZhRi1uV3NiYU5VcXIyaV9iT1BZcjJ2ZjBTaTc5ZUZucF8tZmd5VDgwZmxoNllzd09WOXF3djlCUF9OT3kzU25WY2tIZUNJOTMxOHY2b0tYUzNyc1hhVG5iWGNxcy1sZFVRNFZsWm1RR1lpWDQ3S0QzcUJDcWQ3QXMwcFJWZ3c3U1ZSMS13STh3LVM1bVZzNVE?oc=5",
+              "sentiment": 0.459,
+              "relevance": 0.784,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 8,
-            "zscore": -2.38,
+            "count": 10,
+            "zscore": -2.26,
             "spike": false
           }
         },
@@ -733,40 +733,40 @@
       "moves": [
         {
           "date": "2026-12-17",
-          "return_pct": 6.98,
-          "zscore": 2.34,
-          "classification": "asset-specific",
+          "return_pct": 8.05,
+          "zscore": 2.66,
+          "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 2.26,
+          "market_return_pct": 4.04,
           "events": [
             {
-              "source": "googlenews_link",
-              "title": "Curve adds Chainlink to strengthen cross-chain governance - grafa.com",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV0ptX1NUS1AtYkhvWWkyRmdBeTFvbjVpSWJ4QW13Q01tZWxlMGJOWVJNNl96MmVoR3FUbWRUSW93aWltVV9CRG1hYi1JUk5rMTRuRnNhZ1luOTRoR2ZTNHlTNDVSYkxkTF9fUE1oR05VbHZtU0VqVGxpbVRYSU5lOXlyb0R4dWczeFFISmQ0X3k?oc=5",
-              "sentiment": 0.318,
-              "relevance": 0.727,
+              "source": "googlenews_fed",
+              "title": "USD/JPY Signal: Japanese yen outlook as analysts see Japan interest rates hitting 2% - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDJKZWdDYmFteUJBNm9mYTljNlZrakVqNk1kc3R3OG1ITjF6MHdtS05kNFlHd3FFZzVwbFBUOC1NanZkeXdSVzdKdFo5S1l6aVdpRVM3bjc5ZU5PajF1Y0s5Yk1BWjRzVnFhQVNOMng1ZjlsMDdncFYxREthekRoNVZucXd3TDdSSUlVaGp2cmJoZ1EtU1NFZ0owVGpMQmd1SXVJLXFya1RwSWY3cFF6dks3V1lVNlZ0YUtqcGhWRnZ1SGZNVFE?oc=5",
+              "sentiment": 0.459,
+              "relevance": 0.784,
               "event_type": "other"
             },
             {
-              "source": "googlenews_link",
-              "title": "Chainlink led crypto search rankings, while Lig... - Pluang",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXp1TEthcVhHdEZwczBLZG01OHd5MkZvVVkwNWliUlFrR3NSSVczeENvTUVmX3RUenR0VWlwcjZkU3Jxbktnd3Z6NmpDdDRfc3NwZGw3Y1dobkxJTkxkX2RuWFMtMUR0TDFIeHVnVGVGeEpZMmFteW1HdFJpU3c0R20xMjN6SjBUdlRPSzZENEJzZFU?oc=5",
-              "sentiment": 0.0,
-              "relevance": 0.6,
+              "source": "googlenews_fed",
+              "title": "USD/JPY Signal: Japanese yen outlook as analysts see Japan interest rates hitting 2% - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVjd3dml6UDlaVVNPZC1rX3BwWlFKbVBvMFBvb0hFZG9NU1RpbS12UjJRUmZFTnZhRi1uV3NiYU5VcXIyaV9iT1BZcjJ2ZjBTaTc5ZUZucF8tZmd5VDgwZmxoNllzd09WOXF3djlCUF9OT3kzU25WY2tIZUNJOTMxOHY2b0tYUzNyc1hhVG5iWGNxcy1sZFVRNFZsWm1RR1lpWDQ3S0QzcUJDcWQ3QXMwcFJWZ3c3U1ZSMS13STh3LVM1bVZzNVE?oc=5",
+              "sentiment": 0.459,
+              "relevance": 0.784,
               "event_type": "other"
             },
             {
-              "source": "googlenews_link",
-              "title": "Chainlink (LINK) Price Prediction & Forecast for 2026, 2027, 2028–2030, 2040 and Beyond - LiteFinance",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT191OTJGMjJsd0t2cEQ3TlpYODFfN0VMSktYS24xV1M3VDhQMDdfYzUxVDAwRUVReTRCRWhjYWhSR1VnbmlodDRZSUpVZ05EYmNHeEN5clo3RVkxWmNLaTV6VWdxekp5b182TGRnVDk5Y2RGSzdGV2FKbVF4MzhwN01lREM?oc=5",
-              "sentiment": 0.0,
-              "relevance": 0.6,
-              "event_type": "other"
+              "source": "googlenews_fed",
+              "title": "Gold gains as dollar softens; Fed rate concerns linger - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+              "sentiment": 0.34,
+              "relevance": 0.736,
+              "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": -1.4,
+            "count": 4,
+            "zscore": -1.31,
             "spike": false
           }
         },
@@ -1006,8 +1006,8 @@
             }
           ],
           "coverage": {
-            "count": 8,
-            "zscore": 1.58,
+            "count": 7,
+            "zscore": 1.24,
             "spike": false
           }
         },
@@ -1247,8 +1247,8 @@
             }
           ],
           "coverage": {
-            "count": 53,
-            "zscore": 0.94,
+            "count": 54,
+            "zscore": 0.98,
             "spike": false
           }
         },
@@ -1403,8 +1403,8 @@
             }
           ],
           "coverage": {
-            "count": 35,
-            "zscore": -0.39,
+            "count": 36,
+            "zscore": -0.35,
             "spike": false
           }
         },
@@ -1489,7 +1489,7 @@
           ],
           "coverage": {
             "count": 27,
-            "zscore": 4.02,
+            "zscore": 3.93,
             "spike": true
           }
         },
@@ -1971,7 +1971,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 0.27,
+            "zscore": 0.25,
             "spike": false
           }
         },
@@ -2694,7 +2694,7 @@
           ],
           "coverage": {
             "count": 23,
-            "zscore": 2.76,
+            "zscore": 2.71,
             "spike": true
           }
         },
@@ -3332,7 +3332,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.43,
+            "zscore": -1.4,
             "spike": false
           }
         },
@@ -3371,7 +3371,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.3,
+            "zscore": 0.31,
             "spike": false
           }
         }
@@ -3417,7 +3417,7 @@
           ],
           "coverage": {
             "count": 16,
-            "zscore": 2.57,
+            "zscore": 2.55,
             "spike": true
           }
         },
@@ -3456,7 +3456,7 @@
           ],
           "coverage": {
             "count": 9,
-            "zscore": 0.94,
+            "zscore": 0.9,
             "spike": false
           }
         },
@@ -3495,7 +3495,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 0.27,
+            "zscore": 0.23,
             "spike": false
           }
         },
@@ -3534,7 +3534,7 @@
           ],
           "coverage": {
             "count": 10,
-            "zscore": 0.95,
+            "zscore": 0.93,
             "spike": false
           }
         },
@@ -3573,7 +3573,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.71,
+            "zscore": -0.72,
             "spike": false
           }
         },
@@ -3612,7 +3612,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -1.37,
+            "zscore": -1.38,
             "spike": false
           }
         }
@@ -3775,7 +3775,7 @@
           ],
           "coverage": {
             "count": 8,
-            "zscore": -0.16,
+            "zscore": -0.17,
             "spike": false
           }
         },
@@ -3814,7 +3814,7 @@
           ],
           "coverage": {
             "count": 9,
-            "zscore": -0.02,
+            "zscore": -0.03,
             "spike": false
           }
         },
@@ -4140,7 +4140,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.72,
+            "zscore": 0.7,
             "spike": false
           }
         },
@@ -4218,7 +4218,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.01,
+            "zscore": -1.0,
             "spike": false
           }
         },
@@ -4257,7 +4257,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": 0.15,
+            "zscore": 0.13,
             "spike": false
           }
         },
@@ -4296,7 +4296,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 1.93,
+            "zscore": 1.88,
             "spike": false
           }
         },
@@ -4335,7 +4335,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.72,
+            "zscore": -0.74,
             "spike": false
           }
         }
@@ -4381,7 +4381,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.25,
+            "zscore": -1.22,
             "spike": false
           }
         },
@@ -4403,24 +4403,24 @@
             },
             {
               "source": "googlenews_cleanenergy",
+              "title": "Waaree Energies, NTPC Green, KPI Green Energy: Here's how renewable energy stocks are performing on Dec 2 - Upstox",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaU11b2dnSEozQ2hVeXM4NWlUVGpZN0lOSmNqUloxdEFEaDVabUkxRFRVSWJEeUVPZm8xaFlHZDVIWUxva2NXMzdXQ25ybXFlbzBocGYzZVYxaHBJU2FJY1MtUEtyanpxbnBlU3JWMDFKNkFBb3ZqM3NmODBXMjhtcjhhSml0LXR4YmxxZ0JoTEU1SG1lMUxhSXZlSk1GMWF2LVltZ2VMS09GZkFIMmJjQ2xJSmJDTUdyVmstODFYdFlqdEZLTW5VeUM4SWNySUdpZzJqVmtERjFMUEg1MGN6UzRNckJoNDJNUUNkRzJReUFFS28?oc=5",
+              "sentiment": 0.625,
+              "relevance": 0.85,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_cleanenergy",
               "title": "6 Best-Performing Clean Energy ETFs for December 2026 - NerdWallet",
               "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rS21PYW5XTC1PZWZpMHVvaFhUYW5XRVNBX3Vjc0VFWHRtekxmSHViNnRMaFpEZ2xKYVJVN2FHNFMweUVaNUlXUFVfOVFtVk9RckVuUUtCbVFibXJZRGFNbmZkMWpsdkxUUC02bQ?oc=5",
               "sentiment": 0.586,
               "relevance": 0.834,
               "event_type": "etf_flow"
-            },
-            {
-              "source": "googlenews_cleanenergy",
-              "title": "Orsted, Vestas, EDPR: Are Renewable Energy Stocks Poised for a Comeback? - Morningstar",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZndKbjVFRGZOa2ZPcVgwelpteTJVanEtMUJRUXpfS3U4VnR5cjBGd1kycTR5cWhwWGJuV24xT3B2U1ZkRTgtTFRpR0NnMWt2YjcwM241cGFPeU9WcTd6VFdVdmJrMWhmR1o1c3NtVDBwNXlZck9jb2NVWWxoVFg4YjVQRnRpd0pKRWVDd0syaUc?oc=5",
-              "sentiment": 0.477,
-              "relevance": 0.791,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 4,
-            "zscore": 0.1,
+            "count": 5,
+            "zscore": 0.31,
             "spike": false
           }
         },
@@ -4498,7 +4498,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.08,
+            "zscore": -0.09,
             "spike": false
           }
         },
@@ -4537,7 +4537,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.55,
+            "zscore": -0.56,
             "spike": false
           }
         },
@@ -4576,7 +4576,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.34,
+            "zscore": 0.33,
             "spike": false
           }
         }
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-17",
-      "return_pct": 2.26,
-      "zscore": 0.82,
+      "return_pct": 4.04,
+      "zscore": 1.24,
       "max_abs_z_recent": 2.03,
       "recent_days": 10,
       "benchmark": "BTC",
