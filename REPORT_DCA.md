@@ -6,9 +6,9 @@ Motivo: è il più sotto peso rispetto al target.
 
 | # | Asset | Peso ora | Target | Scarto | Posizione nel range | Punteggio |
 |---|-------|----------|--------|--------|---------------------|-----------|
-| 1 | POL | 12.9% | 33.3% | +20.4 pp | 0% | 1.000 |
-| 2 | LINK | 40.5% | 33.3% | -7.1 pp | 1% | 0.500 |
-| 3 | SOL | 46.6% | 33.3% | -13.3 pp | 0% | 0.000 |
+| 1 | POL | 12.9% | 33.3% | +20.4 pp | 3% | 1.000 |
+| 2 | LINK | 41.5% | 33.3% | -8.2 pp | 5% | 0.500 |
+| 3 | SOL | 45.6% | 33.3% | -12.2 pp | 1% | 0.000 |
 
 ### Cosa dice la verifica storica
 
@@ -23,16 +23,6 @@ Backtest sui flussi reali (2020-04-10 → 2026-08-24, 77 acquisti, commissioni 0
 Per ogni progetto: cosa fa, **se e come il valore che produce arriva a chi tiene il token**, quanta offerta deve ancora arrivare, e se qualcuno lo sta ancora sviluppando. Descrizione, non previsione.
 
 ### Il token cattura valore dalla rete
-
-**BNB — BNB**
-
-Token della piattaforma Binance e gas della BNB Chain.
-
-- **Cattura del valore**: i ricavi finanziano riacquisti del token. Burn trimestrale finanziato dall'emittente più burn automatico delle fee. La cattura è reale ma dipende da un'entità centralizzata e dal suo profilo regolamentare.
-- **Offerta**: offerta in calo.
-- **Sviluppo**: repository non mappato: dato assente.
-- **Età**: 9.4 anni.
-- ⚠️ Scheda incompleta: nota solo per l'80% dei criteri.
 
 **TRX — TRON**
 
@@ -123,9 +113,9 @@ Nessun prodotto oltre i pagamenti base; nato come parodia.
 
 ### Escluse dal filtro
 
-- capitalizzazione sotto la soglia: 34
-- stablecoin o token ancorato: 23
-- volume troppo basso rispetto alla capitalizzazione: 9
+- capitalizzazione sotto la soglia: 33
+- stablecoin o token ancorato: 22
+- volume troppo basso rispetto alla capitalizzazione: 12
 - già in portafoglio: 6
 
 ## Limiti
