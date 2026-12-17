@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:44:00+00:00",
+  "generated_at": "2026-12-17T03:34:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -283,8 +283,8 @@
             }
           ],
           "coverage": {
-            "count": 125,
-            "zscore": 2.24,
+            "count": 124,
+            "zscore": 2.19,
             "spike": false
           }
         },
@@ -732,6 +732,45 @@
       "universe": "crypto",
       "moves": [
         {
+          "date": "2026-12-17",
+          "return_pct": 4.53,
+          "zscore": 1.63,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": 1.4,
+          "events": [
+            {
+              "source": "googlenews_link",
+              "title": "Chainlink led crypto search rankings, while Lig... - Pluang",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXp1TEthcVhHdEZwczBLZG01OHd5MkZvVVkwNWliUlFrR3NSSVczeENvTUVmX3RUenR0VWlwcjZkU3Jxbktnd3Z6NmpDdDRfc3NwZGw3Y1dobkxJTkxkX2RuWFMtMUR0TDFIeHVnVGVGeEpZMmFteW1HdFJpU3c0R20xMjN6SjBUdlRPSzZENEJzZFU?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes - Forex Factory",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaTRqeHFYM09SblNVSlV0OUctYjdaMGE1VVRLYXZ5RzBaWnhYa0N0UlNGV2JSaWRBMW4zYk1oRGlqUTdEamFFRmxQUk1tSUszSVZVZndjVkIwV1psMXNDSmNYYzJTdWRtNG1VSnY2MlBvTkFuMkdaSzVJeE1fY05XdlFTc2tBclRSeHNEY1NBRnhZYVlT0gGaAUFVX3lxTE5ZY1RxVzNGRWNKTXNzcGQ4eGc0X0daNXFLam1YZDFDbTE4YlJSUXFpaGc3MFBYMGhRblgzQ1BBX3MzYmNob29ZWllxbkZJN0NvcGlERjBsQV9mR2pPTWV0SzhBWmNaV2ZGZnl6b0FjM3RrY2xVYWZOZkNoakFvaUFrUFpqYk0zMWVld1dwNkxqbzh5MVQ1Nks4SlE?oc=5",
+              "sentiment": 0.31,
+              "relevance": 0.434,
+              "event_type": "fed"
+            },
+            {
+              "source": "cointelegraph",
+              "title": "SEC staff says certain DeFi lending activities don’t require registration",
+              "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "sentiment": 0.273,
+              "relevance": 0.426,
+              "event_type": "regulation"
+            }
+          ],
+          "coverage": {
+            "count": 1,
+            "zscore": -1.59,
+            "spike": false
+          }
+        },
+        {
           "date": "2026-12-14",
           "return_pct": -4.53,
           "zscore": -0.95,
@@ -766,7 +805,7 @@
           ],
           "coverage": {
             "count": 10,
-            "zscore": -0.75,
+            "zscore": -0.76,
             "spike": false
           }
         },
@@ -844,7 +883,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": -1.2,
+            "zscore": -1.21,
             "spike": false
           }
         },
@@ -925,45 +964,6 @@
             "zscore": -0.41,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-20",
-          "return_pct": -5.11,
-          "zscore": -1.1,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -5.01,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "Peter Schiff Warns Fed’s Inflation Fight Means ‘Greater Financial Crisis' Than 2008 - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLS10UHVHZTJZekExR0JhekVHQlYyN2w5RkFnZzNjNVVRVVBYV0gwY0NvSXpCTnpFa1dFVU1vSzRhNUF6UEdhaHpWMjRSa2YxQXJRcGFaNGdqbk9BUW5CSVBEa3NfeHJjcjdGNUpZY0JEYy1aTVVLNGloTGdiSF9xTTJSYnJhQWR3d0tNWFRmRE1PRlpSR2xXTW1ab2hBZw?oc=5",
-              "sentiment": -0.796,
-              "relevance": 0.919,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Nasdaq Composite lost 0.6% as AI-sector unease persisted despite Anthr… - Rich Picks Daily",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2J1QWN1aUMzTHBjRjVmb3dObEhQUXZiRnZiWFNRTjhKekhJcG1UTEhpQ1V3VExwa1dTaGJDbkE5TldkckEwejFkUDNSTnhpaFRKbDNZNTVJQThsOVlnY3YyNFJOZzFRNFl5SlBrSUFraHBvQW1EcFRCZk9fTG1UUHNaZ1VhUFNsMUt3Q1RQYzdiejJ0VmRYcGdZSl9jWTR2Q0E?oc=5",
-              "sentiment": -0.786,
-              "relevance": 0.914,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "While the United States disregards recession risks, a global recession is quietly unfolding. - Moomoo",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcGNGbnI1Q2E1aE82RU1mQm5tbTlXV2JWcGxUamF4MTV3SDd6WmNDcURSdzFoVkZWbWhWd0V0c05mT0RsUTRtNHVLNWs2VF9IdGk0ZDJUbmx1ZDZwUWdlcnd4d21tVlVuN2FIa0trVHd4dEFPa3hiRDAwYV9wbzVNbUI3cE1fOEVZVnA3YXVLV0N3VnB6RXZ3b1dlVVJlZ09GZ2pHU1lEeFZmamR5eVN0V0gxMA?oc=5",
-              "sentiment": -0.743,
-              "relevance": 0.897,
-              "event_type": "macro"
-            }
-          ],
-          "coverage": {
-            "count": 34,
-            "zscore": 1.33,
-            "spike": false
-          }
         }
       ]
     },
@@ -1006,8 +1006,8 @@
             }
           ],
           "coverage": {
-            "count": 7,
-            "zscore": 1.27,
+            "count": 8,
+            "zscore": 1.58,
             "spike": false
           }
         },
@@ -1046,7 +1046,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.31,
+            "zscore": -0.32,
             "spike": false
           }
         },
@@ -1085,7 +1085,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 0.23,
+            "zscore": 0.22,
             "spike": false
           }
         },
@@ -1217,9 +1217,9 @@
           "date": "2026-12-16",
           "return_pct": 2.99,
           "zscore": 1.04,
-          "classification": "unknown",
+          "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": null,
+          "market_return_pct": 1.17,
           "events": [
             {
               "source": "googlenews_tech",
@@ -1247,8 +1247,8 @@
             }
           ],
           "coverage": {
-            "count": 47,
-            "zscore": 0.65,
+            "count": 51,
+            "zscore": 0.85,
             "spike": false
           }
         },
@@ -1808,7 +1808,7 @@
           ],
           "coverage": {
             "count": 10,
-            "zscore": 1.74,
+            "zscore": 1.72,
             "spike": false
           }
         },
@@ -1847,7 +1847,7 @@
           ],
           "coverage": {
             "count": 13,
-            "zscore": 2.7,
+            "zscore": 2.66,
             "spike": true
           }
         },
@@ -1886,7 +1886,7 @@
           ],
           "coverage": {
             "count": 13,
-            "zscore": 2.11,
+            "zscore": 2.09,
             "spike": false
           }
         },
@@ -1925,7 +1925,7 @@
           ],
           "coverage": {
             "count": 8,
-            "zscore": 0.81,
+            "zscore": 0.8,
             "spike": false
           }
         }
@@ -1971,7 +1971,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 0.28,
+            "zscore": 0.27,
             "spike": false
           }
         },
@@ -2694,7 +2694,7 @@
           ],
           "coverage": {
             "count": 23,
-            "zscore": 2.71,
+            "zscore": 2.73,
             "spike": true
           }
         },
@@ -3332,7 +3332,7 @@
           ],
           "coverage": {
             "count": 0,
-            "zscore": -1.4,
+            "zscore": -1.43,
             "spike": false
           }
         },
@@ -3371,7 +3371,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.31,
+            "zscore": 0.3,
             "spike": false
           }
         }
@@ -3868,9 +3868,9 @@
           "date": "2026-12-16",
           "return_pct": 5.54,
           "zscore": 1.2,
-          "classification": "unknown",
+          "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": null,
+          "market_return_pct": 1.17,
           "events": [
             {
               "source": "googlenews_semis",
@@ -4140,7 +4140,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.73,
+            "zscore": 0.72,
             "spike": false
           }
         },
@@ -4739,7 +4739,7 @@
           ],
           "coverage": {
             "count": 58,
-            "zscore": 3.49,
+            "zscore": 3.47,
             "spike": true
           }
         },
@@ -4778,7 +4778,7 @@
           ],
           "coverage": {
             "count": 37,
-            "zscore": 1.25,
+            "zscore": 1.24,
             "spike": false
           }
         },
@@ -6032,17 +6032,17 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-17",
-      "return_pct": 0.49,
-      "zscore": 0.4,
+      "return_pct": 1.4,
+      "zscore": 0.62,
       "max_abs_z_recent": 2.03,
       "recent_days": 10,
       "benchmark": "BTC",
-      "days_since_last_major": 3
+      "days_since_last_major": 0
     },
     "equity": {
-      "date": "2026-12-15",
-      "return_pct": -1.3,
-      "zscore": -0.61,
+      "date": "2026-12-16",
+      "return_pct": 1.17,
+      "zscore": 0.84,
       "max_abs_z_recent": 1.62,
       "recent_days": 10,
       "benchmark": "SPX",
