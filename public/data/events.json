@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:34:00+00:00",
+  "generated_at": "2026-12-19T12:34:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -283,8 +283,8 @@
             }
           ],
           "coverage": {
-            "count": 101,
-            "zscore": 0.88,
+            "count": 104,
+            "zscore": 1.02,
             "spike": false
           }
         },
@@ -492,12 +492,20 @@
       "moves": [
         {
           "date": "2026-12-19",
-          "return_pct": 4.27,
-          "zscore": 1.2,
-          "classification": "asset-specific",
+          "return_pct": 4.38,
+          "zscore": 1.23,
+          "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 2.75,
+          "market_return_pct": 3.07,
           "events": [
+            {
+              "source": "googlenews_sol",
+              "title": "1 SOL to OGDOGE - Solana to The Original Doge Live Exchange Rate - Bleap",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSZ2dsWE9mWUF3dHdob1pkTEpXQjF0bTU5TmN2eEZPTHZhVmFJOUN4WTFCTVY4dnJDamQxbzV0a1dRRTVDbUQ0NWlzVzZTME5zUzBpaGVtT0ZmVHhHNmc?oc=5",
+              "sentiment": 0.318,
+              "relevance": 0.727,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_sol",
               "title": "1 SOL to UGR - Solana to UNITED GOLD RESERVE Live Exchange Rate - Bleap",
@@ -513,19 +521,11 @@
               "sentiment": -0.318,
               "relevance": 0.6,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "5 SOL to XLM - Solana to Stellar Live Exchange Rate - Bleap",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lTkd3YWhOLVN1SEtpNGVPRmxnem5rU212dDdGN2QyVUxkcWlqN0tEOVRLNi1CaFhISXVOdlRUbno0V3lSdGFwcHZEN1hnU2RwVHFrM1RLaEFLOVJINTRlckNsT2doQQ?oc=5",
-              "sentiment": 0.0,
-              "relevance": 0.6,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 10,
-            "zscore": -2.14,
+            "count": 17,
+            "zscore": -1.69,
             "spike": false
           }
         },
@@ -1006,8 +1006,8 @@
             }
           ],
           "coverage": {
-            "count": 7,
-            "zscore": 1.21,
+            "count": 8,
+            "zscore": 1.55,
             "spike": false
           }
         },
@@ -1528,7 +1528,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": -0.54,
+            "zscore": -0.55,
             "spike": false
           }
         },
@@ -1567,7 +1567,7 @@
           ],
           "coverage": {
             "count": 27,
-            "zscore": 3.8,
+            "zscore": 3.81,
             "spike": true
           }
         },
@@ -2010,7 +2010,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 0.55,
+            "zscore": 0.53,
             "spike": false
           }
         },
@@ -2049,7 +2049,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": -0.54,
+            "zscore": -0.55,
             "spike": false
           }
         },
@@ -2088,7 +2088,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 0.16,
+            "zscore": 0.15,
             "spike": false
           }
         },
@@ -2126,8 +2126,8 @@
             }
           ],
           "coverage": {
-            "count": 10,
-            "zscore": 0.39,
+            "count": 11,
+            "zscore": 0.6,
             "spike": false
           }
         },
@@ -2212,7 +2212,7 @@
           ],
           "coverage": {
             "count": 34,
-            "zscore": 2.14,
+            "zscore": 2.15,
             "spike": false
           }
         },
@@ -2492,7 +2492,7 @@
           ],
           "coverage": {
             "count": 2,
-            "zscore": -0.5,
+            "zscore": -0.51,
             "spike": false
           }
         },
@@ -2531,7 +2531,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.06,
+            "zscore": 0.05,
             "spike": false
           }
         },
@@ -2676,25 +2676,25 @@
               "event_type": "other"
             },
             {
-              "source": "googlenews_staples",
-              "title": "Consumer Stocks Rose As Michigan Sentiment Improved - Finimize",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEVMMC1jUlNBdk85Y25LQUdRSVVVR2VSR05Lak0xWWFpdVNfZmZuX2VNa19aOGZpNktsdUdpWXF0Ynd3MlFOSGRuRDdKS3l5UWNzNDNvMnVqdkI1dWNJX3dCamN5Vk96dHc2SlZZNk5IMmhJZWpoY1daM2JMYXBEbGNkQ1ZETEE?oc=5",
-              "sentiment": 0.477,
-              "relevance": 0.791,
-              "event_type": "other"
-            },
-            {
               "source": "googlenews_fed",
               "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% - Bloomberg",
               "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0xmTzIxSzMtZnM5cENBcEpyWmhIN1lNQllLRWlJSFN5X0hSQzZWdG43YUJuX0lsb0ZIazl1OHhSMmRCRVdqQTJjTkhwVEhfVW8xVnpqVVhCdWFJd0JybTZ4YnVKM3F0bWhQbFBkSmppSlJ4LWhjb1UtU0xwaTRHZ2podG4tRWhJem1QcGNseTdrLTZkOUpRdTFUX2JOZmF6VHUyQWtOUnFfa3VSNE5sTFhRZHU?oc=5",
               "sentiment": 0.477,
               "relevance": 0.791,
               "event_type": "other"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Statements from the property sector on the ECB’s interest rate decision - ASSETPHYSICS",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYl9XTktVT25kQVRXR0pFRU5oWTNNc0FkM0xOOVc5RU9ZdHpBRDZ5d0Y1Y0RNRzhUcnU2WC1UYW9yQTR5b3hKM2hkVlNIUlBsSXpKQmdvd0RfWWxqQ0lRdDgtbkxXV1RhS0JfaHVOOEZrWmlpTVl5OHZ5dktOYjFCRmIySzBrTjI5bGVnRG9rU1hMclBwWVZZZkNrdw?oc=5",
+              "sentiment": 0.459,
+              "relevance": 0.784,
+              "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 5,
-            "zscore": -0.97,
+            "count": 4,
+            "zscore": -1.16,
             "spike": false
           }
         },
@@ -2732,8 +2732,8 @@
             }
           ],
           "coverage": {
-            "count": 24,
-            "zscore": 2.9,
+            "count": 23,
+            "zscore": 2.7,
             "spike": true
           }
         },
@@ -4200,25 +4200,25 @@
               "event_type": "other"
             },
             {
-              "source": "googlenews_uranium",
-              "title": "Nuclear Energy Stocks Rally as Demand for Reliable Clean Power Grows - Eastern Progress",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVFhkVVcwckI5MVNWZUxiajVJSl9lOFpaT2xYd1hWQ3dtbHpNVzU1elJPLW5lTXZHOENMc19DQTNnMzZYQWFqblNJV2xUN0VQOGJuZ1QtZGx2d1VyUnQtX0tCZU9Ld01URkQyTXdvbzFFcmpjV2w2M3pnYWpoVjFDaC0xQ2ZRRWltQXNyNWROUk54M1hacEQtZWVsZFFQTHVlTEloNXIzMkxUNXB5RVR1Vms4R3liUDl4THVfR0EyU011NXdJRUhDb1JBdkRrcm1DSmZmSHppYy1FTE8wWGxiNlAydU4?oc=5",
-              "sentiment": 0.727,
-              "relevance": 0.6,
-              "event_type": "other"
-            },
-            {
               "source": "googlenews_macro",
               "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist - MarketWatch",
               "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5",
               "sentiment": -0.625,
               "relevance": 0.51,
               "event_type": "other"
+            },
+            {
+              "source": "googlenews_fed",
+              "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike - Global Finance Magazine",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5",
+              "sentiment": -0.625,
+              "relevance": 0.51,
+              "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -0.66,
+            "count": 0,
+            "zscore": -1.04,
             "spike": false
           }
         },
@@ -4622,7 +4622,7 @@
           ],
           "coverage": {
             "count": 17,
-            "zscore": -0.18,
+            "zscore": -0.17,
             "spike": false
           }
         },
@@ -4660,8 +4660,8 @@
             }
           ],
           "coverage": {
-            "count": 20,
-            "zscore": -0.24,
+            "count": 21,
+            "zscore": -0.17,
             "spike": false
           }
         },
@@ -5103,8 +5103,8 @@
             }
           ],
           "coverage": {
-            "count": 4,
-            "zscore": 0.39,
+            "count": 5,
+            "zscore": 0.78,
             "spike": false
           }
         },
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 79,
-            "zscore": 1.2,
+            "count": 80,
+            "zscore": 1.23,
             "spike": false
           }
         },
@@ -5383,8 +5383,8 @@
             }
           ],
           "coverage": {
-            "count": 11,
-            "zscore": -0.76,
+            "count": 12,
+            "zscore": -0.74,
             "spike": false
           }
         },
@@ -5944,7 +5944,7 @@
           ],
           "coverage": {
             "count": 57,
-            "zscore": 1.61,
+            "zscore": 1.6,
             "spike": false
           }
         },
@@ -6022,7 +6022,7 @@
           ],
           "coverage": {
             "count": 50,
-            "zscore": 1.39,
+            "zscore": 1.38,
             "spike": false
           }
         }
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-19",
-      "return_pct": 2.75,
-      "zscore": 0.87,
+      "return_pct": 3.07,
+      "zscore": 0.95,
       "max_abs_z_recent": 1.38,
       "recent_days": 10,
       "benchmark": "BTC",
