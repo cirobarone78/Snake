@@ -6,9 +6,9 @@ Motivo: è il più sotto peso rispetto al target.
 
 | # | Asset | Peso ora | Target | Scarto | Posizione nel range | Punteggio |
 |---|-------|----------|--------|--------|---------------------|-----------|
-| 1 | POL | 12.8% | 33.3% | +20.5 pp | 4% | 1.000 |
-| 2 | LINK | 42.2% | 33.3% | -8.9 pp | 8% | 0.500 |
-| 3 | SOL | 44.9% | 33.3% | -11.6 pp | 2% | 0.000 |
+| 1 | POL | 12.4% | 33.3% | +20.9 pp | 7% | 1.000 |
+| 2 | LINK | 41.9% | 33.3% | -8.6 pp | 13% | 0.500 |
+| 3 | SOL | 45.7% | 33.3% | -12.4 pp | 9% | 0.000 |
 
 ### Cosa dice la verifica storica
 
@@ -23,16 +23,6 @@ Backtest sui flussi reali (2020-04-10 → 2026-08-24, 77 acquisti, commissioni 0
 Per ogni progetto: cosa fa, **se e come il valore che produce arriva a chi tiene il token**, quanta offerta deve ancora arrivare, e se qualcuno lo sta ancora sviluppando. Descrizione, non previsione.
 
 ### Il token cattura valore dalla rete
-
-**TRX — TRON**
-
-Layer 1 usato soprattutto per il transito di stablecoin (USDT).
-
-- **Cattura del valore**: le commissioni bruciano offerta. Le commissioni bruciano TRX e il volume di stablecoin è reale. Il rischio è di governance e concentrazione, non di assenza d'uso.
-- **Offerta**: offerta in calo.
-- **Sviluppo**: repository non mappato: dato assente.
-- **Età**: 9.3 anni.
-- ⚠️ Scheda incompleta: nota solo per l'80% dei criteri.
 
 **ADA — Cardano**
 
@@ -59,7 +49,7 @@ Layer 1 recente, orientato a gaming e applicazioni ad alta frequenza.
 Exchange di derivati on-chain con volumi elevati.
 
 - **Cattura del valore**: i ricavi finanziano riacquisti del token. Una quota delle commissioni finanzia riacquisti del token — cattura diretta e insolita nel settore. Contro: circolante intorno a un quarto del totale, quindi sblocchi molto pesanti davanti, e codice del motore non pubblico.
-- **Offerta**: sblocchi importanti ancora davanti — valutazione diluita 4.00 volte la capitalizzazione attuale.
+- **Offerta**: sblocchi importanti ancora davanti — valutazione diluita 4.03 volte la capitalizzazione attuale.
 - **Sviluppo**: repository non mappato: dato assente.
 - **Età**: almeno 2.0 anni.
 - ⚠️ Scheda incompleta: nota solo per l'80% dei criteri.
@@ -113,9 +103,9 @@ Nessun prodotto oltre i pagamenti base; nato come parodia.
 
 ### Escluse dal filtro
 
-- capitalizzazione sotto la soglia: 30
-- stablecoin o token ancorato: 22
-- volume troppo basso rispetto alla capitalizzazione: 10
+- capitalizzazione sotto la soglia: 28
+- stablecoin o token ancorato: 23
+- volume troppo basso rispetto alla capitalizzazione: 11
 - già in portafoglio: 6
 
 ## Limiti
