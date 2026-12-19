@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:43:00+00:00",
+  "generated_at": "2026-12-19T03:35:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -8,6 +8,45 @@
       "name": "Bitcoin",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-19",
+          "return_pct": 4.69,
+          "zscore": 1.37,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 4.69,
+          "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism - FXStreet",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUXVPOGtKdVRWNnlHalhya3VjSDI4NVhmNFpBMHFoZEVJcmU3Z0NLZWhZZ1NvVENWa2VqSlRPTHRRb1lFSWJBZGxHaTdhWHNiUkFXcnd6TnRydDlCSVhqblZCZFMwUHppZ0xMVHEwVG1PaXYzSDJUbUJpcHZuNzR1R1VCZkVHMTJuUnREZG5OSFVxM3A5b25Lblg1QVd2MUZudlQtQTRLZ0VFWTRnemVkd08xNUdIelgydUlXV3M4VFJRRnh3dmc?oc=5",
+              "sentiment": 0.542,
+              "relevance": 0.617,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands - CCN.com",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMmtITzVpT1FYeWFud2ItYXhtVjhfOWQ3X3pxSndod0hxZnpnYWVvZU1VRlBRcmVwYnlFM0x1X1dpSk9YOUdXeUZIM3pSUS1MYjNtYjY0c1hsenlGU0NEYzh2bnYtNEVLUWJfMm04OWtIUG1qV2VZd3ZXRXM5Tk9kbQ?oc=5",
+              "sentiment": 0.527,
+              "relevance": 0.611,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_btc",
+              "title": "BTC price at 8 PM EST on Dec 18, 2026 - Robinhood",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVZBTTJ2NFZTMjUxM1Bjd3hzbF9kQzEtREZNeFo0aVJON1puRHp1QlZFQWpQVUFJX1VOOHpHb3RQaVdKSUVlM3dEaW1VblgwU1FZQkM2MjhPY083bkVCZkxTU3BoaGVsemNLeDR2bGtTRnJCNzg4OFBYT3JhU1N4SzVtamZaUHRmWDRUQ0ZBWnhxeXZnZnVkVDkzb3lBSmgwRllUbWVoTmhPT2lldDhB?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 4,
+            "zscore": -3.49,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-10",
           "return_pct": -7.03,
@@ -202,45 +241,6 @@
             "zscore": 1.58,
             "spike": false
           }
-        },
-        {
-          "date": "2026-12-03",
-          "return_pct": -10.37,
-          "zscore": -4.11,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -10.37,
-          "events": [
-            {
-              "source": "googlenews_btc",
-              "title": "'No need to panic': CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles - The Block",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGRIVHVXMlBxeWFrOEJhSE1ncU1tTTVsNzdRUTAxMDZGdElaOEx3b1ZZLWlkdlgtWEYyM1J3Wm9Vb0I1dHBrdDNlNjZoYlZtVklJNGJIdEZqejlmU0RYQS0ybXlLbVhkdWhiRHRJeUNpSXVEUjJnTFRLSjJtZ2swNk1yM0RwQlM0UHk1M0RJV2tVdDEyd2YwczRUdlJLZGZjYTRVVXJ4ZEZiYXMwRWl4SDhxeWwtT3A1d21F?oc=5",
-              "sentiment": -0.84,
-              "relevance": 0.936,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin's $38,000 risk comes with a terrifying AI warning - Yahoo Finance Australia",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa19aWkFiNUtDMnhILUc3dzNPOFFpb2dwMlNzcXlLamRrbVQ5eW81d1JqdDV1cnJOTHlEVHd4aG10NWZNWXBQLWtHZURDTXN0M2R3LXNONDJxcnVXSjhjNG1xRVlFY0c0c0V2OXZTTmktemxBb2ZJZXVkTzZfcElTYQ?oc=5",
-              "sentiment": -0.802,
-              "relevance": 0.921,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "Bitcoin Kicks Off December With AI Crash That's 'No Immediate Threat,' Expert Says - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcktpNWhxUUhTcVRMd3l4UWtEN01lbG9LN2pCcTVvRlFJT20tWXFCNW5OaHo0QlhtWTRkelZSMllQcEZhU0J1M3dVVG5GRVI1TnNsV19SM2NpYU5Hb0k0OENaaGJqSGxzdkdrc2lrb01zSW1fT1ZSaGU3RTRFMldjVFliS185VTlLbVBNUTAwOWVJNjVxaFZlVG1YSHhOU0dDOU13aDF0Y3VFZ1dyOWRQQVpzVllHb1hBQlpCM0pYeU4xaXNxR3V5cnZ5Q1RkMWJvMXlHS3RBQQ?oc=5",
-              "sentiment": -0.727,
-              "relevance": 0.891,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 220,
-            "zscore": 3.36,
-            "spike": true
-          }
         }
       ]
     },
@@ -251,11 +251,11 @@
       "moves": [
         {
           "date": "2026-12-19",
-          "return_pct": 7.54,
-          "zscore": 2.12,
-          "classification": "asset-specific",
+          "return_pct": 8.42,
+          "zscore": 2.35,
+          "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 3.19,
+          "market_return_pct": 4.69,
           "events": [
             {
               "source": "googlenews_eth",
@@ -267,24 +267,24 @@
             },
             {
               "source": "googlenews_eth",
+              "title": "Dollar stablecoins now worth 1.66 times all Ether, near a record ratio - Cryptonews.net",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zZi02VlNrUUpmbGEtZkI2dEliN3FnRzFZSFJzUjc0ajRjVkM2WkNPaC1RTzFQX1BydzYwRnJIOC1pZHlrZVp2a1F1VjRjczl3bnlQM1ZIdndVUQ?oc=5",
+              "sentiment": 0.226,
+              "relevance": 0.691,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_eth",
               "title": "Ethereum Rose to $1,500 Amid Investor Optimism About Quantum Security — Santiment - Incrypted",
               "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkNuV29MZWtDdHkweVpONEotcENrcDQyQ3lPeHVnZGdVRDhSWHdmNzF2TnJ6SFl1SXBKcldYQ1JBdTY5U1pxMThIRjFucWhXUFA0M0RkQjNwU3lzNWt3TFFMX3VMcVJDNEtoYWh5U0VwQUlJYjd1WmRVdVZvRDlyNVpHRDItNnFRangwUlhSQmMwMTRGQlFZUTR2M2I2bnZ2NzRuX0Fn?oc=5",
               "sentiment": 0.71,
               "relevance": 0.684,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_eth",
-              "title": "Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zbkR6clFfSXR4UVVBalZWa0hWMFJRbW0zclcwOEhQZmtNbHZZbUdoV2h2WnItUWFIbWhqUlNLdDJVOThuclVTX1R5UW9USGlfLWZBdVJlN1lmUQ?oc=5",
-              "sentiment": 0.637,
-              "relevance": 0.655,
-              "event_type": "etf_flow"
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": -3.49,
+            "count": 9,
+            "zscore": -3.23,
             "spike": false
           }
         },
@@ -323,7 +323,7 @@
           ],
           "coverage": {
             "count": 104,
-            "zscore": 1.06,
+            "zscore": 1.07,
             "spike": false
           }
         },
@@ -361,8 +361,8 @@
             }
           ],
           "coverage": {
-            "count": 122,
-            "zscore": 2.09,
+            "count": 121,
+            "zscore": 2.05,
             "spike": false
           }
         },
@@ -492,11 +492,11 @@
       "moves": [
         {
           "date": "2026-12-19",
-          "return_pct": 5.52,
-          "zscore": 1.56,
+          "return_pct": 6.18,
+          "zscore": 1.72,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 3.19,
+          "market_return_pct": 4.69,
           "events": [
             {
               "source": "googlenews_sol",
@@ -525,7 +525,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -2.69,
+            "zscore": -2.7,
             "spike": false
           }
         },
@@ -733,12 +733,20 @@
       "moves": [
         {
           "date": "2026-12-19",
-          "return_pct": 7.08,
-          "zscore": 2.16,
-          "classification": "asset-specific",
+          "return_pct": 7.58,
+          "zscore": 2.29,
+          "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 3.19,
+          "market_return_pct": 4.69,
           "events": [
+            {
+              "source": "googlenews_link",
+              "title": "Which of These 3 Cryptocurrencies Could Recover the Most Value by 2027? - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUTljRkNMUHg1UjhnR0dzVWp3dXJKcl9YVUhxbGRmZUpRWnNqd1lWMG5tZ2FSMDJfYUF1VFBWYUR0S0hWTDlpNEhRUUp2VGw4WnNKRWZ4OHRRSjRCT05TQWVObkJ3bDdmWDEzV2dCMk1GUFRYTjlldUtpUzlYdUFOV29XRS1wMy1HMUJPenBqcHRhMjdqNW5lZ1lCRWdRSm9KMnEzU0hxOHp4YTlGUlRsTmlPVC1Ec3lXM0dzdnozeWhzWmtyalpZMA?oc=5",
+              "sentiment": 0.401,
+              "relevance": 0.76,
+              "event_type": "other"
+            },
             {
               "source": "googlenews_link",
               "title": "Prediction: What Could $100 a Month in XRP, Chainlink or Litecoin Be Worth by 2030? - 24/7 Wall St.",
@@ -749,24 +757,16 @@
             },
             {
               "source": "googlenews_link",
-              "title": "Chainlink’s make-or-break support: Why the $7.01 level is crucial for LINK - AMBCrypto",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORDVKb0lvcGx6NTZ6VnpaSUhuUmJHMzNkQWw0YlQ1M01pM013MnJXVWk2MGFrbTJxUmVYa1Q1M0U5VnduckNBc09NN21PcktpNFNQb3dvQmE1NjVTdWN1MlJlNHkzVlczdHF4aHBwbjU5ZEZBcy03eFptdHdXYXNkZ2VoLXpHOElMV24zLV9zMmo2Y293dXpENjB3?oc=5",
-              "sentiment": 0.402,
-              "relevance": 0.561,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_link",
-              "title": "Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coinpedia",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGtEMTJvRGYzNUtHd0RYTGxlcWphM3FncTZQVm5tQk84NFVTMk1ucEFwajR5cTV1aG9mWTZUcVV3RjEwLWo4TzduWnM1NV9SamFRR1VLN3otYTk4UTlIRGJHbnBpQkVzR2ozanVTejhLSm5CZ1Nyby03cERQUlE2TmdlV0ozczFheHN0WmxYaHczZFJsblI0eF9EN0t5UHhpbGdJbEsyUlMyT052UFBZU2QyVm80RWprV0t30gHAAUFVX3lxTE42WWJ1cmpaMlNKUGZkVVNCaVVJM0VRNE1OREdDNFMyZXE4bFh2V2YzY1Z2ek9QX1J2REZ3bVV1M3VHV1lGaVJJSVBrVUV4cE5YaDV0SzRubVAwMEhSSW5zTF84eG1xeVBybmEtRFRBTnhycHFYcHR5Q2dWdUNsRFpTeWQtZjNQX2lZSTBTMzRGMHRJVGgydFRFTk10amxPLUtuR3lkYUVGOUVOazR1V0hhcmtEWXVsekdoM0lQYlZ3TQ?oc=5",
-              "sentiment": 0.318,
-              "relevance": 0.527,
+              "title": "What $1,000 in Litecoin, Chainlink or Avalanche One Year Ago Is Worth Today - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZlE1U05GNlNlRzUxM05mWTN2Q3FyLXIyVFFOM2NoUnU5Y2R3cm5yVW1oMGhWU3Y1OHFXYmQ2YjhoeTI2cFN0N1ZVc1lkck9FMUVfT0ZxdWptVi1GMHBOc25NUGF5QldHenJoT0pCQmVLRzBuV01YblI2Q1c0cW5ZV29oSzBNelhxbFNUTjZiQ3lFakNVVzVLYUk5RjRkWk5uSE5GWDVzQkxYMkRsMEwzUkFIMjItVlZpanhNeHpCVlJVYXBodHRXcjBUUQ?oc=5",
+              "sentiment": 0.226,
+              "relevance": 0.691,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -1.61,
+            "count": 3,
+            "zscore": -1.41,
             "spike": false
           }
         },
@@ -1270,7 +1270,7 @@
             },
             {
               "source": "googlenews_tech",
-              "title": "US Stocks Soar as Improved AI Sentiment Boosts Tech Shares - Bloomberg.com",
+              "title": "US Stocks Soar as Improved AI Sentiment Boosts Tech Shares - Bloomberg",
               "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVE4WGJUY0Z4bFQ5NlF3TkExSUZ4VnRhdVp3bHE5SGNULUFUV3VVRjNHSVdtQkZyZWpEV1pJTkh1WEJTZExMZEtSa1BSazhZWlZ5cUl6LUVFeENvaUNmZ1NBcHFybGs4NDZBQmhqLVBJbEV0bTZEdjBvSTZlQUE2OVczNS0tOUtjLXVTckRXaUhsa3ZUVkdMcW8zSjNWbFpRc1JWLS1wQnA2LThpQ21QVg?oc=5",
               "sentiment": 0.765,
               "relevance": 0.906,
@@ -1567,7 +1567,7 @@
           ],
           "coverage": {
             "count": 27,
-            "zscore": 3.88,
+            "zscore": 3.84,
             "spike": true
           }
         },
@@ -1606,7 +1606,7 @@
           ],
           "coverage": {
             "count": 8,
-            "zscore": -0.47,
+            "zscore": -0.48,
             "spike": false
           }
         },
@@ -2453,7 +2453,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.36,
+            "zscore": 0.35,
             "spike": false
           }
         },
@@ -2492,7 +2492,7 @@
           ],
           "coverage": {
             "count": 2,
-            "zscore": -0.49,
+            "zscore": -0.51,
             "spike": false
           }
         },
@@ -2531,7 +2531,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": 0.07,
+            "zscore": 0.05,
             "spike": false
           }
         },
@@ -2668,6 +2668,14 @@
           "market_return_pct": 1.46,
           "events": [
             {
+              "source": "googlenews_staples",
+              "title": "Midday Need to Know: U.S. consumer sentiment improves, memory stocks retreat & more (SPY) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV3VGd3FWUjJiLUladE8wbXduNGNLRlBzbXJoY0xVakNHdEVib210cFpfUHhjSTdjZS1HQVdBSWREZHZsbHJOelhod0U1Z1lLdE5DbWJLRXVjbG9xbElXaklfVnZDTlZCU3FYRnB5R2FPeVhqa1N2WUsxaUtqa3VXQ2RhZHA5TFZYdmtDOVNkOEYwdVo2bW5WR3VrM1ZMZTFkN1A2NlpQd05RS1lrRVVJbm5tZWR6Zw?oc=5",
+              "sentiment": 0.557,
+              "relevance": 0.823,
+              "event_type": "other"
+            },
+            {
               "source": "googlenews_fed",
               "title": "Statements from the property sector on the ECB’s interest rate decision - ASSETPHYSICS",
               "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYl9XTktVT25kQVRXR0pFRU5oWTNNc0FkM0xOOVc5RU9ZdHpBRDZ5d0Y1Y0RNRzhUcnU2WC1UYW9yQTR5b3hKM2hkVlNIUlBsSXpKQmdvd0RfWWxqQ0lRdDgtbkxXV1RhS0JfaHVOOEZrWmlpTVl5OHZ5dktOYjFCRmIySzBrTjI5bGVnRG9rU1hMclBwWVZZZkNrdw?oc=5",
@@ -2682,19 +2690,11 @@
               "sentiment": 0.459,
               "relevance": 0.784,
               "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "FTSE 100 Edges Higher as Bank of England Holds Interest Rates and UK Retail Sales Exceed Forecasts - Yahoo Finance UK",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1lSaFBMSllNY0k1MDItSzNpcVE3UjktdDFxNzZ4Ml93TTJhaFhiWmNXOEpTaVZKbFlvVTVPVWZvdXk1dnFTU0pjb0RhMm1mZ2ptMHBEbHlRc0VwVENlZ0RqOE9hS0JnNDNXN183MHU5c0xUbHRrbGl1bnlUbE1kaA?oc=5",
-              "sentiment": 0.459,
-              "relevance": 0.784,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": -1.31,
+            "count": 4,
+            "zscore": -1.15,
             "spike": false
           }
         },
@@ -2732,8 +2732,8 @@
             }
           ],
           "coverage": {
-            "count": 24,
-            "zscore": 2.9,
+            "count": 23,
+            "zscore": 2.7,
             "spike": true
           }
         },
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 102,
-            "zscore": 1.53,
+            "count": 101,
+            "zscore": 1.5,
             "spike": false
           }
         },
@@ -4863,7 +4863,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.27,
+            "zscore": -0.28,
             "spike": false
           }
         },
@@ -5320,6 +5320,14 @@
           "events": [
             {
               "source": "googlenews_cyber",
+              "title": "How Kodak Stock Could Be an Unexpected Winner in 2027 Thanks to the Cybersecurity Rally - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcU9nb3RzQ2JvT0pEUWkwQlJCNGZPWnJTTW5CcENBWkpKb1U2Y1FoemVsSmRKaU1Ed3R0LWVWQW1IZjlDVlVnQmFGNmszS3NzWjlGZDFwdTZyZ1RYZ1BuMFdTZy1nRUUtOE5UU0NCSUZTSHRiaVNnUk1ZQ0k5Y29GdTAxVGNwZjFQcU9JWVlJX2Y2QVBXNVJJX1E4UTRhcE16R3c?oc=5",
+              "sentiment": 0.772,
+              "relevance": 0.909,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_cyber",
               "title": "How Kodak Stock Could Be an Unexpected Winner in 2027 Thanks to the Cybersecurity Rally - Barchart.com",
               "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeFdaRW44ZzNRcFQyU1hBV2Y0RmdjSTQ0aFJMQ25DQlFsTE56WUVOaHdZamxvWk8yV3NENEN2dklwYmd6RDdBVkp4a3l4bFZ4UnM1ZTR3c3lBWU5qTHhNZVdoeWhwN25qN0J2YVFDNmhoN0M5Q1lkUkNLdENCOUg5WnVSYUthVThQUHBhc3JsR1RfWWw5Qk90SS1SUEVKeDFFcGhHcEx5eU9DNWNmNHNNUXRKSnNlY0hyRUxtLUU1ajlzV2FTb3RRNUpPQQ?oc=5",
               "sentiment": 0.772,
@@ -5333,19 +5341,11 @@
               "sentiment": 0.7,
               "relevance": 0.88,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_cyber",
-              "title": "CrowdStrike Stocks Jump 8.67% as Wells Fargo Names Cybersecurity a 2027 Winner - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYm9FdEtJZHJydWM2TlJxOVNuUXZOUUNWTnp6R3pUYjdaT2tNUXhyc01FQVdkQjB4c1pMR3hSRkZVZ0Q2dHh1RVdIT0pxbUJUZ3JKNzRtOTBRUElGeFdxZTZkYVBvcm8wUjc4eUFSMmw1bHRMWkxVWjZrWk4ydDBkbEhqQjhKM0FfYmdSSkw2YTh2cU5wRGlVRTdmRUQ3TkhOVXZvREd0aW4tdVdDVFY4M1p2QVZFcEQzSEs4cVZqUHV1NGxxN2VySlBIYzFPVHV1cXFr?oc=5",
-              "sentiment": 0.7,
-              "relevance": 0.88,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 70,
-            "zscore": 0.94,
+            "count": 74,
+            "zscore": 1.06,
             "spike": false
           }
         },
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-19",
-      "return_pct": 3.19,
-      "zscore": 1.02,
+      "return_pct": 4.69,
+      "zscore": 1.37,
       "max_abs_z_recent": 2.03,
       "recent_days": 10,
       "benchmark": "BTC",
