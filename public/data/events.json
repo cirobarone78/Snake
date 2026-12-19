@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:35:00+00:00",
+  "generated_at": "2026-12-19T06:37:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -10,12 +10,20 @@
       "moves": [
         {
           "date": "2026-12-19",
-          "return_pct": 4.69,
-          "zscore": 1.37,
+          "return_pct": 4.81,
+          "zscore": 1.4,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 4.69,
+          "market_return_pct": 4.81,
           "events": [
+            {
+              "source": "googlenews_btc",
+              "title": "Bitcoin rebounds, SEC clarifies DeFi rules, Bullish clears $4.2B deal | Weekly recap - Crypto News",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiS1Jxa2hUQzdUdGhEbFU2ZkpHNkQ4VDF6SkNXTk13RjQ1Q24xbjhKSGFuM3Z0NVViLVVGeDJvWERfTk0yYktnRHhTRFIydlNhakRVR0RYZzN0UjlmTWFLeDdqWE9PSk02YkVGaHFwU2tXSGJYNEE?oc=5",
+              "sentiment": 0.296,
+              "relevance": 0.718,
+              "event_type": "regulation"
+            },
             {
               "source": "googlenews_btc",
               "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism - FXStreet",
@@ -31,19 +39,11 @@
               "sentiment": 0.527,
               "relevance": 0.611,
               "event_type": "other"
-            },
-            {
-              "source": "googlenews_btc",
-              "title": "BTC price at 8 PM EST on Dec 18, 2026 - Robinhood",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVZBTTJ2NFZTMjUxM1Bjd3hzbF9kQzEtREZNeFo0aVJON1puRHp1QlZFQWpQVUFJX1VOOHpHb3RQaVdKSUVlM3dEaW1VblgwU1FZQkM2MjhPY083bkVCZkxTU3BoaGVsemNLeDR2bGtTRnJCNzg4OFBYT3JhU1N4SzVtamZaUHRmWDRUQ0ZBWnhxeXZnZnVkVDkzb3lBSmgwRllUbWVoTmhPT2lldDhB?oc=5",
-              "sentiment": 0.0,
-              "relevance": 0.6,
-              "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 4,
-            "zscore": -3.49,
+            "count": 16,
+            "zscore": -3.16,
             "spike": false
           }
         },
@@ -251,40 +251,40 @@
       "moves": [
         {
           "date": "2026-12-19",
-          "return_pct": 8.42,
-          "zscore": 2.35,
+          "return_pct": 8.95,
+          "zscore": 2.48,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 4.69,
+          "market_return_pct": 4.81,
           "events": [
             {
               "source": "googlenews_eth",
-              "title": "CIRCLE $Circle (CRCL.US)$ URGES ETHEREUM $Ethereum (ETH.CC)$ DEVS TO SUPPORT ML-DSA-65 QUANTUM-RESISTANT SIGNATURES CIRCLE CITES COMPLIANCE AND GAS COSTS FOR THE NIST STANDARD AS ETHEREUM DEVS FAVOR - Moomoo",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmU4QXNtbElNV2FZcW01RnFqbFBZbUVHTFFfZjkzMncyMUpGMm5rSUxrREdhajBYZUtlWllEN2JjYy1zblRKX29Bd2lQRmZkbGpOanFQaENEa0ZvRW41RkZ4bFZqa0paZE1wNWJ3dEVGTll3dFV1bzlTOEV4Y3RqLURfR0ZQUVBXN2x6dnFhRzk1LUdDUlk3SUR5OGRzQnNBbTVSdFpzT1o1T2JCc3pRbw?oc=5",
-              "sentiment": 0.782,
-              "relevance": 0.713,
+              "title": "Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjE2RXhBT3Mxb0dZdjJEZ0U2MlhlRm9MUVFWc3htZGdYZG04c3d3MkZRaFhoUE1fQjI4VmhWY1gyV0kzSEQxVWM0Smk5Z2tKSmVjbTNoM3BlSmp1NUJ1UGZNRklEaVhGUVFYNjhtYXB6TEV6WmRRTnVGVFFfTTQ2dQ?oc=5",
+              "sentiment": 0.691,
+              "relevance": 0.876,
               "event_type": "other"
             },
             {
               "source": "googlenews_eth",
-              "title": "Dollar stablecoins now worth 1.66 times all Ether, near a record ratio - Cryptonews.net",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zZi02VlNrUUpmbGEtZkI2dEliN3FnRzFZSFJzUjc0ajRjVkM2WkNPaC1RTzFQX1BydzYwRnJIOC1pZHlrZVp2a1F1VjRjczl3bnlQM1ZIdndVUQ?oc=5",
-              "sentiment": 0.226,
-              "relevance": 0.691,
+              "title": "Ethereum Jumps More Than 9%, Tops $1,550 as Short Liquidations Surge - bloomingbit",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xME9OemllUnAyYjNYRHNEaW1nTTRRRHNfMlNfVzNUXzNBQ3drSzQzcHcyODU4RXczUW9ZNnVfRUUxS3Z4Rk5MWVRmZkxOcGV0Zy1ncw?oc=5",
+              "sentiment": 0.552,
+              "relevance": 0.821,
               "event_type": "other"
             },
             {
               "source": "googlenews_eth",
-              "title": "Ethereum Rose to $1,500 Amid Investor Optimism About Quantum Security — Santiment - Incrypted",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkNuV29MZWtDdHkweVpONEotcENrcDQyQ3lPeHVnZGdVRDhSWHdmNzF2TnJ6SFl1SXBKcldYQ1JBdTY5U1pxMThIRjFucWhXUFA0M0RkQjNwU3lzNWt3TFFMX3VMcVJDNEtoYWh5U0VwQUlJYjd1WmRVdVZvRDlyNVpHRDItNnFRangwUlhSQmMwMTRGQlFZUTR2M2I2bnZ2NzRuX0Fn?oc=5",
-              "sentiment": 0.71,
-              "relevance": 0.684,
+              "title": "Lido DAO asked to compensate 2,038 ETH received in whitehat rescue - Cryptonews.net",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40RHJhQWVlbUN5Nkc4c0ktZDEwMGVYcFV5U1UyLUJiXzFPeTVjanR6QTU2WWtITW1Sd0NzM0FEOXVvM25acWVMT250b0VRZzcwVzZkcG1FRkJSUQ?oc=5",
+              "sentiment": 0.511,
+              "relevance": 0.804,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 9,
-            "zscore": -3.23,
+            "count": 16,
+            "zscore": -2.91,
             "spike": false
           }
         },
@@ -322,8 +322,8 @@
             }
           ],
           "coverage": {
-            "count": 104,
-            "zscore": 1.07,
+            "count": 105,
+            "zscore": 1.12,
             "spike": false
           }
         },
@@ -492,11 +492,11 @@
       "moves": [
         {
           "date": "2026-12-19",
-          "return_pct": 6.18,
-          "zscore": 1.72,
+          "return_pct": 7.35,
+          "zscore": 2.0,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 4.69,
+          "market_return_pct": 4.81,
           "events": [
             {
               "source": "googlenews_sol",
@@ -516,16 +516,16 @@
             },
             {
               "source": "googlenews_sol",
-              "title": "How Much Cardano, Solana or Ethereum Would Generate $500 a Month in Staking Rewards? - 24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0UyN2JKaXhmUWZ6aC15dGZOT0RJVEUtMjlpa19haW9wcDV4WmgweU9tSHUySUFVcmZqbzB1M3FBMXhNdmdHSEJ1cTlQTU1lcU5ISHpLbjEycU5YdmI1NHl0dnhKaUQxWGtUNUNicVcySXpmZDVhdVN1ZTh6Rkg4cld4YjJrSDQ3eWlkTVN6T0N2MnB2WlpJb2x3V2FyeF82b2dyd3RDaUpXazA4MlFFLThuUC1hWVhNOVVUYjZjdEJZZXJTdHpVQnIxZnFaQWN0eGxnTl9LNA?oc=5",
-              "sentiment": 0.477,
-              "relevance": 0.591,
+              "title": "How Much Ethereum or Solana Would You Need to Have $50,000 at Their Highs? - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSk5nVHlJazJfSWx1amxYeXFVelNPSmJuYnp5RFRia2tfaXdIQXYxaURRRUtROVFmd01xOEVKdUhRRU5FS3N5YTJ5NExRSE95Wm5ZRVktTmVnWnZ0N2hkQkFCekREVl9xOE1VM0E5S0lzMWpFWUdqbFhCUUpMQzZreTlUVFlGMGkwb1A1SmFydjZBRWNUcUg4QVhJVVIxRnUtNXJ5SXFPb1BBc1lDZWdvbFhtQUtMdTRsblhLbkNCaXR6aXJERS0yZWJR?oc=5",
+              "sentiment": 0.0,
+              "relevance": 0.6,
               "event_type": "other"
             }
           ],
           "coverage": {
-            "count": 1,
-            "zscore": -2.7,
+            "count": 2,
+            "zscore": -2.62,
             "spike": false
           }
         },
@@ -733,11 +733,11 @@
       "moves": [
         {
           "date": "2026-12-19",
-          "return_pct": 7.58,
-          "zscore": 2.29,
+          "return_pct": 6.92,
+          "zscore": 2.11,
           "classification": "market-wide",
           "severity": "major",
-          "market_return_pct": 4.69,
+          "market_return_pct": 4.81,
           "events": [
             {
               "source": "googlenews_link",
@@ -1247,8 +1247,8 @@
             }
           ],
           "coverage": {
-            "count": 41,
-            "zscore": 0.33,
+            "count": 40,
+            "zscore": 0.29,
             "spike": false
           }
         },
@@ -1480,11 +1480,11 @@
             },
             {
               "source": "googlenews_fed",
-              "title": "Statements from the property sector on the ECB’s interest rate decision - ASSETPHYSICS",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYl9XTktVT25kQVRXR0pFRU5oWTNNc0FkM0xOOVc5RU9ZdHpBRDZ5d0Y1Y0RNRzhUcnU2WC1UYW9yQTR5b3hKM2hkVlNIUlBsSXpKQmdvd0RfWWxqQ0lRdDgtbkxXV1RhS0JfaHVOOEZrWmlpTVl5OHZ5dktOYjFCRmIySzBrTjI5bGVnRG9rU1hMclBwWVZZZkNrdw?oc=5",
-              "sentiment": 0.459,
-              "relevance": 0.784,
-              "event_type": "fed"
+              "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% - Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0xmTzIxSzMtZnM5cENBcEpyWmhIN1lNQllLRWlJSFN5X0hSQzZWdG43YUJuX0lsb0ZIazl1OHhSMmRCRVdqQTJjTkhwVEhfVW8xVnpqVVhCdWFJd0JybTZ4YnVKM3F0bWhQbFBkSmppSlJ4LWhjb1UtU0xwaTRHZ2podG4tRWhJem1QcGNseTdrLTZkOUpRdTFUX2JOZmF6VHUyQWtOUnFfa3VSNE5sTFhRZHU?oc=5",
+              "sentiment": 0.477,
+              "relevance": 0.791,
+              "event_type": "other"
             }
           ],
           "coverage": {
@@ -1567,7 +1567,7 @@
           ],
           "coverage": {
             "count": 27,
-            "zscore": 3.84,
+            "zscore": 3.8,
             "spike": true
           }
         },
@@ -1730,7 +1730,7 @@
           ],
           "coverage": {
             "count": 10,
-            "zscore": 1.15,
+            "zscore": 1.14,
             "spike": false
           }
         },
@@ -2212,7 +2212,7 @@
           ],
           "coverage": {
             "count": 34,
-            "zscore": 2.17,
+            "zscore": 2.15,
             "spike": false
           }
         },
@@ -2677,16 +2677,16 @@
             },
             {
               "source": "googlenews_fed",
-              "title": "Statements from the property sector on the ECB’s interest rate decision - ASSETPHYSICS",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYl9XTktVT25kQVRXR0pFRU5oWTNNc0FkM0xOOVc5RU9ZdHpBRDZ5d0Y1Y0RNRzhUcnU2WC1UYW9yQTR5b3hKM2hkVlNIUlBsSXpKQmdvd0RfWWxqQ0lRdDgtbkxXV1RhS0JfaHVOOEZrWmlpTVl5OHZ5dktOYjFCRmIySzBrTjI5bGVnRG9rU1hMclBwWVZZZkNrdw?oc=5",
-              "sentiment": 0.459,
-              "relevance": 0.784,
-              "event_type": "fed"
+              "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% - Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0xmTzIxSzMtZnM5cENBcEpyWmhIN1lNQllLRWlJSFN5X0hSQzZWdG43YUJuX0lsb0ZIazl1OHhSMmRCRVdqQTJjTkhwVEhfVW8xVnpqVVhCdWFJd0JybTZ4YnVKM3F0bWhQbFBkSmppSlJ4LWhjb1UtU0xwaTRHZ2podG4tRWhJem1QcGNseTdrLTZkOUpRdTFUX2JOZmF6VHUyQWtOUnFfa3VSNE5sTFhRZHU?oc=5",
+              "sentiment": 0.477,
+              "relevance": 0.791,
+              "event_type": "other"
             },
             {
               "source": "googlenews_fed",
-              "title": "Japan lifts interest rate again, ending the year with most hikes since 1989 - BBC",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBTWlBLV93QjY4Yk9Na05Qb3o3elozQThwbGJqelFGcmR4NkNlZkVqVGVxNzFmZWVKRi1wc2I5YUk4WlBhYmlud1lxTDRnVl9BaHFXLTFET29MQWc?oc=5",
+              "title": "Statements from the property sector on the ECB’s interest rate decision - ASSETPHYSICS",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYl9XTktVT25kQVRXR0pFRU5oWTNNc0FkM0xOOVc5RU9ZdHpBRDZ5d0Y1Y0RNRzhUcnU2WC1UYW9yQTR5b3hKM2hkVlNIUlBsSXpKQmdvd0RfWWxqQ0lRdDgtbkxXV1RhS0JfaHVOOEZrWmlpTVl5OHZ5dktOYjFCRmIySzBrTjI5bGVnRG9rU1hMclBwWVZZZkNrdw?oc=5",
               "sentiment": 0.459,
               "relevance": 0.784,
               "event_type": "fed"
@@ -3641,16 +3641,16 @@
             },
             {
               "source": "googlenews_fed",
-              "title": "Statements from the property sector on the ECB’s interest rate decision - ASSETPHYSICS",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYl9XTktVT25kQVRXR0pFRU5oWTNNc0FkM0xOOVc5RU9ZdHpBRDZ5d0Y1Y0RNRzhUcnU2WC1UYW9yQTR5b3hKM2hkVlNIUlBsSXpKQmdvd0RfWWxqQ0lRdDgtbkxXV1RhS0JfaHVOOEZrWmlpTVl5OHZ5dktOYjFCRmIySzBrTjI5bGVnRG9rU1hMclBwWVZZZkNrdw?oc=5",
-              "sentiment": 0.459,
-              "relevance": 0.784,
-              "event_type": "fed"
+              "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% - Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0xmTzIxSzMtZnM5cENBcEpyWmhIN1lNQllLRWlJSFN5X0hSQzZWdG43YUJuX0lsb0ZIazl1OHhSMmRCRVdqQTJjTkhwVEhfVW8xVnpqVVhCdWFJd0JybTZ4YnVKM3F0bWhQbFBkSmppSlJ4LWhjb1UtU0xwaTRHZ2podG4tRWhJem1QcGNseTdrLTZkOUpRdTFUX2JOZmF6VHUyQWtOUnFfa3VSNE5sTFhRZHU?oc=5",
+              "sentiment": 0.477,
+              "relevance": 0.791,
+              "event_type": "other"
             },
             {
               "source": "googlenews_fed",
-              "title": "Japan lifts interest rate again, ending the year with most hikes since 1989 - BBC",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBTWlBLV93QjY4Yk9Na05Qb3o3elozQThwbGJqelFGcmR4NkNlZkVqVGVxNzFmZWVKRi1wc2I5YUk4WlBhYmlud1lxTDRnVl9BaHFXLTFET29MQWc?oc=5",
+              "title": "Statements from the property sector on the ECB’s interest rate decision - ASSETPHYSICS",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYl9XTktVT25kQVRXR0pFRU5oWTNNc0FkM0xOOVc5RU9ZdHpBRDZ5d0Y1Y0RNRzhUcnU2WC1UYW9yQTR5b3hKM2hkVlNIUlBsSXpKQmdvd0RfWWxqQ0lRdDgtbkxXV1RhS0JfaHVOOEZrWmlpTVl5OHZ5dktOYjFCRmIySzBrTjI5bGVnRG9rU1hMclBwWVZZZkNrdw?oc=5",
               "sentiment": 0.459,
               "relevance": 0.784,
               "event_type": "fed"
@@ -3774,8 +3774,8 @@
             }
           ],
           "coverage": {
-            "count": 18,
-            "zscore": 1.21,
+            "count": 19,
+            "zscore": 1.36,
             "spike": false
           }
         },
@@ -3898,8 +3898,8 @@
             }
           ],
           "coverage": {
-            "count": 101,
-            "zscore": 1.5,
+            "count": 102,
+            "zscore": 1.53,
             "spike": false
           }
         },
@@ -4139,8 +4139,8 @@
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": 0.87,
+            "count": 4,
+            "zscore": 1.48,
             "spike": false
           }
         },
@@ -4459,7 +4459,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 0.44,
+            "zscore": 0.43,
             "spike": false
           }
         },
@@ -4498,7 +4498,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.16,
+            "zscore": -0.17,
             "spike": false
           }
         },
@@ -4537,7 +4537,7 @@
           ],
           "coverage": {
             "count": 3,
-            "zscore": -0.12,
+            "zscore": -0.13,
             "spike": false
           }
         },
@@ -4576,7 +4576,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -0.55,
+            "zscore": -0.56,
             "spike": false
           }
         }
@@ -4700,7 +4700,7 @@
           ],
           "coverage": {
             "count": 31,
-            "zscore": 0.38,
+            "zscore": 0.37,
             "spike": false
           }
         },
@@ -4980,7 +4980,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.18,
+            "zscore": 0.17,
             "spike": false
           }
         },
@@ -5019,7 +5019,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 0.24,
+            "zscore": 0.23,
             "spike": false
           }
         },
@@ -5058,7 +5058,7 @@
           ],
           "coverage": {
             "count": 4,
-            "zscore": -0.36,
+            "zscore": -0.37,
             "spike": false
           }
         }
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 74,
-            "zscore": 1.06,
+            "count": 78,
+            "zscore": 1.17,
             "spike": false
           }
         },
@@ -6032,8 +6032,8 @@
   "market_pulse": {
     "crypto": {
       "date": "2026-12-19",
-      "return_pct": 4.69,
-      "zscore": 1.37,
+      "return_pct": 4.81,
+      "zscore": 1.4,
       "max_abs_z_recent": 2.03,
       "recent_days": 10,
       "benchmark": "BTC",
