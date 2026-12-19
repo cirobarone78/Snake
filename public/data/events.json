@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:35:00+00:00",
+  "generated_at": "2026-12-19T00:43:00+00:00",
   "title": "Eventi e movimenti",
   "disclaimer": "Eventi candidati ordinati per plausibilità (vicinanza temporale + sentiment coerente). Associazione, non causa. Non è consulenza finanziaria.",
   "assets": [
@@ -250,19 +250,19 @@
       "universe": "crypto",
       "moves": [
         {
-          "date": "2026-12-18",
-          "return_pct": 4.48,
-          "zscore": 1.33,
+          "date": "2026-12-19",
+          "return_pct": 7.54,
+          "zscore": 2.12,
           "classification": "asset-specific",
           "severity": "major",
-          "market_return_pct": 1.84,
+          "market_return_pct": 3.19,
           "events": [
             {
               "source": "googlenews_eth",
               "title": "CIRCLE $Circle (CRCL.US)$ URGES ETHEREUM $Ethereum (ETH.CC)$ DEVS TO SUPPORT ML-DSA-65 QUANTUM-RESISTANT SIGNATURES CIRCLE CITES COMPLIANCE AND GAS COSTS FOR THE NIST STANDARD AS ETHEREUM DEVS FAVOR - Moomoo",
               "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmU4QXNtbElNV2FZcW01RnFqbFBZbUVHTFFfZjkzMncyMUpGMm5rSUxrREdhajBYZUtlWllEN2JjYy1zblRKX29Bd2lQRmZkbGpOanFQaENEa0ZvRW41RkZ4bFZqa0paZE1wNWJ3dEVGTll3dFV1bzlTOEV4Y3RqLURfR0ZQUVBXN2x6dnFhRzk1LUdDUlk3SUR5OGRzQnNBbTVSdFpzT1o1T2JCc3pRbw?oc=5",
               "sentiment": 0.782,
-              "relevance": 0.913,
+              "relevance": 0.713,
               "event_type": "other"
             },
             {
@@ -270,21 +270,21 @@
               "title": "Ethereum Rose to $1,500 Amid Investor Optimism About Quantum Security — Santiment - Incrypted",
               "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkNuV29MZWtDdHkweVpONEotcENrcDQyQ3lPeHVnZGdVRDhSWHdmNzF2TnJ6SFl1SXBKcldYQ1JBdTY5U1pxMThIRjFucWhXUFA0M0RkQjNwU3lzNWt3TFFMX3VMcVJDNEtoYWh5U0VwQUlJYjd1WmRVdVZvRDlyNVpHRDItNnFRangwUlhSQmMwMTRGQlFZUTR2M2I2bnZ2NzRuX0Fn?oc=5",
               "sentiment": 0.71,
-              "relevance": 0.884,
+              "relevance": 0.684,
               "event_type": "other"
             },
             {
               "source": "googlenews_eth",
-              "title": "1 ETH to SUPERBOWL - Ethereum to Super Bowl Coin Live Exchange Rate - Bleap",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVY0pIc3ZHN1NMcjhpbTA5WF95NTYyZ0JUM1o4WkdLYUtBOG0zUGZDSTU1ZEh5Z2N4ZHBpXzNORDlKMDI5RjZJTHRoVlFSUmJMRDZFSmJHbzlxalFCdUNTdE53V2hnYUROZlE?oc=5",
-              "sentiment": 0.599,
-              "relevance": 0.84,
-              "event_type": "other"
+              "title": "Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zbkR6clFfSXR4UVVBalZWa0hWMFJRbW0zclcwOEhQZmtNbHZZbUdoV2h2WnItUWFIbWhqUlNLdDJVOThuclVTX1R5UW9USGlfLWZBdVJlN1lmUQ?oc=5",
+              "sentiment": 0.637,
+              "relevance": 0.655,
+              "event_type": "etf_flow"
             }
           ],
           "coverage": {
-            "count": 82,
-            "zscore": 0.03,
+            "count": 3,
+            "zscore": -3.49,
             "spike": false
           }
         },
@@ -322,8 +322,8 @@
             }
           ],
           "coverage": {
-            "count": 103,
-            "zscore": 1.01,
+            "count": 104,
+            "zscore": 1.06,
             "spike": false
           }
         },
@@ -361,8 +361,8 @@
             }
           ],
           "coverage": {
-            "count": 123,
-            "zscore": 2.14,
+            "count": 122,
+            "zscore": 2.09,
             "spike": false
           }
         },
@@ -490,6 +490,45 @@
       "name": "Solana",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-19",
+          "return_pct": 5.52,
+          "zscore": 1.56,
+          "classification": "market-wide",
+          "severity": "major",
+          "market_return_pct": 3.19,
+          "events": [
+            {
+              "source": "googlenews_sol",
+              "title": "1 SOL to UGR - Solana to UNITED GOLD RESERVE Live Exchange Rate - Bleap",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tcmVncE9zbHQtaTVwUWRNWnFnY2ZuZk1rbGZ3anF0blNlRzl3NjU2M3pibHRGU2lxWlREeGFPTThxMTYxQU5tU3g3bHpDUEo3VEl4em55R3BhUQ?oc=5",
+              "sentiment": 0.547,
+              "relevance": 0.619,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_sol",
+              "title": "Forward Industries reports $548M loss — Reality check for Solana DATs? - AMBCrypto",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb1JIUG9ldTJEY0x2bExRY2F2el9lajBJc1ZidzdnV1BISHM3U29mQ3ZoX0hNeGY5S2o2bDJZUlB2ZzRJQ2gtWVdmX281VWIwcVkxR0Rsc2dyQ1BMd01BVThrVkM1cFRlQkZpdmVUNG1PUDdtLU9OUURMT01RQnQydUJlU3pLSWI1cnpIcGFKU1FvMms?oc=5",
+              "sentiment": -0.318,
+              "relevance": 0.6,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_sol",
+              "title": "How Much Cardano, Solana or Ethereum Would Generate $500 a Month in Staking Rewards? - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0UyN2JKaXhmUWZ6aC15dGZOT0RJVEUtMjlpa19haW9wcDV4WmgweU9tSHUySUFVcmZqbzB1M3FBMXhNdmdHSEJ1cTlQTU1lcU5ISHpLbjEycU5YdmI1NHl0dnhKaUQxWGtUNUNicVcySXpmZDVhdVN1ZTh6Rkg4cld4YjJrSDQ3eWlkTVN6T0N2MnB2WlpJb2x3V2FyeF82b2dyd3RDaUpXazA4MlFFLThuUC1hWVhNOVVUYjZjdEJZZXJTdHpVQnIxZnFaQWN0eGxnTl9LNA?oc=5",
+              "sentiment": 0.477,
+              "relevance": 0.591,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 1,
+            "zscore": -2.69,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-10",
           "return_pct": -7.22,
@@ -684,45 +723,6 @@
             "zscore": 0.16,
             "spike": false
           }
-        },
-        {
-          "date": "2026-11-17",
-          "return_pct": 5.03,
-          "zscore": 2.14,
-          "classification": "asset-specific",
-          "severity": "major",
-          "market_return_pct": 0.06,
-          "events": [
-            {
-              "source": "googlenews_sol",
-              "title": "SOL holds gains as technical progress and buyer control support the latest rally - Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMHZ4ZWVaY3ROWnpRYU5UQTZqYVdfRmZvX2Mya3RUbHpNajdQS2xEZWEyZ2RqWThlR3V1bURNcnZsS3pwYmRfOUg3d2lsUzFtMi0yN1BqR0hLcThxV1o4c3Y2V0FTY0t6ZU85WlhUVENFa1ZEcmhWeGNqck16WHluTk1QUmF4UTU4VVdxTVFVcXl4NmdmN09PYWhQc1A?oc=5",
-              "sentiment": 0.784,
-              "relevance": 0.914,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Bitwise Shares Ultra-Bullish SOL Price Prediction: $1,100 by 2031 in Best Case - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc1NXODJLTE9uOE5xck9nUmVnd0E0VjZ4TE9FeENBeUVTeDlqcm9TOFFoYmp4ZExIamRsUV8tWFJMNTYxcGlQY29jZkNib01vcHJSVU9Gd2tKdEY3MTBZYjR3Z016cnRzamNFZUM1cUxDeUl0X3RoV0JpTzZGZzhWRmEyWXdFaUxVbTZtZVpXS18xc2JpNmVxc2tKc2lBRktsUFJMRkFCeERsMnd4M1l4NVp3T05oeXExa0RDRVJvdm40aXE0RXdjWWlPOUVTRlhlWEY4?oc=5",
-              "sentiment": 0.751,
-              "relevance": 0.9,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_sol",
-              "title": "Crypto Winter Hits South Korea's Upbit and Bithumb as Coin Holdings Plunge, Deposits Evaporate by 2.5 Trillion Won - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NYVluSERDVktCcS12cFZ2b2pILWI2TjhZLTRIOTZOcTRTYWY3WEc2Mmd4cHlFMmg3aWhtc05oYWloZkN6UWxzRnJvdGdPNGVSMEFwVWt0U3hxcVZCV2JOWm84bjg5WE4yWW0yamNSSFdURGNqaHc?oc=5",
-              "sentiment": 0.572,
-              "relevance": 0.829,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 63,
-            "zscore": 1.0,
-            "spike": false
-          }
         }
       ]
     },
@@ -731,6 +731,45 @@
       "name": "Chainlink",
       "universe": "crypto",
       "moves": [
+        {
+          "date": "2026-12-19",
+          "return_pct": 7.08,
+          "zscore": 2.16,
+          "classification": "asset-specific",
+          "severity": "major",
+          "market_return_pct": 3.19,
+          "events": [
+            {
+              "source": "googlenews_link",
+              "title": "Prediction: What Could $100 a Month in XRP, Chainlink or Litecoin Be Worth by 2030? - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY09RdmpKT3c2MXZkMzJtS0dKMks2WlZBSVVsREVqNHh0SHpRUmNHcGh1bUhnLWMxdU9tMThxLTlPYVlGUHkwTzcteFJ0Y3NnSkcwc2I3Rnh0VFpQSWt3YmFVQjRJa0dsdFNycWV5MDUwbkJfNTN6NFpHcHdSMDFYLS1uSWlXdGp3aVh0SXlMRnFkT1A1ckpXU2RNMWVscXctV1VUVUlSLUh4MnY1eHdZLWxTTXdxbThyYUJ1S0lJdUZWZjRNeWRHUkQzanU4SjVPQjBhZQ?oc=5",
+              "sentiment": 0.226,
+              "relevance": 0.691,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_link",
+              "title": "Chainlink’s make-or-break support: Why the $7.01 level is crucial for LINK - AMBCrypto",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORDVKb0lvcGx6NTZ6VnpaSUhuUmJHMzNkQWw0YlQ1M01pM013MnJXVWk2MGFrbTJxUmVYa1Q1M0U5VnduckNBc09NN21PcktpNFNQb3dvQmE1NjVTdWN1MlJlNHkzVlczdHF4aHBwbjU5ZEZBcy03eFptdHdXYXNkZ2VoLXpHOElMV24zLV9zMmo2Y293dXpENjB3?oc=5",
+              "sentiment": 0.402,
+              "relevance": 0.561,
+              "event_type": "other"
+            },
+            {
+              "source": "googlenews_link",
+              "title": "Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coinpedia",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGtEMTJvRGYzNUtHd0RYTGxlcWphM3FncTZQVm5tQk84NFVTMk1ucEFwajR5cTV1aG9mWTZUcVV3RjEwLWo4TzduWnM1NV9SamFRR1VLN3otYTk4UTlIRGJHbnBpQkVzR2ozanVTejhLSm5CZ1Nyby03cERQUlE2TmdlV0ozczFheHN0WmxYaHczZFJsblI0eF9EN0t5UHhpbGdJbEsyUlMyT052UFBZU2QyVm80RWprV0t30gHAAUFVX3lxTE42WWJ1cmpaMlNKUGZkVVNCaVVJM0VRNE1OREdDNFMyZXE4bFh2V2YzY1Z2ek9QX1J2REZ3bVV1M3VHV1lGaVJJSVBrVUV4cE5YaDV0SzRubVAwMEhSSW5zTF84eG1xeVBybmEtRFRBTnhycHFYcHR5Q2dWdUNsRFpTeWQtZjNQX2lZSTBTMzRGMHRJVGgydFRFTk10amxPLUtuR3lkYUVGOUVOazR1V0hhcmtEWXVsekdoM0lQYlZ3TQ?oc=5",
+              "sentiment": 0.318,
+              "relevance": 0.527,
+              "event_type": "other"
+            }
+          ],
+          "coverage": {
+            "count": 1,
+            "zscore": -1.61,
+            "spike": false
+          }
+        },
         {
           "date": "2026-12-17",
           "return_pct": 7.06,
@@ -923,45 +962,6 @@
           "coverage": {
             "count": 8,
             "zscore": -1.13,
-            "spike": false
-          }
-        },
-        {
-          "date": "2026-12-04",
-          "return_pct": -12.44,
-          "zscore": -3.65,
-          "classification": "market-wide",
-          "severity": "major",
-          "market_return_pct": -14.03,
-          "events": [
-            {
-              "source": "googlenews_macro",
-              "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist - MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5",
-              "sentiment": -0.625,
-              "relevance": 0.85,
-              "event_type": "other"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike - Global Finance Magazine",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5",
-              "sentiment": -0.625,
-              "relevance": 0.85,
-              "event_type": "fed"
-            },
-            {
-              "source": "googlenews_macro",
-              "title": "What November’s Shock 6,000 Job Loss Means for Workers in 2027 - Newsweek",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmM3bU04dmwyeXh5MmE4RzgyWE1tVV9TQk85dTRIdnlVMldEczh4WnFMM1JiQUc2Y05QWC04VU9NZFpSZm5tVHU2QkltX1k5UHF4aXNHRk4yOGoxVnlMYWNSeVU4N3RFVFBJQU9fTlM1SlhpUDFNRmVaaEk4OFViaENqYlNnb3MwTGp4SUxsMzk?oc=5",
-              "sentiment": -0.599,
-              "relevance": 0.84,
-              "event_type": "other"
-            }
-          ],
-          "coverage": {
-            "count": 17,
-            "zscore": -0.41,
             "spike": false
           }
         }
@@ -1247,8 +1247,8 @@
             }
           ],
           "coverage": {
-            "count": 40,
-            "zscore": 0.29,
+            "count": 41,
+            "zscore": 0.33,
             "spike": false
           }
         },
@@ -1287,7 +1287,7 @@
           ],
           "coverage": {
             "count": 59,
-            "zscore": 1.21,
+            "zscore": 1.2,
             "spike": false
           }
         },
@@ -1471,25 +1471,25 @@
               "event_type": "other"
             },
             {
+              "source": "googlenews_energy",
+              "title": "Canadian Stocks Advance Amid Gains In Energy, IT Sectors - Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRFJQLWs5SWVENlRQUU9BdV9lcmJHUVp0RlpVdHRMRGZKd0FHcTlZS0tmN2RvamVYZXczbjRfeTNnRmVFaDlZVkVOOUttOTNJUTNweFAtOUhHTHg4UXc3WjJWNUx5cHpyN1FtaXkxYS1vN092ZE5pM1pmbGF0VkwtdUU1d2hraVRTbF9xSQ?oc=5",
+              "sentiment": 0.542,
+              "relevance": 0.817,
+              "event_type": "other"
+            },
+            {
               "source": "googlenews_fed",
               "title": "Statements from the property sector on the ECB’s interest rate decision - ASSETPHYSICS",
               "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYl9XTktVT25kQVRXR0pFRU5oWTNNc0FkM0xOOVc5RU9ZdHpBRDZ5d0Y1Y0RNRzhUcnU2WC1UYW9yQTR5b3hKM2hkVlNIUlBsSXpKQmdvd0RfWWxqQ0lRdDgtbkxXV1RhS0JfaHVOOEZrWmlpTVl5OHZ5dktOYjFCRmIySzBrTjI5bGVnRG9rU1hMclBwWVZZZkNrdw?oc=5",
               "sentiment": 0.459,
               "relevance": 0.784,
               "event_type": "fed"
-            },
-            {
-              "source": "googlenews_fed",
-              "title": "Japan lifts interest rate again, ending the year with most hikes since 1989 - BBC",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBTWlBLV93QjY4Yk9Na05Qb3o3elozQThwbGJqelFGcmR4NkNlZkVqVGVxNzFmZWVKRi1wc2I5YUk4WlBhYmlud1lxTDRnVl9BaHFXLTFET29MQWc?oc=5",
-              "sentiment": 0.459,
-              "relevance": 0.784,
-              "event_type": "fed"
             }
           ],
           "coverage": {
-            "count": 3,
-            "zscore": -0.66,
+            "count": 4,
+            "zscore": -0.51,
             "spike": false
           }
         },
@@ -1971,7 +1971,7 @@
           ],
           "coverage": {
             "count": 7,
-            "zscore": 0.22,
+            "zscore": 0.21,
             "spike": false
           }
         },
@@ -2211,8 +2211,8 @@
             }
           ],
           "coverage": {
-            "count": 33,
-            "zscore": 2.07,
+            "count": 34,
+            "zscore": 2.17,
             "spike": false
           }
         },
@@ -2693,8 +2693,8 @@
             }
           ],
           "coverage": {
-            "count": 2,
-            "zscore": -1.46,
+            "count": 3,
+            "zscore": -1.31,
             "spike": false
           }
         },
@@ -2733,7 +2733,7 @@
           ],
           "coverage": {
             "count": 24,
-            "zscore": 2.89,
+            "zscore": 2.9,
             "spike": true
           }
         },
@@ -3417,7 +3417,7 @@
           ],
           "coverage": {
             "count": 16,
-            "zscore": 2.58,
+            "zscore": 2.52,
             "spike": true
           }
         },
@@ -3534,7 +3534,7 @@
           ],
           "coverage": {
             "count": 11,
-            "zscore": 1.13,
+            "zscore": 1.16,
             "spike": false
           }
         },
@@ -3612,7 +3612,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -1.39,
+            "zscore": -1.4,
             "spike": false
           }
         }
@@ -3899,7 +3899,7 @@
           ],
           "coverage": {
             "count": 102,
-            "zscore": 1.54,
+            "zscore": 1.53,
             "spike": false
           }
         },
@@ -3937,8 +3937,8 @@
             }
           ],
           "coverage": {
-            "count": 96,
-            "zscore": 1.27,
+            "count": 97,
+            "zscore": 1.31,
             "spike": false
           }
         },
@@ -4941,7 +4941,7 @@
           ],
           "coverage": {
             "count": 1,
-            "zscore": -1.06,
+            "zscore": -1.05,
             "spike": false
           }
         },
@@ -4980,7 +4980,7 @@
           ],
           "coverage": {
             "count": 5,
-            "zscore": 0.2,
+            "zscore": 0.18,
             "spike": false
           }
         },
@@ -5019,7 +5019,7 @@
           ],
           "coverage": {
             "count": 6,
-            "zscore": 0.26,
+            "zscore": 0.24,
             "spike": false
           }
         },
@@ -5344,8 +5344,8 @@
             }
           ],
           "coverage": {
-            "count": 67,
-            "zscore": 0.86,
+            "count": 70,
+            "zscore": 0.94,
             "spike": false
           }
         },
@@ -6031,9 +6031,9 @@
   ],
   "market_pulse": {
     "crypto": {
-      "date": "2026-12-18",
-      "return_pct": 1.84,
-      "zscore": 0.7,
+      "date": "2026-12-19",
+      "return_pct": 3.19,
+      "zscore": 1.02,
       "max_abs_z_recent": 2.03,
       "recent_days": 10,
       "benchmark": "BTC",
@@ -6046,7 +6046,7 @@
       "max_abs_z_recent": 1.96,
       "recent_days": 10,
       "benchmark": "SPX",
-      "days_since_last_major": 0
+      "days_since_last_major": 1
     }
   }
 }
